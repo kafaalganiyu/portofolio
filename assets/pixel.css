@@ -654,20 +654,20 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   z-index: 1;
 }
 
-/* Hero Scenic Pixel Props (Tree & Animated Mage standing on the grass) */
-.hero-prop-tree {
+/* Hero Scenic Pixel Props (House & Animated Mage standing on the grass) */
+.hero-prop-house {
   position: absolute;
-  left: max(0px, calc(50% - 710px));
-  top: -165px;
-  width: clamp(235px, 22vw, 325px);
+  left: max(14px, calc(50% - 680px));
+  top: -170px;
+  width: clamp(185px, 17vw, 250px);
   z-index: 3;
   pointer-events: none;
 }
-.hero-prop-tree img {
+.hero-prop-house img {
   width: 100%;
   height: auto;
   image-rendering: pixelated;
-  filter: drop-shadow(5px 6px 0 rgba(22, 24, 38, 0.35));
+  filter: drop-shadow(5px 6px 0 rgba(22, 24, 38, 0.38));
 }
 
 .hero-prop-mage {
@@ -2358,7 +2358,7 @@ footer {
   .hero-grass-stage::before {
     background-size: cover;
   }
-  .hero-prop-tree { left: 6px; top: -112px; width: 132px; }
+  .hero-prop-house { left: 8px; top: -102px; width: 108px; }
   .hero-prop-mage { right: 10px; top: -66px; width: 78px; }
 
   .pixel-menu-layout {
