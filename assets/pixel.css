@@ -413,7 +413,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
    ========================================================================== */
 .hero-title-screen {
   position: relative;
-  min-height: 640px;
+  min-height: 580px;
   background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 52%, var(--sky-low) 84%, var(--sky-horizon) 100%);
   overflow: hidden;
   display: flex;
@@ -550,7 +550,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   position: relative;
   z-index: 4;
   text-align: center;
-  padding: 28px 20px 26px;
+  padding: 54px 20px 28px;
 }
 .hero-level-pill {
   display: inline-flex;
@@ -736,20 +736,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   transition: opacity .1s ease, transform .1s ease;
   font-size: 14px;
 }
-.arcade-menu-link.active,
-.arcade-menu-link:hover {
+.arcade-menu-link.active {
   color: var(--text-light);
   background: rgba(255, 255, 255, 0.09);
   border-color: rgba(56, 229, 154, 0.55);
 }
-.arcade-menu-link.active .arcade-menu-tag,
-.arcade-menu-link:hover .arcade-menu-tag {
+.arcade-menu-link.active .arcade-menu-tag {
   background: var(--emerald);
   color: var(--ink);
   border-color: var(--ink);
 }
-.arcade-menu-link.active .arcade-menu-cursor,
-.arcade-menu-link:hover .arcade-menu-cursor {
+.arcade-menu-link.active .arcade-menu-cursor {
   opacity: 1;
   transform: translateX(0);
   animation: bob 0.55s steps(2) infinite;
