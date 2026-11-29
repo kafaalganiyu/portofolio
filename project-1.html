@@ -490,11 +490,45 @@ footer {
     background-size: 24px 24px !important;
   }
   .nav-outer {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 400 !important;
     background: #151C24 !important;
     border-bottom: 4px solid #FFD426 !important;
+    padding: 10px 0 !important;
   }
-  .nav-logo, .logo, .nav-breadcrumbs, .nav-breadcrumbs .current { color: #FFFFFF !important; }
+  .nav-inner { flex-wrap: nowrap !important; }
+  .nav-logo { color: #FFFFFF !important; }
+  .nav-logo-badge {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E01A1A;
+    color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+    box-shadow: 2px 2px 0 #FFD426;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 15px;
+  }
+  .nav-breadcrumbs {
+    color: #CBD5E1 !important;
+    font-family: 'Pixelify Sans', sans-serif;
+  }
+  .nav-breadcrumbs .current { color: #FFD426 !important; }
   .nav-breadcrumbs a { color: #CBD5E1 !important; }
+  .nav-inner > .btn {
+    flex-shrink: 0;
+    padding: 9px 18px;
+    background: #FFD426;
+    color: #151C24;
+    white-space: nowrap;
+  }
+  @media (max-width: 600px) {
+    .nav-breadcrumbs { display: none; }
+    .nav-inner > .btn { padding: 7px 10px; font-size: 13px; }
+  }
   .proj-hero, .exp-hero, .org-hero {
     background: linear-gradient(180deg, #42A8EC 0%, #72C9F8 100%) !important;
     border-bottom: 4px solid #151C24 !important;
@@ -530,7 +564,7 @@ footer {
 <div class="nav-outer">
   <div class="wrap">
     <nav class="nav-inner">
-      <a href="index.html" class="nav-logo"><span class="star">✦</span> KAFA</a>
+      <a href="index.html" class="nav-logo nav-logo-badge" aria-label="Kafa Al Ganiyu Home">K</a>
       <div class="nav-breadcrumbs">
         <a href="index.html">Home</a>
         <span class="sep">/</span>

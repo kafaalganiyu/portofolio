@@ -729,11 +729,59 @@ footer {
     background-size: 24px 24px !important;
   }
   .nav-outer {
+    position: sticky !important;
+    top: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    z-index: 400 !important;
+    display: block !important;
+    padding: 10px 0 !important;
     background: #151C24 !important;
     border-bottom: 4px solid #FFD426 !important;
   }
-  .nav-logo, .logo, .nav-breadcrumbs, .nav-breadcrumbs .current { color: #FFFFFF !important; }
-  .nav-breadcrumbs a { color: #CBD5E1 !important; }
+  .nav {
+    width: 100% !important;
+    max-width: 1180px !important;
+    min-height: 56px;
+    margin: 0 auto;
+    padding: 0 24px !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+  .nav-logo-badge {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E01A1A;
+    color: #FFFFFF !important;
+    border: 2px solid #FFFFFF;
+    box-shadow: 2px 2px 0 #FFD426;
+    font-family: 'Press Start 2P', monospace !important;
+    font-size: 15px !important;
+  }
+  .nav-breadcrumbs {
+    color: #CBD5E1 !important;
+    font-family: 'Pixelify Sans', sans-serif;
+  }
+  .nav-breadcrumbs .current { color: #FFD426 !important; }
+  .nav-breadcrumbs .sep { color: #E01A1A !important; }
+  .nav-contact-btn { display: none !important; }
+  .nav-back-btn {
+    padding: 9px 18px !important;
+    background: #FFD426 !important;
+    color: #151C24 !important;
+    white-space: nowrap;
+  }
+  .nav-back-btn svg { width: 14px; height: 14px; }
+  @media (max-width: 768px) {
+    .nav { padding: 0 16px !important; }
+    .nav-breadcrumbs { display: none !important; }
+    .nav-back-btn { padding: 7px 10px !important; font-size: 13px !important; }
+  }
   .proj-hero, .exp-hero, .org-hero {
     background: linear-gradient(180deg, #42A8EC 0%, #72C9F8 100%) !important;
     border-bottom: 4px solid #151C24 !important;
@@ -773,7 +821,7 @@ footer {
 <!-- Top Navigation Bar -->
 <div class="nav-outer">
   <nav class="nav">
-    <a href="index.html" class="logo">KAFA<span class="dot">.</span></a>
+    <a href="index.html" class="logo nav-logo-badge" aria-label="Kafa Al Ganiyu Home">K</a>
     <div class="nav-breadcrumbs">
       <a href="index.html">Home</a>
       <span class="sep">/</span>
@@ -784,7 +832,6 @@ footer {
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
         Back to Home
       </a>
-      <a href="index.html#contact" class="btn btn-primary nav-contact-btn">Contact Me</a>
     </div>
   </nav>
 </div>
