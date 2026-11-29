@@ -5,847 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Organization Experience Details : Kafa Al Ganiyu</title>
 <meta name="description" content="Detailed organizational experience and documentation of Kafa Al Ganiyu as Head of PSDM Department at HIMSI UIN Syarif Hidayatullah Jakarta.">
-<meta name="theme-color" content="#036172">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23036172'/%3E%3Ctext x='50' y='68' font-family='Arial,sans-serif' font-weight='800' font-size='56' fill='%2300E0FF' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#1F3F7A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23161826'/%3E%3Crect x='2' y='2' width='12' height='12' fill='%23E63946'/%3E%3Crect x='5' y='4' width='2' height='8' fill='%23ffffff'/%3E%3Crect x='7' y='7' width='2' height='2' fill='%23ffffff'/%3E%3Crect x='9' y='4' width='2' height='3' fill='%23ffffff'/%3E%3Crect x='9' y='9' width='2' height='3' fill='%23ffffff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
-<style>
-/* ============================================
-   DESIGN TOKENS & BASE VARIABLES
-   ============================================ */
-:root {
-  --navy:        #1E3F32;
-  --navy-ink:    #132B22;
-  --navy-deep:   #0E1F18;
-  --periwinkle:  #D2E0D9;
-  --cream:       #F3EDE2;
-  --gold:        #FDB827;
-  --gold-glow:   rgba(253, 184, 39, 0.35);
-  --white:       #FAF5EE;
-  --white-veil:  rgba(250, 245, 238, 0.95);
-  --cream-veil:  rgba(243, 237, 226, 0.92);
-
-  --ink:         #1C2421;
-  --ink-soft:    #5C6B64;
-  --line:        rgba(30, 63, 50, 0.15);
-  --line-strong: rgba(30, 63, 50, 0.28);
-
-  --font-display: 'Fraunces', 'DM Serif Display', Georgia, serif;
-  --font-body:    'Plus Jakarta Sans', sans-serif;
-}
-
-*, *::before, *::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  overflow-wrap: break-word;
-  word-wrap: break-word;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-  margin: 0;
-  background: var(--white);
-  color: var(--navy);
-  font-family: var(--font-body);
-  font-size: 16px;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
-  position: relative;
-  width: 100%;
-  max-width: 100vw;
-}
-
-img { max-width: 100%; height: auto; display: block; }
-a { color: inherit; text-decoration: none; }
-ul { list-style: none; }
-h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 400; letter-spacing: 0.01em; min-width: 0; }
-p { margin: 0; min-width: 0; }
-section { position: relative; z-index: 1; }
-
-.wrap {
-  max-width: var(--container);
-  margin: 0 auto;
-  padding: 0 20px;
-  width: 100%;
-}
-
-::selection { background: var(--gold); color: var(--navy-deep); }
-
-/* Accessibility Focus States */
-a:focus-visible, button:focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 3px;
-  border-radius: 6px;
-}
-
-/* Custom Scrollbar */
-::-webkit-scrollbar { width: 9px; }
-::-webkit-scrollbar-track { background: var(--white); }
-::-webkit-scrollbar-thumb { background: var(--periwinkle); border-radius: 999px; border: 2px solid var(--white); }
-::-webkit-scrollbar-thumb:hover { background: var(--navy); }
-
-/* Ambient Canvas Background */
-.ambient-canvas {
-  position: fixed;
-  top: 0; left: 0;
-  width: 100vw; height: 100vh;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.8;
-}
-
-/* Scroll Progress Bar */
-.scroll-progress {
-  position: fixed;
-  top: 0; left: 0;
-  height: 3px;
-  width: 0%;
-  background: linear-gradient(90deg, var(--gold), var(--periwinkle));
-  z-index: 300;
-  transition: width 0.08s linear;
-}
-
-/* Navbar */
-.nav-outer {
-  position: fixed;
-  top: 16px; left: 0; right: 0;
-  z-index: 100;
-  display: flex;
-  justify-content: center;
-  padding: 0 16px;
-}
-.nav {
-  width: 100%;
-  max-width: 1120px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  background: rgba(245, 255, 251, 0.9);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1.5px solid var(--line);
-  border-radius: 999px;
-  padding: 8px 12px 8px 20px;
-  box-shadow: var(--shadow-card);
-}
-.logo {
-  font-family: var(--font-display);
-  font-size: 22px;
-  letter-spacing: 0.03em;
-  color: var(--navy);
-  display: flex;
-  align-items: center;
-  gap: 2px;
-}
-.logo .dot {
-  color: var(--gold);
-  display: inline-block;
-  animation: dotPulse 2.4s ease-in-out infinite;
-}
-@keyframes dotPulse {
-  0%, 100% { transform: scale(1); opacity: 0.85; }
-  50% { transform: scale(1.45); opacity: 1; filter: drop-shadow(0 0 8px var(--gold)); }
-}
-
-.nav-breadcrumbs {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 13.5px;
-  font-weight: 700;
-  color: var(--ink-soft);
-  min-width: 0;
-}
-.nav-breadcrumbs a:hover { color: var(--navy); }
-.nav-breadcrumbs .sep { color: var(--gold); font-size: 11px; }
-.nav-breadcrumbs .current { color: var(--navy); }
-
-.nav-cta { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-
-/* Buttons */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  font-family: var(--font-body);
-  font-weight: 700;
-  font-size: 14px;
-  padding: 11px 22px;
-  border-radius: 999px;
-  border: 2px solid var(--navy);
-  cursor: pointer;
-  transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s ease, background .25s ease, color .25s ease;
-  white-space: nowrap;
-}
-.btn-primary { background: var(--navy); color: var(--white); }
-.btn-primary:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 14px 30px -10px rgba(3, 97, 114, 0.55);
-  background: var(--navy-ink);
-}
-.btn-ghost { background: transparent; color: var(--navy); }
-.btn-ghost:hover {
-  transform: translateY(-3px);
-  background: var(--navy);
-  color: var(--white);
-}
-.btn-gold {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--navy-deep);
-  font-weight: 800;
-}
-.btn-gold:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 14px 30px -8px rgba(0, 224, 255, 0.7);
-  background: #24e8ff;
-}
-.btn svg { width: 16px; height: 16px; flex-shrink: 0; }
-
-/* Scroll Reveal */
-.reveal {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1);
-}
-.reveal.in { opacity: 1; transform: translateY(0); }
-
-/* Glow Cards */
-.glow-card {
-  position: relative;
-  background: var(--white);
-  border-radius: var(--radius-md);
-  border: 1.5px solid var(--line);
-  transition: transform .28s cubic-bezier(.2,.8,.2,1), box-shadow .28s ease, border-color .28s ease;
-  z-index: 1;
-}
-.glow-card::before {
-  content: '';
-  position: absolute;
-  inset: -1.5px;
-  border-radius: inherit;
-  background: linear-gradient(135deg, transparent 30%, var(--gold) 50%, var(--periwinkle) 70%, transparent 100%);
-  background-size: 300% 300%;
-  background-position: 0% 0%;
-  z-index: -1;
-  opacity: 0;
-  transition: opacity .35s ease, background-position .75s ease;
-}
-.glow-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-card), 0 0 20px -8px var(--gold-glow);
-  border-color: transparent;
-}
-.glow-card:hover::before {
-  opacity: 1;
-  background-position: 100% 100%;
-}
-
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--font-body);
-  font-weight: 800;
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--navy);
-}
-
-/* Hero Section */
-.org-hero {
-  padding: 125px 0 45px;
-}
-.org-hero-header {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  background: var(--navy);
-  color: var(--white);
-  border-radius: var(--radius-lg);
-  padding: 38px;
-  box-shadow: var(--shadow-soft);
-  position: relative;
-  overflow: hidden;
-  flex-wrap: wrap;
-}
-.org-hero-header::before {
-  content: '';
-  position: absolute; inset: 0;
-  background: radial-gradient(540px 280px at 90% 10%, rgba(0, 224, 255, 0.25), transparent 65%);
-  pointer-events: none;
-}
-.org-hero-logo {
-  width: 95px; height: 95px;
-  border-radius: 20px;
-  background: var(--white);
-  padding: 8px;
-  display: flex; align-items: center; justify-content: center;
-  flex-shrink: 0;
-  box-shadow: 0 10px 25px -8px rgba(0,0,0,0.3);
-}
-.org-hero-logo img { width: 100%; height: 100%; object-fit: contain; }
-.org-hero-info { flex: 1; min-width: 250px; position: relative; z-index: 1; }
-.org-hero-info .role-badge {
-  display: inline-block;
-  background: var(--gold);
-  color: var(--navy-deep);
-  font-weight: 800;
-  font-size: 11px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  padding: 5px 12px;
-  border-radius: 8px;
-  margin-bottom: 10px;
-}
-.org-hero-info h1 {
-  font-size: clamp(24px, 4vw, 44px);
-  text-transform: uppercase;
-  line-height: 1.1;
-  color: var(--white);
-  word-break: break-word;
-}
-.org-hero-info .org-title {
-  color: var(--periwinkle);
-  font-size: 16px;
-  font-weight: 700;
-  margin-top: 6px;
-  line-height: 1.4;
-}
-.org-hero-info .period-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 12px;
-  background: rgba(255, 252, 247, 0.12);
-  border: 1px solid rgba(255, 252, 247, 0.25);
-  padding: 5px 14px;
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--white);
-}
-
-/* Metrics Grid */
-.org-metrics-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  margin-top: 24px;
-}
-.metric-box {
-  background: var(--white-veil);
-  border: 1.5px solid var(--line);
-  border-radius: 18px;
-  padding: 20px 16px;
-  text-align: center;
-  box-shadow: var(--shadow-card);
-  min-width: 0;
-}
-.metric-box .metric-num {
-  font-family: var(--font-display);
-  font-size: 36px;
-  color: var(--navy);
-  line-height: 1;
-}
-.metric-box .metric-label {
-  font-size: 11.5px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--ink-soft);
-  margin-top: 5px;
-}
-@media (max-width: 860px) {
-  .org-metrics-grid { grid-template-columns: repeat(2, 1fr); }
-  .org-hero-header { padding: 28px 20px; }
-}
-@media (max-width: 500px) {
-  .org-metrics-grid { grid-template-columns: 1fr; }
-}
-
-/* Programs & Pillars */
-.section-pad { padding: 65px 0; }
-.org-programs-list {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  margin-top: 32px;
-}
-.program-card {
-  background: var(--white);
-  border-radius: var(--radius-lg);
-  border: 1.5px solid var(--line);
-  padding: 32px;
-  box-shadow: var(--shadow-card);
-  min-width: 0;
-}
-.program-head {
-  display: flex;
-  align-items: flex-start;
-  gap: 16px;
-  margin-bottom: 20px;
-}
-.program-num {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 48px; height: 48px;
-  border-radius: 14px;
-  background: var(--navy);
-  color: var(--gold);
-  font-family: var(--font-display);
-  font-size: 22px;
-  flex-shrink: 0;
-}
-.program-head h3 {
-  font-size: clamp(19px, 2.5vw, 26px);
-  text-transform: uppercase;
-  color: var(--navy);
-  line-height: 1.15;
-  word-break: break-word;
-}
-.program-head p {
-  color: var(--ink-soft);
-  font-size: 14.5px;
-  margin-top: 6px;
-  text-align: justify;
-}
-.program-subgrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 14px;
-  margin-top: 16px;
-}
-.prog-subitem {
-  background: var(--cream-veil);
-  border-radius: 14px;
-  padding: 16px;
-  border: 1px solid rgba(3, 97, 114, 0.12);
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  min-width: 0;
-}
-.prog-subitem .dot-point {
-  width: 8px; height: 8px;
-  border-radius: 50%;
-  background: var(--gold);
-  border: 2px solid var(--navy);
-  margin-top: 5px;
-  flex-shrink: 0;
-}
-.prog-subitem b {
-  display: block;
-  font-size: 13.5px;
-  color: var(--navy);
-  font-weight: 800;
-  margin-bottom: 3px;
-}
-.prog-subitem span {
-  font-size: 12.8px;
-  color: var(--ink-soft);
-  line-height: 1.45;
-  display: block;
-  text-align: justify;
-}
-
-/* Gallery Section */
-.gallery-section { background: var(--cream-veil); }
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 22px;
-  margin-top: 32px;
-}
-.gallery-card {
-  background: var(--white);
-  border-radius: var(--radius-md);
-  border: 1.5px solid var(--line);
-  overflow: hidden;
-  box-shadow: var(--shadow-card);
-  display: flex;
-  flex-direction: column;
-  transition: transform .28s ease, box-shadow .28s ease;
-  cursor: pointer;
-  min-width: 0;
-}
-.gallery-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 20px 40px -15px rgba(3, 97, 114, 0.35);
-}
-.gallery-img-wrap {
-  position: relative;
-  aspect-ratio: 16 / 10;
-  background: #fff;
-  overflow: hidden;
-}
-.gallery-img-wrap img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  transition: transform .4s ease;
-}
-.gallery-card:hover .gallery-img-wrap img {
-  transform: scale(1.04);
-}
-.gallery-badge {
-  position: absolute;
-  top: 12px; left: 12px;
-  background: var(--navy);
-  color: var(--white);
-  font-size: 10.5px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 4px 10px;
-  border-radius: 7px;
-  z-index: 2;
-}
-.gallery-card-footer {
-  padding: 12px 16px;
-  background: var(--white);
-  border-top: 1px solid var(--line);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.gallery-zoom-prompt {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 12px;
-  font-weight: 800;
-  color: var(--navy);
-}
-.gallery-zoom-prompt svg { width: 14px; height: 14px; stroke: var(--navy); }
-
-/* Modal Lightbox */
-.lightbox-modal {
-  position: fixed;
-  inset: 0;
-  background: rgba(1, 43, 51, 0.92);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  z-index: 400;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity .3s ease, visibility .3s ease;
-}
-.lightbox-modal.active {
-  opacity: 1;
-  visibility: visible;
-}
-.lightbox-content {
-  max-width: 920px;
-  width: 100%;
-  background: var(--white);
-  border-radius: 22px;
-  overflow: hidden;
-  position: relative;
-  box-shadow: 0 30px 70px rgba(0,0,0,0.5);
-  animation: modalScale .3s cubic-bezier(0.16, 1, 0.3, 1);
-  max-height: 90vh;
-  display: flex;
-  flex-direction: column;
-}
-@keyframes modalScale {
-  from { transform: scale(0.92); opacity: 0; }
-  to { transform: scale(1); opacity: 1; }
-}
-.lightbox-img-box {
-  width: 100%;
-  max-height: 520px;
-  background: #f0f7f5;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 12px;
-  overflow: hidden;
-}
-.lightbox-img-box img {
-  max-width: 100%;
-  max-height: 480px;
-  object-fit: contain;
-}
-.lightbox-details {
-  padding: 18px 24px;
-  background: var(--white);
-  overflow-y: auto;
-}
-.lightbox-details h3 {
-  font-size: 19px;
-  text-transform: uppercase;
-  color: var(--navy);
-}
-.lightbox-details p {
-  font-size: 13.5px;
-  color: var(--ink-soft);
-  margin-top: 4px;
-  text-align: justify;
-}
-.lightbox-close {
-  position: absolute;
-  top: 14px; right: 14px;
-  width: 38px; height: 38px;
-  border-radius: 50%;
-  background: var(--navy);
-  color: var(--white);
-  border: none;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  z-index: 10;
-  transition: transform .2s ease, background .2s ease;
-}
-.lightbox-close:hover {
-  transform: scale(1.1);
-  background: var(--navy-ink);
-}
-.lightbox-close svg { width: 18px; height: 18px; stroke: var(--white); }
-
-/* Bottom CTA & Footer */
-.org-bottom-cta {
-  text-align: center;
-  padding: 55px 0;
-  background: var(--white-veil);
-}
-.org-bottom-cta h2 {
-  font-size: clamp(24px, 3.4vw, 38px);
-  text-transform: uppercase;
-}
-.org-bottom-cta p {
-  font-size: 15px;
-  color: var(--ink-soft);
-  max-width: 520px;
-  margin: 10px auto 22px;
-}
-.org-bottom-actions {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-footer {
-  padding: 34px 0 26px;
-  background: var(--white-veil);
-}
-.foot-row {
-  display: flex; align-items: center; justify-content: space-between;
-  flex-wrap: wrap; gap: 14px;
-  border-top: 1.5px solid var(--line);
-  padding-top: 22px;
-}
-.foot-links { display: flex; gap: 14px 20px; flex-wrap: wrap; }
-.foot-links a { font-size: 13px; font-weight: 700; color: var(--ink-soft); }
-.foot-links a:hover { color: var(--navy); }
-.foot-note { font-size: 12.5px; color: var(--ink-soft); }
-
-.totop {
-  position: fixed;
-  right: 20px; bottom: 20px;
-  width: 44px; height: 44px;
-  border-radius: 50%;
-  background: var(--navy);
-  color: var(--white);
-  display: flex; align-items: center; justify-content: center;
-  box-shadow: var(--shadow-card);
-  opacity: 0; pointer-events: none;
-  transform: translateY(10px);
-  transition: opacity .3s ease, transform .3s ease;
-  z-index: 90;
-  cursor: pointer;
-  border: none;
-}
-.totop.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
-.totop svg { width: 18px; height: 18px; stroke: var(--white); }
-
-@media (max-width: 768px) {
-  .nav-outer { top: 12px; padding: 0 12px; }
-  .nav { padding: 6px 12px 6px 16px; gap: 8px; }
-  .nav-breadcrumbs { display: none; }
-  .nav-contact-btn { display: none; }
-  .nav-back-btn {
-    padding: 6px 14px;
-    font-size: 12.5px;
-    background: rgba(3, 97, 114, 0.08);
-    border: 1.5px solid rgba(3, 97, 114, 0.25);
-  }
-  .program-card { padding: 22px 16px; }
-  .gallery-grid { grid-template-columns: 1fr; }
-  p { text-align: left !important; }
-}
-</style>
-
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
-<style id="pixel-theme-override">
-  :root {
-    --cream-bg: #F5F7FA !important;
-    --cream-surface: #EAF5FC !important;
-    --cream-card: #FFFFFF !important;
-    --forest-green: #151C24 !important;
-    --forest-deep: #0D131A !important;
-    --forest-surface: #1D2733 !important;
-    --marigold: #FFD426 !important;
-    --marigold-hover: #f2c316 !important;
-    --terracotta: #E01A1A !important;
-    --navy: #151C24 !important;
-    --navy-ink: #1D2733 !important;
-    --navy-deep: #0D131A !important;
-    --periwinkle: #72C9F8 !important;
-    --cream: #EAF5FC !important;
-    --gold: #FFD426 !important;
-    --white: #F5F7FA !important;
-    --white-veil: rgba(245, 247, 250, 0.96) !important;
-    --font-serif: 'Pixelify Sans', sans-serif !important;
-    --font-display: 'Pixelify Sans', sans-serif !important;
-  }
-  body {
-    background-image: linear-gradient(rgba(21, 28, 36, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(21, 28, 36, 0.03) 1px, transparent 1px) !important;
-    background-size: 24px 24px !important;
-  }
-  .nav-outer {
-    position: sticky !important;
-    top: 0 !important;
-    left: auto !important;
-    right: auto !important;
-    z-index: 400 !important;
-    display: block !important;
-    padding: 10px 0 !important;
-    background: #151C24 !important;
-    border-bottom: 4px solid #FFD426 !important;
-  }
-  .nav {
-    width: 100% !important;
-    max-width: 1180px !important;
-    min-height: 56px;
-    margin: 0 auto;
-    padding: 0 24px !important;
-    background: transparent !important;
-    border: 0 !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-  }
-  .nav-logo-badge {
-    width: 40px;
-    height: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #E01A1A;
-    color: #FFFFFF !important;
-    border: 2px solid #FFFFFF;
-    box-shadow: 2px 2px 0 #FFD426;
-    font-family: 'Press Start 2P', monospace !important;
-    font-size: 15px !important;
-  }
-  .nav-breadcrumbs {
-    color: #CBD5E1 !important;
-    font-family: 'Pixelify Sans', sans-serif;
-  }
-  .nav-breadcrumbs .current { color: #FFD426 !important; }
-  .nav-breadcrumbs .sep { color: #E01A1A !important; }
-  .nav-contact-btn { display: none !important; }
-  .nav-back-btn {
-    padding: 9px 18px !important;
-    background: #FFD426 !important;
-    color: #151C24 !important;
-    white-space: nowrap;
-  }
-  .nav-back-btn svg { width: 14px; height: 14px; }
-  @media (max-width: 768px) {
-    .nav { padding: 0 16px !important; }
-    .nav-breadcrumbs { display: none !important; }
-    .nav-back-btn { padding: 7px 10px !important; font-size: 13px !important; }
-  }
-  .proj-hero, .exp-hero, .org-hero {
-    background: linear-gradient(180deg, #42A8EC 0%, #72C9F8 100%) !important;
-    border-bottom: 4px solid #151C24 !important;
-  }
-  .proj-hero-box, .detail-card, .side-card, .metric-box, .showcase-card, .pillar-card, .program-card, .gallery-card {
-    border-radius: 0 !important;
-    border: 3px solid #151C24 !important;
-    box-shadow: 6px 6px 0px #151C24 !important;
-    background: #FFFFFF !important;
-    color: #151C24 !important;
-  }
-  .proj-hero-box h1, .proj-hero-box .subtitle { color: #151C24 !important; }
-  .proj-hero-box .subtitle { color: #4B5A6B !important; }
-  .btn, .px-btn {
-    border-radius: 0 !important;
-    border: 3px solid #151C24 !important;
-    box-shadow: 4px 4px 0px #151C24 !important;
-    font-family: 'Pixelify Sans', sans-serif !important;
-  }
-  .proj-badge, .role-badge {
-    border-radius: 0 !important;
-    border: 2px solid #151C24 !important;
-    box-shadow: 3px 3px 0px #151C24 !important;
-    font-family: 'Press Start 2P', monospace !important;
-    font-size: 9.5px !important;
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Pixelify+Sans:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pixel.css">
 </head>
 <body>
 
-<!-- Ambient Canvas Background -->
-<canvas id="ambientCanvas" class="ambient-canvas"></canvas>
-
-<!-- Scroll Progress -->
 <div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- Top Navigation Bar -->
 <div class="nav-outer">
-  <nav class="nav">
-    <a href="index.html" class="logo nav-logo-badge" aria-label="Kafa Al Ganiyu Home">K</a>
-    <div class="nav-breadcrumbs">
-      <a href="index.html">Home</a>
-      <span class="sep">/</span>
-      <span class="current">Organization Experience</span>
-    </div>
-    <div class="nav-cta">
-      <a href="index.html" class="btn btn-ghost nav-back-btn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-        Back to Home
+  <div class="wrap">
+    <nav class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Kafa Al Ganiyu Home">
+        <span class="nav-logo-badge">K</span>
+        <span class="nav-logo-text">
+          <strong>KAFA.EXE</strong>
+          <span>Guild Log</span>
+        </span>
       </a>
-    </div>
-  </nav>
+      <div class="nav-breadcrumbs">
+        <a href="index.html">Home</a>
+        <span class="sep">/</span>
+        <span class="current">Organization Experience</span>
+      </div>
+      <div class="nav-cta">
+        <button type="button" class="sfx-toggle" id="sfxToggle" aria-pressed="false">♪ SFX: OFF</button>
+        <a href="index.html#quest-log" class="px-btn px-btn-yellow" style="padding: 8px 14px; font-size: 13.5px;">← Back to Home</a>
+      </div>
+    </nav>
+  </div>
 </div>
 
 <!-- ============================================
      HERO SECTION
      ============================================ -->
-<header class="org-hero">
-  <div class="wrap">
-    <div class="org-hero-header reveal">
-      <div class="org-hero-logo">
-        <img src="public/himsi.jpg" alt="Logo HIMSI UIN Jakarta" loading="lazy">
-      </div>
-      <div class="org-hero-info">
-        <span class="role-badge">Leadership : Resource Development</span>
-        <h1>Head of PSDM Department</h1>
-        <div class="org-title">HIMSI (Information Systems Student Association), UIN Syarif Hidayatullah Jakarta</div>
-        <div class="period-tag">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-          PSDM Department : Student Association Term
+<header class="sub-hero">
+  <div class="pixel-stars" aria-hidden="true"></div>
+  <div class="wrap sub-hero-inner">
+    <div class="exp-hero-card reveal">
+      <div class="exp-hero-header">
+        <div class="exp-hero-logo">
+          <img src="public/himsi.jpg" alt="Logo HIMSI UIN Jakarta">
+        </div>
+        <div class="exp-hero-info">
+          <span class="role-badge role-badge--active">LEADERSHIP · RESOURCE DEVELOPMENT</span>
+          <h1>Head of PSDM Department</h1>
+          <div class="org-title">HIMSI (Information Systems Student Association), UIN Syarif Hidayatullah Jakarta</div>
+          <div class="period-tag">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            PSDM Department : Student Association Term
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- Metrics Grid -->
-    <div class="org-metrics-grid reveal">
+    <!-- Metrics Strip -->
+    <div class="metrics-strip reveal">
       <div class="metric-box">
         <div class="metric-num">40</div>
         <div class="metric-label">Committee Staff Led</div>
@@ -869,21 +88,17 @@ footer {
 <!-- ============================================
      PROGRAMS & ROLES BREAKDOWN
      ============================================ -->
-<section class="section-pad" style="background: var(--white-veil);">
+<section class="section-pad">
   <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Comprehensive Leadership Breakdown</span>
-      <h2 style="font-size:clamp(26px,3.6vw,42px); text-transform:uppercase; margin-top:10px;">
-        Key Work Programs &amp; <span style="color:var(--gold); -webkit-text-stroke:1.5px var(--navy);">Initiatives</span>
-      </h2>
-      <p style="color:var(--ink-soft); margin-top:10px; max-width:620px; font-size:15.5px; text-align:justify;">
-        Structured overview of organizational initiatives, project management systems, and team leadership executed within HIMSI.
-      </p>
+    <div class="px-section-head reveal">
+      <span class="px-stage-tag">COMPREHENSIVE LEADERSHIP BREAKDOWN</span>
+      <h2>Key Work Programs &amp; Initiatives</h2>
+      <p>Structured overview of organizational initiatives, project management systems, and team leadership executed within HIMSI.</p>
     </div>
 
     <div class="org-programs-list">
       <!-- PROGRAM 01 -->
-      <div class="program-card glow-card reveal">
+      <div class="program-card reveal">
         <div class="program-head">
           <div class="program-num">01</div>
           <div>
@@ -927,7 +142,7 @@ footer {
       </div>
 
       <!-- PROGRAM 02 -->
-      <div class="program-card glow-card reveal">
+      <div class="program-card reveal">
         <div class="program-head">
           <div class="program-num">02</div>
           <div>
@@ -964,7 +179,7 @@ footer {
       </div>
 
       <!-- PROGRAM 03 -->
-      <div class="program-card glow-card reveal">
+      <div class="program-card reveal">
         <div class="program-head">
           <div class="program-num">03</div>
           <div>
@@ -997,25 +212,21 @@ footer {
 </section>
 
 <!-- ============================================
-     DOCUMENTATION GALLERY (CORRECTED CAPTIONS)
+     DOCUMENTATION GALLERY
      ============================================ -->
-<section class="section-pad gallery-section" id="gallery">
+<section class="section-pad section-alt" id="gallery">
   <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Visual Documentation</span>
-      <h2 style="font-size:clamp(26px,3.6vw,42px); text-transform:uppercase; margin-top:10px;">
-        Activity &amp; Event <span style="color:var(--gold); -webkit-text-stroke:1.5px var(--navy);">Gallery</span>
-      </h2>
-      <p style="color:var(--ink-soft); margin-top:10px; max-width:620px; font-size:15.5px; text-align:justify;">
-        Visual documentation of HIMSI organizational activities, leadership coordination meetings, and event execution.
-      </p>
+    <div class="px-section-head reveal">
+      <span class="px-stage-tag">VISUAL DOCUMENTATION</span>
+      <h2>Activity &amp; Event Gallery</h2>
+      <p>Visual documentation of HIMSI organizational activities, leadership coordination meetings, and event execution.</p>
     </div>
 
-    <div class="gallery-grid">
+    <div class="gallery-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
       <!-- PHOTO 1: HIMSI 1 (1) -->
-      <div class="gallery-card glow-card reveal" onclick="openLightbox('public/himsi1 (1).jpeg', 'HIMSI Leadership Documentation', 'Executive board meeting and organizational coordination session of HIMSI.')">
+      <div class="gallery-card reveal" onclick="openLightbox('public/himsi1 (1).jpeg', 'HIMSI Leadership Documentation', 'Executive board meeting and organizational coordination session of HIMSI.')">
         <div class="gallery-img-wrap">
-          <span class="gallery-badge">HIMSI Leadership</span>
+          <span class="gallery-badge">HIMSI LEADERSHIP</span>
           <img src="public/himsi1 (1).jpeg" alt="HIMSI Leadership Documentation" loading="lazy">
         </div>
         <div class="gallery-card-footer">
@@ -1027,9 +238,9 @@ footer {
       </div>
 
       <!-- PHOTO 2: HIMSI 1 (2) -->
-      <div class="gallery-card glow-card reveal" onclick="openLightbox('public/himsi1 (2).jpg', 'HIMSI Event Execution', 'On-ground operational management and committee execution during HIMSI events.')">
+      <div class="gallery-card reveal" onclick="openLightbox('public/himsi1 (2).jpg', 'HIMSI Event Execution', 'On-ground operational management and committee execution during HIMSI events.')">
         <div class="gallery-img-wrap">
-          <span class="gallery-badge">Event Operations</span>
+          <span class="gallery-badge">EVENT OPERATIONS</span>
           <img src="public/himsi1 (2).jpg" alt="HIMSI Event Execution" loading="lazy">
         </div>
         <div class="gallery-card-footer">
@@ -1041,9 +252,9 @@ footer {
       </div>
 
       <!-- PHOTO 3: HIMSI LOGO -->
-      <div class="gallery-card glow-card reveal" onclick="openLightbox('public/himsi.jpg', 'Official HIMSI Logo', 'Official emblem of Himpunan Mahasiswa Sistem Informasi (HIMSI) UIN Jakarta.')">
+      <div class="gallery-card reveal" onclick="openLightbox('public/himsi.jpg', 'Official HIMSI Logo', 'Official emblem of Himpunan Mahasiswa Sistem Informasi (HIMSI) UIN Jakarta.')">
         <div class="gallery-img-wrap" style="padding: 22px; background: #fff;">
-          <span class="gallery-badge">Organizational Identity</span>
+          <span class="gallery-badge">ORGANIZATIONAL IDENTITY</span>
           <img src="public/himsi.jpg" alt="Official HIMSI Logo" style="object-fit: contain;" loading="lazy">
         </div>
         <div class="gallery-card-footer">
@@ -1060,11 +271,9 @@ footer {
 <!-- ============================================
      LIGHTBOX MODAL
      ============================================ -->
-<div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox(event)">
+<div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox()">
   <div class="lightbox-content" onclick="event.stopPropagation()">
-    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close image preview">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
-    </button>
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close image preview">✕</button>
     <div class="lightbox-img-box">
       <img id="lightboxImg" src="" alt="Documentation Preview">
     </div>
@@ -1078,20 +287,14 @@ footer {
 <!-- ============================================
      BOTTOM ACTIONS & FOOTER
      ============================================ -->
-<section class="org-bottom-cta">
+<section class="bottom-cta">
   <div class="wrap">
     <div class="reveal">
       <h2>Interested in Organizational Leadership &amp; Data Collaboration?</h2>
       <p>Let's discuss leadership frameworks, project management, and talent development initiatives.</p>
-      <div class="org-bottom-actions">
-        <a href="index.html" class="btn btn-primary">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-          Back to Home
-        </a>
-        <a href="index.html#contact" class="btn btn-gold">
-          Get in Touch
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
+      <div class="bottom-cta-actions">
+        <a href="index.html" class="px-btn px-btn-white">← Back to Home</a>
+        <a href="index.html#contact" class="px-btn px-btn-yellow">Get in Touch →</a>
       </div>
     </div>
   </div>
@@ -1100,14 +303,11 @@ footer {
 <footer>
   <div class="wrap">
     <div class="foot-row">
-      <a href="index.html" class="logo">KAFA<span class="dot">.</span></a>
+      <div class="footer-logo">KAFA AL GANIYU // 2026</div>
       <div class="foot-links">
         <a href="index.html#about">About</a>
-        <a href="index.html#education">Education</a>
         <a href="experience.html">Experience Details</a>
         <a href="organization.html">Organization Details</a>
-        <a href="index.html#skills">Skills</a>
-        <a href="index.html#certificates">Certificates</a>
         <a href="index.html#projects">Projects</a>
         <a href="index.html#contact">Contact</a>
       </div>
@@ -1117,137 +317,9 @@ footer {
 </footer>
 
 <button class="totop" id="totop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
-<script>
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // Ambient Network Canvas
-  const canvas = document.getElementById('ambientCanvas');
-  if (canvas) {
-    const ctx = canvas.getContext('2d');
-    let width = (canvas.width = window.innerWidth);
-    let height = (canvas.height = window.innerHeight);
-
-    window.addEventListener('resize', () => {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-    });
-
-    const nodeCount = Math.min(Math.floor((width * height) / 14000), 75);
-    const nodes = [];
-    for (let i = 0; i < nodeCount; i++) {
-      const isGold = Math.random() < 0.25;
-      nodes.push({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.4,
-        vy: (Math.random() - 0.5) * 0.4,
-        radius: isGold ? Math.random() * 1.8 + 2.2 : Math.random() * 1.5 + 1.5,
-        isGold: isGold,
-        alpha: Math.random() * 0.4 + 0.3
-      });
-    }
-
-    const drawNetwork = () => {
-      ctx.clearRect(0, 0, width, height);
-      const maxDistance = 145;
-      for (let i = 0; i < nodes.length; i++) {
-        for (let j = i + 1; j < nodes.length; j++) {
-          const dx = nodes[i].x - nodes[j].x;
-          const dy = nodes[i].y - nodes[j].y;
-          const dist = Math.sqrt(dx * dx + dy * dy);
-          if (dist < maxDistance) {
-            const lineAlpha = (1 - dist / maxDistance) * 0.2;
-            ctx.beginPath();
-            ctx.moveTo(nodes[i].x, nodes[i].y);
-            ctx.lineTo(nodes[j].x, nodes[j].y);
-            ctx.strokeStyle = nodes[i].isGold || nodes[j].isGold
-              ? `rgba(0, 224, 255, ${lineAlpha * 1.2})`
-              : `rgba(3, 97, 114, ${lineAlpha})`;
-            ctx.lineWidth = 0.9;
-            ctx.stroke();
-          }
-        }
-      }
-
-      nodes.forEach(node => {
-        if (!prefersReducedMotion) {
-          node.x += node.vx;
-          node.y += node.vy;
-          if (node.x < 0) node.x = width;
-          if (node.x > width) node.x = 0;
-          if (node.y < 0) node.y = height;
-          if (node.y > height) node.y = 0;
-        }
-        ctx.beginPath();
-        ctx.arc(node.x, node.y, node.radius, 0, Math.PI * 2);
-        ctx.fillStyle = node.isGold ? `rgba(0, 224, 255, ${node.alpha * 1.1})` : `rgba(3, 97, 114, ${node.alpha})`;
-        ctx.fill();
-      });
-
-      if (!prefersReducedMotion) requestAnimationFrame(drawNetwork);
-    };
-    drawNetwork();
-  }
-
-  // Lightbox Logic
-  const lightboxModal = document.getElementById('lightboxModal');
-  const lightboxImg = document.getElementById('lightboxImg');
-  const lightboxTitle = document.getElementById('lightboxTitle');
-  const lightboxDesc = document.getElementById('lightboxDesc');
-
-  function openLightbox(imgSrc, title, desc) {
-    if (!lightboxModal) return;
-    lightboxImg.src = imgSrc;
-    lightboxTitle.textContent = title;
-    lightboxDesc.textContent = desc;
-    lightboxModal.classList.add('active');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeLightbox(e) {
-    if (!lightboxModal) return;
-    lightboxModal.classList.remove('active');
-    document.body.style.overflow = '';
-  }
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && lightboxModal.classList.contains('active')) {
-      closeLightbox();
-    }
-  });
-
-  // Scroll Progress & Reveals
-  const scrollProgress = document.getElementById('scrollProgress');
-  window.addEventListener('scroll', () => {
-    const h = document.documentElement;
-    const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
-    if (scrollProgress) scrollProgress.style.width = (isFinite(scrolled) ? scrolled : 0) + '%';
-  });
-
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add('in');
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach((el, i) => {
-    el.style.transitionDelay = (i % 3) * 70 + 'ms';
-    io.observe(el);
-  });
-
-  // Back to top button
-  const totop = document.getElementById('totop');
-  window.addEventListener('scroll', () => {
-    if (totop) totop.classList.toggle('show', window.scrollY > 500);
-  });
-  if (totop) {
-    totop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  }
-</script>
+<script src="assets/pixel.js"></script>
 </body>
 </html>
