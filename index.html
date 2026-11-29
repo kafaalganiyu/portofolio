@@ -4,56 +4,49 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kafa Al Ganiyu : Data Analyst Portfolio</title>
-<meta name="description" content="Official portfolio of Kafa Al Ganiyu, Data Analyst and Information Systems student at UIN Syarif Hidayatullah Jakarta. Specializing in Power BI, PostgreSQL, SQL, KNIME, and data storytelling.">
-<meta name="theme-color" content="#1E3F32">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231E3F32'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-weight='700' font-size='56' fill='%23FDB827' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Official portfolio of Kafa Al Ganiyu, Data Analyst, Data Entry & Management Intern at Roote Trails, and Information Systems student at UIN Syarif Hidayatullah Jakarta. Specializing in Power BI, PostgreSQL, SQL, KNIME, and data storytelling.">
+<meta name="theme-color" content="#58B8F0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23182026'/%3E%3Crect x='2' y='2' width='12' height='12' fill='%23E01A1A'/%3E%3Crect x='5' y='4' width='2' height='8' fill='%23ffffff'/%3E%3Crect x='7' y='7' width='2' height='2' fill='%23ffffff'/%3E%3Crect x='9' y='4' width='2' height='3' fill='%23ffffff'/%3E%3Crect x='9' y='9' width='2' height='3' fill='%23ffffff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
 <style>
 /* ============================================
-   RETRO EDITORIAL DESIGN TOKENS & SYSTEM
+   16-BIT PIXEL ARCADE DESIGN TOKENS
    ============================================ */
 :root {
-  --cream-bg:        #FAF5EE;
-  --cream-surface:   #F3EDE2;
-  --cream-card:      #FFFFFF;
-  --forest-green:    #1E3F32;
-  --forest-deep:     #132B22;
-  --forest-surface:  #254E3E;
-  --forest-card:     #2B5847;
-  --marigold:        #FDB827;
-  --marigold-hover:  #E5A319;
-  --marigold-soft:   #FFF3D6;
-  --terracotta:      #D96B43;
-  --terracotta-soft: #FDEEE9;
-  --charcoal:        #141715;
-  --charcoal-soft:   #232825;
+  --sky-top:         #42A8EC;
+  --sky-mid:         #72C9F8;
+  --sky-low:         #BDE8FF;
+  --grass-light:     #639E47;
+  --grass-mid:       #487A34;
+  --grass-dark:      #2C4F21;
+  --grass-shadow:    #1A2E17;
 
-  --text-dark:       #1C2421;
-  --text-muted:      #5C6B64;
-  --text-light:      #FAF5EE;
-  --text-light-sub:  #D2E0D9;
+  --arcade-red:      #E01A1A;
+  --arcade-red-dark: #8F0B0B;
+  --coin-yellow:     #FFD426;
+  --coin-amber:      #E59809;
+  --spirit-green:    #39E58C;
+  --ink-dark:        #151C24;
+  --panel-dark:      #1D2733;
+  --panel-light:     #FFFFFF;
+  --panel-cream:     #F5F7FA;
+  --panel-sky:       #EAF5FC;
 
-  --border-green:    rgba(30, 63, 50, 0.15);
-  --border-dark:     rgba(20, 23, 21, 0.12);
-  --border-light:    rgba(250, 245, 238, 0.18);
-  --border-yellow:   rgba(253, 184, 39, 0.35);
+  --text-dark:       #151C24;
+  --text-muted:      #4B5A6B;
+  --text-light:      #FFFFFF;
+  --text-light-sub:  #CBD5E1;
 
-  --radius-pill:     999px;
-  --radius-xl:       28px;
-  --radius-lg:       20px;
-  --radius-md:       14px;
-  --radius-sm:       8px;
+  --px-border:       3px solid var(--ink-dark);
+  --px-shadow:       6px 6px 0px var(--ink-dark);
+  --px-shadow-sm:    4px 4px 0px var(--ink-dark);
+  --px-shadow-lg:    8px 8px 0px var(--ink-dark);
 
-  --shadow-soft:     0 18px 45px -15px rgba(30, 63, 50, 0.14);
-  --shadow-card:     0 10px 30px -10px rgba(30, 63, 50, 0.12);
-  --shadow-warm:     0 14px 35px -10px rgba(217, 107, 67, 0.22);
-  --shadow-yellow:   0 12px 30px -8px rgba(253, 184, 39, 0.35);
-
-  --font-serif:      'Fraunces', 'DM Serif Display', Georgia, serif;
+  --font-pixel:      'Press Start 2P', monospace;
+  --font-display:    'Pixelify Sans', sans-serif;
   --font-sans:       'Plus Jakarta Sans', sans-serif;
-
   --container:       1180px;
 }
 
@@ -62,32 +55,31 @@
   margin: 0;
   padding: 0;
   overflow-wrap: break-word;
-  word-wrap: break-word;
 }
 
 html { scroll-behavior: smooth; }
 html.preloading { overflow: hidden; height: 100%; }
 
 body {
-  margin: 0;
-  background: var(--cream-bg);
+  background: var(--panel-cream);
   color: var(--text-dark);
   font-family: var(--font-sans);
   font-size: 15.5px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
-  position: relative;
   width: 100%;
-  max-width: 100vw;
+  background-image:
+    linear-gradient(rgba(21, 28, 36, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(21, 28, 36, 0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
 img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; text-decoration: none; }
 ul { list-style: none; }
-h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 700; letter-spacing: -0.01em; min-width: 0; }
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 700; min-width: 0; }
 p { margin: 0; min-width: 0; }
-section { position: relative; z-index: 1; }
 
 .wrap {
   max-width: var(--container);
@@ -96,738 +88,815 @@ section { position: relative; z-index: 1; }
   width: 100%;
 }
 
-::selection { background: var(--marigold); color: var(--forest-deep); }
+::selection { background: var(--coin-yellow); color: var(--ink-dark); }
 
-/* Focus Accessibility */
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
-  outline: 3px solid var(--marigold);
-  outline-offset: 3px;
-  border-radius: 6px;
+  outline: 3px solid var(--coin-yellow);
+  outline-offset: 2px;
 }
 
 /* Custom Scrollbar */
-::-webkit-scrollbar { width: 9px; }
-::-webkit-scrollbar-track { background: var(--cream-bg); }
-::-webkit-scrollbar-thumb { background: var(--forest-green); border-radius: 999px; border: 2px solid var(--cream-bg); }
-::-webkit-scrollbar-thumb:hover { background: var(--forest-deep); }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--ink-dark); }
+::-webkit-scrollbar-thumb { background: var(--arcade-red); border: 2px solid var(--ink-dark); }
+::-webkit-scrollbar-thumb:hover { background: var(--coin-yellow); }
 
 /* Scroll Progress Bar */
 .scroll-progress {
   position: fixed;
   top: 0; left: 0;
-  height: 3.5px;
+  height: 5px;
   width: 0%;
-  background: linear-gradient(90deg, var(--marigold), var(--terracotta));
-  z-index: 400;
-  transition: width 0.08s linear;
+  background: linear-gradient(90deg, var(--arcade-red), var(--coin-yellow), var(--spirit-green));
+  z-index: 600;
+  border-bottom: 2px solid var(--ink-dark);
 }
 
 /* Preloader */
 .preloader {
   position: fixed;
   inset: 0;
-  z-index: 500;
-  background: var(--forest-green);
+  z-index: 999;
+  background: var(--ink-dark);
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.5s ease;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
 }
-.preloader.fade-out {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
+.preloader.fade-out { opacity: 0; visibility: hidden; pointer-events: none; }
 .preloader-inner {
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
-  max-width: 300px;
-  width: 85%;
+  gap: 18px;
+  max-width: 340px;
+  width: 88%;
 }
 .preloader-logo {
-  font-family: var(--font-serif);
-  font-size: clamp(38px, 9vw, 56px);
-  color: var(--cream-bg);
-  font-weight: 700;
-  line-height: 1;
+  font-family: var(--font-pixel);
+  font-size: clamp(18px, 4vw, 26px);
+  color: var(--coin-yellow);
+  text-shadow: 4px 4px 0px var(--arcade-red);
+  letter-spacing: 0.05em;
 }
-.preloader-logo .star { color: var(--marigold); display: inline-block; margin-right: 4px; }
 .preloader-bar-bg {
   width: 100%;
-  height: 4px;
-  background: rgba(250, 245, 238, 0.15);
-  border-radius: 999px;
-  overflow: hidden;
+  height: 18px;
+  background: var(--panel-dark);
+  border: 3px solid #ffffff;
+  padding: 2px;
 }
 .preloader-progress {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, var(--marigold), var(--terracotta));
-  border-radius: 999px;
+  background: var(--spirit-green);
+  transition: width 0.35s steps(8);
 }
 .preloader-subtitle {
-  font-family: var(--font-sans);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: rgba(250, 245, 238, 0.7);
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  color: var(--text-light-sub);
+  letter-spacing: 0.08em;
 }
 
-/* Buttons */
-.btn {
+/* Pixel Buttons */
+.px-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  font-family: var(--font-sans);
+  font-family: var(--font-display);
   font-weight: 700;
-  font-size: 13.5px;
-  padding: 10px 22px;
-  border-radius: var(--radius-pill);
-  border: 1.5px solid transparent;
+  font-size: 15px;
+  padding: 10px 20px;
+  border: var(--px-border);
+  box-shadow: var(--px-shadow-sm);
   cursor: pointer;
-  transition: transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .22s ease, background .22s ease, color .22s ease;
+  transition: transform .1s steps(2), box-shadow .1s steps(2), background .15s ease;
   white-space: nowrap;
 }
-.btn-primary {
-  background: var(--forest-green);
-  color: var(--text-light);
-  border-color: var(--forest-green);
+.px-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--px-shadow);
 }
-.btn-primary:hover {
-  transform: translateY(-2.5px);
-  background: var(--forest-deep);
-  box-shadow: var(--shadow-soft);
+.px-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px var(--ink-dark);
 }
-.btn-yellow {
-  background: var(--marigold);
-  color: var(--charcoal);
-  border-color: var(--marigold);
-  font-weight: 800;
-}
-.btn-yellow:hover {
-  transform: translateY(-2.5px);
-  background: var(--marigold-hover);
-  box-shadow: var(--shadow-yellow);
-}
-.btn-terracotta {
-  background: var(--terracotta);
-  color: var(--cream-bg);
-  border-color: var(--terracotta);
-}
-.btn-terracotta:hover {
-  transform: translateY(-2.5px);
-  background: #c55d36;
-  box-shadow: var(--shadow-warm);
-}
-.btn svg { width: 15px; height: 15px; flex-shrink: 0; }
-
-.tag-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  background: var(--charcoal);
-  color: var(--cream-bg);
-  font-size: 11.5px;
-  font-weight: 700;
-  padding: 5px 13px;
-  border-radius: var(--radius-pill);
-  letter-spacing: 0.02em;
-}
-.tag-pill.tag-pill--light {
-  background: rgba(250, 245, 238, 0.12);
-  color: var(--cream-bg);
-  border: 1px solid rgba(250, 245, 238, 0.2);
-}
-.tag-pill.tag-pill--green {
-  background: var(--forest-surface);
-  color: var(--marigold);
-  border: 1px solid rgba(253, 184, 39, 0.3);
-}
-
-.star-icon {
-  display: inline-block;
-  color: var(--marigold);
-  font-style: normal;
-  line-height: 1;
-}
+.px-btn-red { background: var(--arcade-red); color: #ffffff; }
+.px-btn-red:hover { background: #c91414; }
+.px-btn-yellow { background: var(--coin-yellow); color: var(--ink-dark); }
+.px-btn-yellow:hover { background: #f2c316; }
+.px-btn-dark { background: var(--ink-dark); color: #ffffff; }
+.px-btn-dark:hover { background: #263240; }
+.px-btn-white { background: #ffffff; color: var(--ink-dark); }
+.px-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
 
 /* ============================================
-   HERO TOP BANNER (CLEAN & NO SCROLL BUTTON)
-   ============================================ */
-.hero-editorial {
-  background: var(--forest-green);
-  color: var(--cream-bg);
-  position: relative;
-  padding: 60px 0 65px;
-}
-.hero-editorial-grid {
-  display: grid;
-  grid-template-columns: 1.15fr 1fr;
-  gap: 36px;
-  align-items: center;
-}
-
-/* Left Terracotta Showcase Box */
-.hero-terracotta-box {
-  background: var(--terracotta);
-  border-radius: var(--radius-xl);
-  padding: 36px 36px 30px;
-  position: relative;
-  overflow: hidden;
-  box-shadow: var(--shadow-warm);
-}
-.hero-terracotta-box .sparkle-top {
-  position: absolute;
-  top: 24px; left: 24px;
-  font-size: 28px;
-  color: var(--marigold);
-}
-.hero-big-title {
-  font-family: var(--font-serif);
-  font-size: clamp(48px, 7.5vw, 84px);
-  color: var(--cream-bg);
-  text-transform: uppercase;
-  letter-spacing: -0.02em;
-  line-height: 0.95;
-  margin-bottom: 20px;
-  position: relative;
-  z-index: 2;
-}
-.hero-photo-wrap {
-  position: relative;
-  max-width: 360px;
-  margin: 0 auto;
-  z-index: 1;
-}
-.hero-photo-wrap img {
-  width: 100%;
-  border-radius: var(--radius-lg);
-  display: block;
-}
-.hero-quote-pill {
-  position: absolute;
-  bottom: 16px; left: 16px; right: 16px;
-  background: rgba(19, 43, 34, 0.88);
-  backdrop-filter: blur(8px);
-  padding: 12px 16px;
-  border-radius: var(--radius-md);
-  font-size: 12px;
-  color: var(--cream-bg);
-  line-height: 1.45;
-  border: 1px solid rgba(253, 184, 39, 0.3);
-}
-
-/* Right Outline Repeat Typography */
-.hero-meta-col {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  height: 100%;
-  padding: 20px 0;
-  position: relative;
-}
-.hero-outline-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  user-select: none;
-  pointer-events: none;
-}
-.hero-outline-text {
-  font-family: var(--font-serif);
-  font-size: clamp(44px, 6.4vw, 80px);
-  text-transform: uppercase;
-  line-height: 0.95;
-  color: transparent;
-  -webkit-text-stroke: 1.5px rgba(253, 184, 39, 0.45);
-  letter-spacing: -0.01em;
-}
-
-/* ============================================
-   STICKY NAVBAR
+   PIXEL NAVBAR
    ============================================ */
 .nav-outer {
   position: sticky;
   top: 0;
-  z-index: 300;
-  background: rgba(250, 245, 238, 0.95);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1.5px solid var(--border-green);
-  padding: 12px 0;
+  z-index: 400;
+  background: var(--ink-dark);
+  border-bottom: 4px solid var(--coin-yellow);
+  padding: 10px 0;
 }
 .nav-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 16px;
 }
 .nav-logo {
-  font-family: var(--font-serif);
-  font-size: 22px;
-  font-weight: 700;
-  color: var(--forest-green);
+  font-family: var(--font-pixel);
+  font-size: 14px;
+  color: #ffffff;
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 10px;
 }
-.nav-logo .star { color: var(--terracotta); }
+.nav-logo-badge {
+  background: var(--arcade-red);
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 4px 7px;
+  font-size: 12px;
+  box-shadow: 2px 2px 0px var(--coin-yellow);
+}
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 24px;
-  font-size: 13.5px;
+  gap: 20px;
+  font-family: var(--font-display);
+  font-size: 16px;
   font-weight: 700;
-  color: var(--forest-green);
+  color: #ffffff;
 }
 .nav-links a {
-  position: relative;
-  transition: color .2s ease;
+  padding: 4px 8px;
+  transition: color .15s ease, background .15s ease;
 }
-.nav-links a:hover { color: var(--terracotta); }
-.nav-cta { display: flex; align-items: center; gap: 12px; }
-
+.nav-links a:hover {
+  color: var(--coin-yellow);
+  background: rgba(255, 255, 255, 0.08);
+}
+.nav-cta { display: flex; align-items: center; gap: 10px; }
 .mobile-toggle {
   display: none;
-  background: transparent;
-  border: none;
+  background: var(--arcade-red);
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  padding: 6px 8px;
   cursor: pointer;
-  padding: 6px;
-  color: var(--forest-green);
 }
-.mobile-toggle svg { width: 26px; height: 26px; }
+.mobile-toggle svg { width: 22px; height: 22px; display: block; }
 
 /* ============================================
-   ABOUT / HELLO SECTION & SEAMLESS PROFILE CARD
+   HERO: 16-BIT TITLE SCREEN (MOB PSYCHO INSPIRED)
    ============================================ */
-.section-pad { padding: 90px 0; }
-.about-section {
-  background: var(--cream-bg);
-  padding: 90px 0 75px;
-}
-.about-grid {
-  display: grid;
-  grid-template-columns: 1.15fr 1fr;
-  gap: 50px;
-  align-items: center;
-}
-.about-left h2 {
-  font-size: clamp(42px, 5.5vw, 68px);
-  line-height: 1.05;
-  color: var(--forest-green);
-  margin-bottom: 22px;
-}
-.about-left p {
-  color: var(--text-muted);
-  font-size: 16px;
-  line-height: 1.7;
-  margin-bottom: 18px;
-  text-align: justify;
-}
-.about-linkedin-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: var(--terracotta);
-  color: var(--cream-bg);
-  font-size: 13.5px;
-  font-weight: 700;
-  padding: 12px 24px;
-  border-radius: var(--radius-pill);
-  box-shadow: var(--shadow-warm);
-  margin-top: 14px;
-  transition: transform .25s ease, background .25s ease;
-}
-.about-linkedin-pill:hover {
-  transform: translateY(-3px);
-  background: #c55d36;
-}
-.about-linkedin-pill svg { width: 16px; height: 16px; }
-
-/* Seamless Connected Profile & Contact Card */
-.profile-unified-card {
-  background: var(--forest-green);
-  border-radius: var(--radius-xl);
-  overflow: hidden;
-  box-shadow: var(--shadow-soft);
+.hero-title-screen {
   position: relative;
+  min-height: 580px;
+  background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 52%, var(--sky-low) 100%);
+  overflow: hidden;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
+  border-bottom: 4px solid var(--ink-dark);
 }
-.profile-photo-area {
-  padding: 28px 28px 10px;
+
+/* Pixel Clouds */
+.pixel-clouds {
+  position: absolute;
+  inset: 0 0 42% 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.cloud {
+  position: absolute;
+  background: #ffffff;
+  box-shadow:
+    16px 0 0 #ffffff, 32px 0 0 #ffffff, 48px 0 0 #ffffff,
+    -12px 12px 0 #ffffff, 60px 12px 0 #ffffff,
+    -12px 24px 0 #D8EEFA, 0 24px 0 #D8EEFA, 16px 24px 0 #D8EEFA, 32px 24px 0 #D8EEFA, 48px 24px 0 #D8EEFA, 60px 24px 0 #D8EEFA;
+  width: 24px;
+  height: 16px;
+  opacity: 0.95;
+}
+.cloud-1 { top: 44px; left: 8%; transform: scale(1.4); animation: drift 42s linear infinite; }
+.cloud-2 { top: 96px; right: 12%; transform: scale(1.8); animation: driftReverse 55s linear infinite; }
+.cloud-3 { top: 26px; left: 56%; transform: scale(1.1); animation: drift 36s linear infinite; }
+
+@keyframes drift {
+  0% { transform: translateX(-40px) scale(1.4); }
+  50% { transform: translateX(40px) scale(1.4); }
+  100% { transform: translateX(-40px) scale(1.4); }
+}
+@keyframes driftReverse {
+  0% { transform: translateX(30px) scale(1.8); }
+  50% { transform: translateX(-30px) scale(1.8); }
+  100% { transform: translateX(30px) scale(1.8); }
+}
+
+/* Hero Upper Sky Content */
+.hero-sky-content {
+  position: relative;
+  z-index: 4;
+  text-align: center;
+  padding: 46px 20px 24px;
+}
+.hero-level-pill {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  background: var(--ink-dark);
+  color: var(--coin-yellow);
+  padding: 7px 14px;
+  border: 2px solid #ffffff;
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.35);
+  margin-bottom: 18px;
+  letter-spacing: 0.06em;
+}
+.hero-3d-title {
+  font-family: var(--font-display);
+  font-size: clamp(44px, 8.2vw, 94px);
+  font-weight: 700;
+  line-height: 0.95;
+  text-transform: uppercase;
+  color: var(--arcade-red);
+  letter-spacing: 0.02em;
+  text-shadow:
+    3px 3px 0px var(--arcade-red-dark),
+    6px 6px 0px var(--arcade-red-dark),
+    9px 9px 0px var(--ink-dark),
+    -2px -2px 0px #ffffff,
+    2px -2px 0px #ffffff,
+    -2px 2px 0px #ffffff;
+  margin-bottom: 12px;
+}
+.hero-sub-100 {
+  font-family: var(--font-pixel);
+  font-size: clamp(13px, 2.2vw, 22px);
+  color: #ffffff;
+  background: var(--arcade-red);
+  display: inline-block;
+  padding: 8px 18px;
+  border: 3px solid var(--ink-dark);
+  box-shadow: 5px 5px 0px var(--ink-dark);
+  letter-spacing: 0.06em;
+}
+
+/* Pixel Hillside Foreground (Grass + Stairs + Menu) */
+.hero-grass-stage {
+  position: relative;
+  z-index: 3;
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.04) 0 12px, transparent 12px 24px),
+    linear-gradient(180deg, var(--grass-light) 0%, var(--grass-mid) 55%, var(--grass-dark) 100%);
+  border-top: 6px solid var(--grass-dark);
+  padding: 36px 24px 42px;
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-grass-stage::before {
+  content: '';
+  position: absolute;
+  top: -12px;
+  left: 0; right: 0;
+  height: 10px;
+  background: repeating-linear-gradient(90deg, var(--grass-light) 0 16px, var(--grass-mid) 16px 24px, transparent 24px 32px);
+}
+/* Pixel Stairs on the Right (Reference Homage) */
+.pixel-stairs {
+  position: absolute;
+  right: 8%;
+  top: -6px;
+  bottom: 0;
+  width: 110px;
+  background: repeating-linear-gradient(
+    180deg,
+    #C9D0D6 0px, #C9D0D6 12px,
+    #8F98A0 12px, #8F98A0 18px
+  );
+  border-left: 4px solid var(--ink-dark);
+  border-right: 4px solid var(--ink-dark);
+  transform: skewX(14deg);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+/* Pixel Runner / Spirit Sprite Accent */
+.pixel-menu-layout {
+  position: relative;
+  z-index: 5;
+  max-width: 980px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 30px;
+  align-items: center;
+}
+
+/* Arcade Menu Box ("Start Game / Options") */
+.arcade-menu-box {
+  background: rgba(21, 28, 36, 0.88);
+  border: 4px solid #ffffff;
+  box-shadow: 8px 8px 0px var(--ink-dark);
+  padding: 24px 28px;
+  max-width: 520px;
+  width: 100%;
+  margin: 0 auto;
+}
+.arcade-menu-prompt {
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  color: var(--coin-yellow);
+  margin-bottom: 14px;
+  letter-spacing: 0.06em;
+}
+.arcade-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.arcade-menu-link {
+  font-family: var(--font-pixel);
+  font-size: clamp(12px, 1.8vw, 15px);
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px;
+  transition: color .1s ease, transform .1s ease, background .1s ease;
+}
+.arcade-menu-cursor {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  color: var(--spirit-green);
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity .1s ease, transform .1s ease;
+  font-size: 16px;
+}
+.arcade-menu-link.active,
+.arcade-menu-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+}
+.arcade-menu-link.active .arcade-menu-cursor,
+.arcade-menu-link:hover .arcade-menu-cursor {
+  opacity: 1;
+  transform: translateX(0);
+  animation: bob 0.6s steps(2) infinite;
+}
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+.hero-portrait-mini {
+  background: var(--panel-dark);
+  border: 4px solid #ffffff;
+  box-shadow: 6px 6px 0px var(--ink-dark);
+  padding: 10px;
+  text-align: center;
+  max-width: 200px;
+}
+.hero-portrait-mini img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  object-position: top;
+  background: var(--sky-mid);
+  border: 3px solid var(--ink-dark);
+  margin: 0 auto 8px;
+}
+.hero-portrait-mini span {
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  color: var(--spirit-green);
+  display: block;
+}
+
+.hero-bottom-credits {
+  position: absolute;
+  bottom: 10px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.65);
+  z-index: 4;
+  pointer-events: none;
+}
+
+/* ============================================
+   SECTION HEADERS & RPG FRAMES
+   ============================================ */
+.section-pad { padding: 72px 0; }
+.section-alt {
+  background: var(--panel-sky);
+  border-top: 4px solid var(--ink-dark);
+  border-bottom: 4px solid var(--ink-dark);
+}
+.section-dark {
+  background: var(--ink-dark);
+  color: #ffffff;
+  border-top: 4px solid var(--coin-yellow);
+  border-bottom: 4px solid var(--coin-yellow);
+}
+
+.px-section-head {
+  margin-bottom: 36px;
+}
+.px-stage-tag {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  background: var(--arcade-red);
+  color: #ffffff;
+  padding: 6px 12px;
+  border: 2px solid var(--ink-dark);
+  box-shadow: 3px 3px 0px var(--ink-dark);
+  margin-bottom: 12px;
+}
+.section-dark .px-stage-tag {
+  border-color: #ffffff;
+  box-shadow: 3px 3px 0px var(--coin-yellow);
+}
+.px-section-head h2 {
+  font-size: clamp(28px, 4.2vw, 44px);
+  line-height: 1.1;
+  color: var(--ink-dark);
+}
+.section-dark .px-section-head h2 { color: #ffffff; }
+.px-section-head p {
+  color: var(--text-muted);
+  font-size: 15.5px;
+  margin-top: 8px;
+  max-width: 680px;
+}
+.section-dark .px-section-head p { color: var(--text-light-sub); }
+
+/* ============================================
+   PLAYER PROFILE / ABOUT (RPG CHARACTER SHEET)
+   ============================================ */
+.player-grid {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+.player-card {
+  background: var(--panel-dark);
+  color: #ffffff;
+  border: 4px solid var(--ink-dark);
+  box-shadow: var(--px-shadow-lg);
+}
+.player-card-top {
+  background: var(--sky-mid);
+  padding: 20px 20px 0;
+  border-bottom: 4px solid var(--ink-dark);
   position: relative;
   display: flex;
   justify-content: center;
 }
-.profile-photo-area .profile-img {
-  width: 100%;
-  max-width: 320px;
-  border-radius: var(--radius-lg);
+.player-card-top img {
+  width: 240px;
+  height: auto;
   display: block;
 }
-.about-floating-tag-1 {
+.player-loc-badge {
   position: absolute;
-  top: 140px; left: 10px;
-  background: var(--marigold);
-  color: var(--charcoal);
-  font-size: 11.5px;
-  font-weight: 800;
-  padding: 6px 16px;
-  border-radius: var(--radius-pill);
-  box-shadow: var(--shadow-yellow);
-  z-index: 5;
+  top: 12px; left: 12px;
+  background: var(--coin-yellow);
+  color: var(--ink-dark);
+  font-family: var(--font-pixel);
+  font-size: 8.5px;
+  padding: 5px 8px;
+  border: 2px solid var(--ink-dark);
+  box-shadow: 2px 2px 0px var(--ink-dark);
 }
-.about-floating-tag-2 {
-  position: absolute;
-  top: 210px; right: 10px;
-  background: var(--marigold);
-  color: var(--charcoal);
-  font-size: 11.5px;
-  font-weight: 800;
-  padding: 6px 16px;
-  border-radius: var(--radius-pill);
-  box-shadow: var(--shadow-yellow);
-  z-index: 5;
+.player-card-body {
+  padding: 22px;
 }
-.profile-contact-buttons-area {
-  background: var(--charcoal);
-  padding: 24px;
+.xp-bar-wrap {
+  margin-bottom: 16px;
+}
+.xp-bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-pixel);
+  font-size: 9.5px;
+  color: var(--coin-yellow);
+  margin-bottom: 6px;
+}
+.xp-bar-track {
+  height: 14px;
+  background: #0d131a;
+  border: 2px solid #ffffff;
+  padding: 2px;
+}
+.xp-bar-fill {
+  height: 100%;
+  width: 86.75%;
+  background: var(--spirit-green);
+}
+.quick-connect-list {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  margin-top: 14px;
 }
-.profile-contact-header {
-  font-size: 18px;
-  color: var(--cream-bg);
-  font-family: var(--font-serif);
-  margin-bottom: 4px;
+.px-connect-btn {
   display: flex;
   align-items: center;
   justify-content: space-between;
-}
-.location-badge {
-  font-size: 12px;
+  background: #273444;
+  border: 2px solid #ffffff;
+  padding: 10px 14px;
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 15px;
   font-weight: 700;
-  color: var(--marigold);
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
+  transition: transform .1s steps(2), background .15s ease;
 }
-.btn-contact-action {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background: var(--charcoal-soft);
-  border: 1px solid rgba(250, 245, 238, 0.15);
-  border-radius: var(--radius-pill);
-  padding: 10px 18px;
-  color: var(--cream-bg);
-  font-size: 13px;
-  font-weight: 700;
-  transition: all .22s ease;
-  cursor: pointer;
-  text-decoration: none;
+.px-connect-btn:hover {
+  background: var(--arcade-red);
+  transform: translate(-2px, -2px);
+  box-shadow: 3px 3px 0px var(--coin-yellow);
 }
-.btn-contact-action:hover {
-  background: var(--forest-green);
-  border-color: var(--marigold);
-  transform: translateX(4px);
-  color: var(--marigold);
-}
-.btn-contact-action-left {
+.px-connect-left {
   display: flex;
   align-items: center;
   gap: 10px;
 }
-.btn-contact-action-left svg { width: 15px; height: 15px; stroke: var(--marigold); }
+.px-connect-left svg { width: 16px; height: 16px; stroke: var(--coin-yellow); }
+
+/* RPG Dialog Bio Box */
+.rpg-dialog-box {
+  background: #ffffff;
+  border: var(--px-border);
+  box-shadow: var(--px-shadow);
+  padding: 28px 30px;
+  margin-bottom: 24px;
+}
+.rpg-dialog-box h3 {
+  font-size: 26px;
+  color: var(--arcade-red);
+  margin-bottom: 12px;
+}
+.rpg-dialog-box p {
+  color: var(--text-muted);
+  font-size: 15.5px;
+  line-height: 1.75;
+  margin-bottom: 14px;
+  text-align: justify;
+}
+.rpg-dialog-box p:last-child { margin-bottom: 0; }
+
+.stats-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.stat-px-box {
+  background: #ffffff;
+  border: var(--px-border);
+  box-shadow: var(--px-shadow-sm);
+  padding: 18px 14px;
+  text-align: center;
+}
+.stat-px-num {
+  font-family: var(--font-pixel);
+  font-size: 18px;
+  color: var(--arcade-red);
+  margin-bottom: 6px;
+}
+.stat-px-lbl {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
 
 /* ============================================
-   RESUME & SPLIT EXPERIENCE / ORGANIZATION
+   QUEST LOG: WORK EXPERIENCE, EDUCATION & ORG
    ============================================ */
-.resume-section {
-  background: var(--forest-green);
-  color: var(--cream-bg);
-  padding: 95px 0;
-  position: relative;
-}
-.resume-grid {
+.quest-columns {
   display: grid;
-  grid-template-columns: 1.05fr 1fr;
-  gap: 36px;
-}
-
-.resume-left-col, .resume-right-col {
-  display: flex;
-  flex-direction: column;
+  grid-template-columns: 1.15fr 1fr;
   gap: 30px;
 }
-
-/* Education Block */
-.edu-block {
-  background: var(--forest-surface);
-  border: 1.5px solid var(--border-light);
-  border-radius: var(--radius-xl);
-  padding: 34px 30px;
+.quest-panel {
+  background: #ffffff;
+  border: var(--px-border);
+  box-shadow: var(--px-shadow);
+  padding: 28px;
+  margin-bottom: 26px;
 }
-.edu-block h3 {
-  font-size: 28px;
-  color: var(--marigold);
-  margin-bottom: 18px;
+.quest-panel:last-child { margin-bottom: 0; }
+.quest-panel--highlight {
+  background: #FFF9E6;
+}
+.quest-panel-title {
+  font-size: 24px;
+  color: var(--ink-dark);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 3px dashed var(--ink-dark);
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
 }
-.timeline-item {
+.quest-entry {
   display: flex;
-  gap: 14px;
-  margin-bottom: 16px;
+  gap: 16px;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #e2e8f0;
 }
-.timeline-item:last-child { margin-bottom: 0; }
-.timeline-star {
-  color: var(--terracotta);
-  font-size: 18px;
-  margin-top: 2px;
+.quest-entry:last-of-type {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+.quest-logo {
+  width: 54px;
+  height: 54px;
+  border: 3px solid var(--ink-dark);
+  background: #ffffff;
   flex-shrink: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-.timeline-year {
-  font-family: var(--font-serif);
-  font-size: 16px;
-  font-weight: 700;
-  color: var(--marigold);
-  min-width: 100px;
-  flex-shrink: 0;
+.quest-logo img { width: 100%; height: 100%; object-fit: cover; }
+.quest-badge-active {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 8.5px;
+  background: var(--spirit-green);
+  color: var(--ink-dark);
+  border: 2px solid var(--ink-dark);
+  padding: 3px 8px;
+  margin-bottom: 6px;
 }
-.timeline-details b {
-  display: block;
-  font-size: 15.5px;
-  color: var(--cream-bg);
+.quest-badge-period {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 8.5px;
+  background: var(--coin-yellow);
+  color: var(--ink-dark);
+  border: 2px solid var(--ink-dark);
+  padding: 3px 8px;
+  margin-bottom: 6px;
+}
+.quest-details h4 {
+  font-size: 19px;
+  color: var(--ink-dark);
   margin-bottom: 2px;
 }
-.timeline-details span {
-  display: block;
-  font-size: 13.5px;
-  color: var(--text-light-sub);
-  line-height: 1.5;
-}
-
-/* Work / Internship Experience Block (Marigold Yellow) */
-.exp-block-yellow {
-  background: var(--marigold);
-  color: var(--charcoal);
-  border-radius: var(--radius-xl);
-  padding: 34px 30px;
-  box-shadow: var(--shadow-yellow);
-}
-.exp-block-yellow h3 {
-  font-size: 28px;
-  color: var(--charcoal);
-  margin-bottom: 18px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.exp-block-yellow .timeline-star { color: var(--terracotta); }
-.exp-block-yellow .timeline-year { color: var(--charcoal); font-weight: 800; }
-.exp-block-yellow .timeline-details b { color: var(--charcoal); font-size: 15.5px; }
-.exp-block-yellow .timeline-details span { color: #353b37; }
-
-/* Organizational Leadership Block (Terracotta Warm Card) */
-.org-block-warm {
-  background: var(--forest-surface);
-  border: 1.5px solid var(--border-light);
-  border-radius: var(--radius-xl);
-  padding: 34px 30px;
-}
-.org-block-warm h3 {
-  font-size: 28px;
-  color: var(--marigold);
-  margin-bottom: 18px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.exp-tag-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 20px;
-  padding-top: 16px;
-  border-top: 1.5px dashed rgba(20, 23, 21, 0.2);
-}
-.org-tag-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 20px;
-  padding-top: 16px;
-  border-top: 1.5px dashed var(--border-light);
-}
-
-/* Technical Skills Card (Clean without watermark & no coding/lang pills) */
-.skills-card-clean {
-  background: var(--forest-surface);
-  border: 1.5px solid var(--border-light);
-  border-radius: var(--radius-xl);
-  padding: 34px 30px;
-}
-.skills-card-clean h3 {
-  font-size: 28px;
-  color: var(--marigold);
-  margin-bottom: 16px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.skill-category-label {
+.quest-org {
   font-size: 13.5px;
   font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--cream-bg);
-  margin: 18px 0 10px;
+  color: var(--arcade-red);
+  margin-bottom: 4px;
+}
+.quest-meta {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+.quest-desc {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+.px-tags-row {
   display: flex;
-  align-items: center;
-  gap: 6px;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+.px-tag {
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 700;
+  background: var(--ink-dark);
+  color: var(--coin-yellow);
+  padding: 4px 11px;
+  border: 2px solid var(--ink-dark);
 }
 
-.software-icons-grid {
+/* ============================================
+   INVENTORY: TECHNICAL SKILLS
+   ============================================ */
+.inventory-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin-bottom: 22px;
+  gap: 14px;
+  margin: 22px 0;
 }
-.software-tile {
-  background: var(--forest-deep);
-  border: 1.5px solid var(--border-light);
-  border-radius: var(--radius-md);
+.inv-slot {
+  background: var(--panel-cream);
+  border: 3px solid var(--ink-dark);
+  box-shadow: 3px 3px 0px var(--ink-dark);
   padding: 14px 8px;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
-  transition: transform .2s ease, border-color .2s ease;
-}
-.software-tile:hover {
-  transform: translateY(-3px);
-  border-color: var(--marigold);
-}
-.software-tile img {
-  width: 32px; height: 32px;
-  object-fit: contain;
-}
-.software-tile span {
-  font-size: 11.5px;
-  font-weight: 700;
-  color: var(--cream-bg);
-}
-
-.coding-pills-list {
-  display: flex;
-  flex-wrap: wrap;
   gap: 8px;
+  transition: transform .1s steps(2), background .15s ease;
 }
+.inv-slot:hover {
+  transform: translate(-2px, -2px);
+  background: #FFF9E6;
+}
+.inv-slot img { width: 34px; height: 34px; object-fit: contain; }
+.inv-slot span { font-family: var(--font-display); font-size: 13px; font-weight: 700; color: var(--ink-dark); }
 
 /* ============================================
-   PROJECTS SHOWCASE SECTION
+   COMPLETED QUESTS: 4 PROJECTS GRID
    ============================================ */
-.projects-section {
-  background: var(--cream-bg);
-  padding: 95px 0;
-}
-.section-header-center {
-  text-align: center;
-  max-width: 680px;
-  margin: 0 auto 50px;
-}
-.section-header-center .star-accent {
-  font-size: 26px;
-  color: var(--terracotta);
-  display: inline-block;
-  margin-bottom: 6px;
-}
-.section-header-center h2 {
-  font-size: clamp(34px, 4.6vw, 54px);
-  color: var(--forest-green);
-  text-transform: uppercase;
-  letter-spacing: -0.01em;
-}
-.section-header-center p {
-  color: var(--text-muted);
-  font-size: 16px;
-  margin-top: 10px;
-}
-
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 32px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
 }
 .project-card {
-  background: var(--cream-card);
-  border: 1.5px solid var(--border-green);
-  border-radius: var(--radius-xl);
-  overflow: hidden;
-  box-shadow: var(--shadow-card);
+  background: #ffffff;
+  border: var(--px-border);
+  box-shadow: var(--px-shadow);
   display: flex;
   flex-direction: column;
-  transition: transform .28s ease, box-shadow .28s ease;
+  transition: transform .15s steps(3), box-shadow .15s steps(3);
 }
 .project-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow-soft);
+  transform: translate(-3px, -3px);
+  box-shadow: var(--px-shadow-lg);
 }
 .project-thumb-wrap {
   position: relative;
   aspect-ratio: 16 / 10;
-  background: #0f1d18;
+  background: var(--ink-dark);
+  border-bottom: 3px solid var(--ink-dark);
   overflow: hidden;
 }
 .project-thumb-wrap img {
   width: 100%; height: 100%;
   object-fit: cover;
-  transition: transform .4s ease;
 }
-.project-card:hover .project-thumb-wrap img {
-  transform: scale(1.03);
+.project-stage-badge {
+  position: absolute;
+  top: 12px; left: 12px;
+  background: var(--arcade-red);
+  color: #ffffff;
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  padding: 6px 10px;
+  border: 2px solid var(--ink-dark);
+  box-shadow: 3px 3px 0px var(--ink-dark);
 }
 .project-status-badge {
   position: absolute;
-  top: 14px; right: 14px;
-  background: var(--forest-green);
-  color: var(--marigold);
-  font-size: 11px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  padding: 5px 12px;
-  border-radius: var(--radius-pill);
-  border: 1px solid rgba(253, 184, 39, 0.4);
+  top: 12px; right: 12px;
+  background: var(--spirit-green);
+  color: var(--ink-dark);
+  font-family: var(--font-pixel);
+  font-size: 8.5px;
+  padding: 6px 10px;
+  border: 2px solid var(--ink-dark);
+  box-shadow: 3px 3px 0px var(--ink-dark);
 }
 .project-body {
-  padding: 28px;
+  padding: 24px;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
 }
 .project-body h3 {
   font-size: 22px;
-  color: var(--forest-green);
+  color: var(--ink-dark);
   margin-bottom: 10px;
   line-height: 1.25;
 }
 .project-body p {
   color: var(--text-muted);
   font-size: 14px;
-  line-height: 1.6;
+  line-height: 1.65;
   margin-bottom: 18px;
   text-align: justify;
 }
@@ -841,278 +910,233 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .project-tags-wrap span {
   font-size: 11.5px;
   font-weight: 700;
-  background: var(--cream-surface);
-  color: var(--forest-green);
-  padding: 4px 11px;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--border-green);
+  background: var(--panel-sky);
+  color: var(--ink-dark);
+  padding: 4px 10px;
+  border: 2px solid var(--ink-dark);
 }
 
 /* ============================================
-   CERTIFICATES & CREDENTIALS
+   ACHIEVEMENTS: CERTIFICATES
    ============================================ */
-.certs-section {
-  background: var(--cream-surface);
-  padding: 95px 0;
-  border-top: 1.5px solid var(--border-green);
-  border-bottom: 1.5px solid var(--border-green);
-}
 .certs-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 26px;
-  margin-top: 40px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
 }
 .cert-card {
-  background: var(--cream-card);
-  border: 1.5px solid var(--border-green);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  box-shadow: var(--shadow-card);
+  background: #ffffff;
+  border: var(--px-border);
+  box-shadow: var(--px-shadow-sm);
   display: flex;
   flex-direction: column;
-  transition: transform .25s ease, box-shadow .25s ease;
+  transition: transform .15s steps(2);
 }
 .cert-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-soft);
+  transform: translate(-2px, -2px);
+  box-shadow: var(--px-shadow);
 }
 .cert-thumb-box {
-  position: relative;
   aspect-ratio: 16 / 10;
-  background: #111;
+  background: var(--ink-dark);
+  border-bottom: 3px solid var(--ink-dark);
   overflow: hidden;
 }
-.cert-thumb-box img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-}
+.cert-thumb-box img { width: 100%; height: 100%; object-fit: cover; }
 .cert-body {
-  padding: 20px;
+  padding: 18px;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
 }
 .cert-body h4 {
-  font-size: 16px;
-  color: var(--forest-green);
+  font-size: 17px;
+  color: var(--ink-dark);
   margin-bottom: 4px;
   line-height: 1.3;
 }
 .cert-issuer {
   font-size: 12.5px;
   font-weight: 700;
-  color: var(--terracotta);
-  margin-bottom: 8px;
+  color: var(--arcade-red);
+  margin-bottom: 12px;
 }
 .cert-link-btn {
   margin-top: auto;
-  font-size: 12.5px;
+  font-family: var(--font-display);
+  font-size: 13.5px;
   font-weight: 700;
-  color: var(--forest-green);
+  color: var(--ink-dark);
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding-top: 10px;
+  gap: 6px;
 }
-.cert-link-btn:hover { color: var(--terracotta); }
+.cert-link-btn:hover { color: var(--arcade-red); }
 .cert-link-btn svg { width: 14px; height: 14px; }
 
 /* ============================================
-   CONTACT SECTION (BUTTON-BASED REACH)
+   SAVE POINT: CONTACT TERMINAL
    ============================================ */
-.contact-section {
-  background: var(--forest-green);
-  color: var(--cream-bg);
-  padding: 95px 0;
-  position: relative;
-}
-.contact-panel {
+.contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 50px;
+  gap: 40px;
   align-items: center;
-}
-.contact-left h2 {
-  font-size: clamp(34px, 4.6vw, 54px);
-  color: var(--cream-bg);
-  margin-bottom: 16px;
-}
-.contact-left p {
-  color: var(--text-light-sub);
-  font-size: 16px;
-  line-height: 1.65;
-  margin-bottom: 24px;
 }
 .contact-buttons-stack {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  margin-top: 24px;
 }
 .contact-pill-btn {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: var(--forest-surface);
-  border: 1.5px solid var(--border-light);
-  border-radius: var(--radius-pill);
-  padding: 14px 22px;
-  color: var(--cream-bg);
-  font-size: 14px;
+  background: var(--panel-dark);
+  border: 3px solid #ffffff;
+  box-shadow: 4px 4px 0px var(--coin-yellow);
+  padding: 13px 20px;
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 15px;
   font-weight: 700;
-  transition: transform .22s ease, border-color .22s ease, background .22s ease;
-  cursor: pointer;
-  text-decoration: none;
+  transition: transform .1s steps(2), background .15s ease;
 }
 .contact-pill-btn:hover {
-  transform: translateX(6px);
-  border-color: var(--marigold);
-  background: var(--forest-card);
-  color: var(--marigold);
+  background: var(--arcade-red);
+  transform: translate(-2px, -2px);
 }
-.contact-pill-btn-left {
+.contact-pill-left {
   display: flex;
   align-items: center;
   gap: 12px;
 }
-.contact-pill-btn-left svg { width: 18px; height: 18px; stroke: var(--marigold); }
+.contact-pill-left svg { width: 18px; height: 18px; stroke: var(--coin-yellow); }
 
-/* Contact Form */
 .contact-form-box {
-  background: var(--forest-surface);
-  border: 1.5px solid var(--border-light);
-  border-radius: var(--radius-xl);
-  padding: 34px;
+  background: #ffffff;
+  color: var(--ink-dark);
+  border: 4px solid var(--coin-yellow);
+  box-shadow: 8px 8px 0px #000000;
+  padding: 30px;
 }
-.form-field {
-  margin-bottom: 16px;
-}
+.form-field { margin-bottom: 16px; }
 .form-field label {
   display: block;
-  font-size: 12px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--marigold);
-  margin-bottom: 6px;
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  color: var(--ink-dark);
+  margin-bottom: 8px;
 }
 .form-field input, .form-field textarea {
   width: 100%;
-  background: var(--forest-deep);
-  border: 1.5px solid var(--border-light);
-  border-radius: var(--radius-md);
-  padding: 12px 16px;
-  color: var(--cream-bg);
+  padding: 11px 14px;
+  border: 3px solid var(--ink-dark);
   font-family: var(--font-sans);
   font-size: 14px;
-  transition: border-color .2s ease;
+  background: var(--panel-cream);
+  color: var(--ink-dark);
 }
-.form-field input:focus, .form-field textarea:focus {
-  outline: none;
-  border-color: var(--marigold);
-}
-.form-field textarea { min-height: 110px; resize: vertical; }
-
+.form-field textarea { min-height: 105px; resize: vertical; }
 .form-feedback-modal {
   display: none;
-  background: var(--forest-deep);
-  border: 1.5px solid var(--marigold);
-  border-radius: var(--radius-md);
-  padding: 14px 18px;
   margin-top: 14px;
-  font-size: 13.5px;
-  color: var(--cream-bg);
-  text-align: center;
+  padding: 12px 14px;
+  background: #d1fae5;
+  border: 2px solid var(--ink-dark);
+  color: #065f46;
+  font-size: 13px;
+  font-weight: 700;
 }
 
-/* Footer */
+/* ============================================
+   FOOTER & TO TOP
+   ============================================ */
 footer {
-  background: var(--forest-deep);
-  color: var(--cream-bg);
-  padding: 40px 0 25px;
-  border-top: 1px solid var(--border-light);
+  background: #0d131a;
+  color: #ffffff;
+  padding: 32px 0;
 }
 .footer-inner {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 18px;
 }
 .footer-logo {
-  font-family: var(--font-serif);
-  font-size: 20px;
-  font-weight: 700;
-  color: var(--cream-bg);
+  font-family: var(--font-pixel);
+  font-size: 12px;
+  color: var(--coin-yellow);
 }
-.footer-logo .star { color: var(--terracotta); }
 .footer-links {
   display: flex;
-  gap: 20px;
-  font-size: 13px;
+  gap: 18px;
+  font-family: var(--font-display);
+  font-size: 15px;
   font-weight: 700;
   color: var(--text-light-sub);
 }
-.footer-links a:hover { color: var(--marigold); }
-.footer-copy {
-  font-size: 12px;
-  color: rgba(250, 245, 238, 0.6);
-}
+.footer-links a:hover { color: var(--coin-yellow); }
+.footer-copy { font-size: 12.5px; color: var(--text-muted); }
 
 .totop {
   position: fixed;
-  right: 20px; bottom: 20px;
+  bottom: 24px; right: 24px;
   width: 44px; height: 44px;
-  border-radius: 50%;
-  background: var(--marigold);
-  color: var(--charcoal);
-  display: flex; align-items: center; justify-content: center;
-  box-shadow: var(--shadow-yellow);
-  opacity: 0; pointer-events: none;
-  transform: translateY(10px);
-  transition: opacity .3s ease, transform .3s ease;
-  z-index: 200;
+  background: var(--arcade-red);
+  color: #ffffff;
+  border: 3px solid var(--ink-dark);
+  box-shadow: 4px 4px 0px var(--ink-dark);
   cursor: pointer;
-  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .2s ease, transform .1s steps(2);
+  z-index: 500;
 }
-.totop.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
-.totop svg { width: 18px; height: 18px; stroke: var(--charcoal); }
+.totop.show { opacity: 1; visibility: visible; }
+.totop:hover { transform: translate(-2px, -2px); background: var(--coin-yellow); color: var(--ink-dark); }
+.totop svg { width: 20px; height: 20px; }
 
 .reveal {
   opacity: 0;
-  transform: translateY(22px);
-  transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1);
+  transform: translateY(18px);
+  transition: opacity .5s ease, transform .5s steps(5);
 }
 .reveal.in { opacity: 1; transform: translateY(0); }
 
-/* Responsive */
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
 @media (max-width: 960px) {
-  .hero-editorial-grid { grid-template-columns: 1fr; }
-  .about-grid { grid-template-columns: 1fr; }
-  .resume-grid { grid-template-columns: 1fr; }
+  .player-grid { grid-template-columns: 1fr; }
+  .quest-columns { grid-template-columns: 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
-  .contact-panel { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .pixel-menu-layout { grid-template-columns: 1fr; justify-items: center; }
+  .pixel-stairs { display: none; }
 }
 @media (max-width: 768px) {
-  .nav-links { display: none; }
-  .nav-links.mobile-open {
-    display: flex;
+  .nav-links {
+    display: none;
     flex-direction: column;
     position: absolute;
     top: 100%; left: 0; right: 0;
-    background: var(--cream-bg);
-    padding: 20px;
-    border-bottom: 1.5px solid var(--border-green);
-    box-shadow: var(--shadow-card);
+    background: var(--ink-dark);
+    padding: 18px 24px;
+    border-bottom: 4px solid var(--coin-yellow);
+    gap: 12px;
   }
+  .nav-links.mobile-open { display: flex; }
   .mobile-toggle { display: block; }
-  .hero-terracotta-box { padding: 24px 20px; }
-  .about-section { padding: 60px 0; }
-  .resume-section { padding: 60px 0; }
-  .projects-section { padding: 60px 0; }
-  .contact-section { padding: 60px 0; }
-  .software-icons-grid { grid-template-columns: repeat(3, 1fr); }
-  .hero-big-title { font-size: 42px; }
+  .section-pad { padding: 52px 0; }
+  .inventory-grid { grid-template-columns: repeat(2, 1fr); }
+  .stats-mini-grid { grid-template-columns: 1fr; }
+  .hero-bottom-credits { display: none; }
 }
 </style>
 </head>
@@ -1121,9 +1145,9 @@ footer {
 <!-- Preloader -->
 <div class="preloader" id="preloader">
   <div class="preloader-inner">
-    <div class="preloader-logo"><span class="star">✦</span>KAFA</div>
+    <div class="preloader-logo">LOADING WORLD...</div>
     <div class="preloader-bar-bg"><div class="preloader-progress" id="preloaderProgress"></div></div>
-    <div class="preloader-subtitle">Data Analyst Portfolio</div>
+    <div class="preloader-subtitle">KAFA AL GANIYU // LVL 26</div>
   </div>
 </div>
 
@@ -1131,56 +1155,27 @@ footer {
 <div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- ============================================
-     HERO TOP BANNER (NO SCROLL BUTTON)
-     ============================================ -->
-<header class="hero-editorial" id="hero">
-  <div class="wrap">
-    <div class="hero-editorial-grid">
-      <!-- Left Terracotta Box -->
-      <div class="hero-terracotta-box reveal">
-        <span class="sparkle-top">✦</span>
-        <h1 class="hero-big-title">PORTFOLIO</h1>
-        <div class="hero-photo-wrap">
-          <img src="public/foto1.png" alt="Kafa Al Ganiyu" onerror="this.onerror=null; this.src='foto1.png';">
-          <div class="hero-quote-pill">
-            Passionate Data Analyst translating complex raw data into actionable executive insights &amp; business intelligence solutions.
-          </div>
-        </div>
-      </div>
-
-      <!-- Right Outline Stack -->
-      <div class="hero-meta-col reveal">
-        <div class="hero-outline-stack">
-          <div class="hero-outline-text">PORTFOLIO</div>
-          <div class="hero-outline-text">PORTFOLIO</div>
-          <div class="hero-outline-text">PORTFOLIO</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</header>
-
-<!-- ============================================
-     STICKY NAVBAR
+     PIXEL NAVBAR
      ============================================ -->
 <div class="nav-outer">
   <div class="wrap">
     <nav class="nav-inner">
-      <a href="#hero" class="nav-logo"><span class="star">✦</span> Kafa Al Ganiyu</a>
-      
+      <a href="#hero" class="nav-logo">
+        <span class="nav-logo-badge">K</span>
+        <span>KAFA.100</span>
+      </a>
       <div class="nav-links" id="navLinks">
-        <a href="#about">About me</a>
-        <a href="#resume">Education &amp; Exp</a>
+        <a href="#about">Stats</a>
+        <a href="#quest-log">Quests</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#certificates">Certificates</a>
-        <a href="#contact">Contact</a>
+        <a href="#certificates">Badges</a>
+        <a href="#contact">Save Point</a>
       </div>
-
       <div class="nav-cta">
-        <a href="#contact" class="btn btn-yellow">Get in touch!</a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle mobile menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <a href="#contact" class="px-btn px-btn-yellow" style="padding: 7px 14px; font-size: 13px;">PRESS START</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </nav>
@@ -1188,213 +1183,138 @@ footer {
 </div>
 
 <!-- ============================================
-     ABOUT / HELLO SECTION & SEAMLESS PROFILE CARD
+     HERO: 16-BIT PIXEL TITLE SCREEN
      ============================================ -->
-<section class="section-pad about-section" id="about">
-  <div class="wrap">
-    <div class="about-grid">
-      <div class="about-left reveal">
-        <h2>Hello,<br>I'm Kafa !</h2>
-        <p>
-          I am a <strong>Data Analyst</strong> and Information Systems student at UIN Syarif Hidayatullah Jakarta with extensive leadership experience in institutional data governance. Skilled in <strong>Power BI, PostgreSQL, SQL, KNIME, Excel, Tableau, and Looker</strong>.
-        </p>
-        <p>
-          Backed by strong analytical problem-solving and stakeholder coordination, I specialize in engineering clean ETL data pipelines and designing high-impact executive dashboards that turn raw records into strategic decisions.
-        </p>
-        <div>
-          <a href="https://www.linkedin.com/in/kafaalganiyu/" target="_blank" rel="noopener" class="about-linkedin-pill">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-            linkedin.com/in/kafaalganiyu/
+<header class="hero-title-screen" id="hero">
+  <div class="pixel-clouds">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+  </div>
+
+  <div class="hero-sky-content">
+    <div class="wrap">
+      <div class="hero-level-pill">PLAYER 1 : INFORMATION SYSTEMS &amp; DATA ANALYTICS</div>
+      <h1 class="hero-3d-title">KAFA AL GANIYU</h1>
+      <div class="hero-sub-100">DATA ANALYST · 100%</div>
+    </div>
+  </div>
+
+  <div class="hero-grass-stage">
+    <div class="pixel-stairs" aria-hidden="true"></div>
+    <div class="pixel-menu-layout">
+      <div class="arcade-menu-box">
+        <div class="arcade-menu-prompt">&gt; SELECT MISSION TO CONTINUE:</div>
+        <div class="arcade-menu-list">
+          <a href="#projects" class="arcade-menu-link active">
+            <span class="arcade-menu-cursor">▶</span>
+            <span>Start Game (4 Projects)</span>
+          </a>
+          <a href="#quest-log" class="arcade-menu-link">
+            <span class="arcade-menu-cursor">▶</span>
+            <span>Quest Log (Roote Trails &amp; Exp)</span>
+          </a>
+          <a href="#about" class="arcade-menu-link">
+            <span class="arcade-menu-cursor">▶</span>
+            <span>Player Stats &amp; Bio</span>
+          </a>
+          <a href="#contact" class="arcade-menu-link">
+            <span class="arcade-menu-cursor">▶</span>
+            <span>Options / Contact Me</span>
           </a>
         </div>
       </div>
 
-      <!-- Seamless Profile & Contact Action Buttons Card -->
-      <div class="reveal">
-        <div class="profile-unified-card">
-          <div class="profile-photo-area">
-            <img src="public/foto2.png" alt="Kafa Al Ganiyu Portrait" class="profile-img" onerror="this.onerror=null; this.src='foto2.png';">
-            <div class="about-floating-tag-1">DKI Jakarta, Indonesia</div>
-            <div class="about-floating-tag-2">Data Analyst</div>
-          </div>
-          
-          <div class="profile-contact-buttons-area">
-            <div class="profile-contact-header">
-              <span>Quick Connect</span>
-              <span class="location-badge">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                DKI Jakarta, Indonesia
-              </span>
-            </div>
+      <div class="hero-portrait-mini">
+        <img src="public/foto1.png" alt="Kafa Al Ganiyu Avatar" onerror="this.onerror=null; this.src='foto1.png';">
+        <span>STATUS: ONLINE</span>
+      </div>
+    </div>
 
-            <!-- Action Buttons for Contact -->
-            <a href="mailto:alganiyukafaa@gmail.com" class="btn-contact-action">
-              <div class="btn-contact-action-left">
+    <div class="hero-bottom-credits">
+      <span>© 2026 KAFA AL GANIYU</span>
+      <span>@KAFAALGANIYU_ · JAKARTA</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================
+     SECTION 1: PLAYER STATS & BIO (ABOUT)
+     ============================================ -->
+<section class="section-pad" id="about">
+  <div class="wrap">
+    <div class="px-section-head reveal">
+      <span class="px-stage-tag">STAGE 01 : CHARACTER PROFILE</span>
+      <h2>Hello, I'm Kafa!</h2>
+      <p>Data Analyst, Data Entry &amp; Management Intern at Roote Trails, and Information Systems student at UIN Syarif Hidayatullah Jakarta.</p>
+    </div>
+
+    <div class="player-grid">
+      <!-- Character Card -->
+      <div class="player-card reveal">
+        <div class="player-card-top">
+          <span class="player-loc-badge">DKI JAKARTA, ID</span>
+          <img src="public/foto2.png" alt="Kafa Al Ganiyu Portrait" onerror="this.onerror=null; this.src='foto2.png';">
+        </div>
+        <div class="player-card-body">
+          <div class="xp-bar-wrap">
+            <div class="xp-bar-label">
+              <span>ACADEMIC XP (GPA)</span>
+              <span>3.47 / 4.00</span>
+            </div>
+            <div class="xp-bar-track"><div class="xp-bar-fill"></div></div>
+          </div>
+
+          <div class="quick-connect-list">
+            <a href="mailto:alganiyukafaa@gmail.com" class="px-connect-btn">
+              <div class="px-connect-left">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
                 <span>Send Email</span>
               </div>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <span>→</span>
             </a>
-
-            <a href="https://www.linkedin.com/in/kafaalganiyu/" target="_blank" rel="noopener" class="btn-contact-action">
-              <div class="btn-contact-action-left">
+            <a href="https://www.linkedin.com/in/kafaalganiyu/" target="_blank" rel="noopener" class="px-connect-btn">
+              <div class="px-connect-left">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
                 <span>LinkedIn Profile</span>
               </div>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <span>→</span>
             </a>
-
-            <a href="https://instagram.com/Kafaalganiyu_" target="_blank" rel="noopener" class="btn-contact-action">
-              <div class="btn-contact-action-left">
+            <a href="https://instagram.com/Kafaalganiyu_" target="_blank" rel="noopener" class="px-connect-btn">
+              <div class="px-connect-left">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                 <span>Instagram Profile</span>
               </div>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <span>→</span>
             </a>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- ============================================
-     RESUME & SPLIT EXPERIENCE / ORGANIZATION
-     ============================================ -->
-<section class="resume-section" id="resume">
-  <div class="wrap">
-    <div class="resume-grid">
-      <!-- Left Column: Education & Internship / Work Experience -->
-      <div class="resume-left-col">
-        <!-- Education Block -->
-        <div class="edu-block reveal">
-          <h3><span class="star-icon">✦</span> Education</h3>
-          <div class="timeline-item">
-            <span class="timeline-star">✦</span>
-            <div class="timeline-year">2024 – Now</div>
-            <div class="timeline-details">
-              <b>UIN Syarif Hidayatullah Jakarta</b>
-              <span>Information Systems · Faculty of Science and Technology</span>
-              <span>Current GPA: 3.47 / 4.00</span>
-              <span>Focus: Database Systems, Business Intelligence, Data Mining &amp; Statistical Analytics</span>
-            </div>
-          </div>
+      <!-- Bio & Metrics -->
+      <div>
+        <div class="rpg-dialog-box reveal">
+          <h3>&gt; PLAYER BIOGRAPHY</h3>
+          <p>
+            I am a <strong>Data Analyst</strong> and Information Systems undergraduate at <strong>UIN Syarif Hidayatullah Jakarta</strong>, currently serving as a <strong>Data Entry &amp; Management Intern at Roote Trails</strong> (Remote, Yogyakarta). Previously, I led a 10-person data specialist team at the university Career Center (Pusat Karier) governing institutional records across 13 faculties.
+          </p>
+          <p>
+            Equipped with <strong>Power BI, PostgreSQL, SQL, KNIME, Excel, Tableau, and Looker</strong>, I specialize in engineering clean ETL pipelines, validating high-volume datasets, and crafting executive dashboards that turn raw numbers into strategic decisions.
+          </p>
         </div>
 
-        <!-- Work / Internship Experience Block (Marigold Yellow) -->
-        <div class="exp-block-yellow reveal">
-          <h3><span class="star-icon">✦</span> Work Experience</h3>
-          
-          <div class="timeline-item">
-            <span class="timeline-star">✦</span>
-            <div class="timeline-year">2025 – 2026</div>
-            <div class="timeline-details">
-              <b>Leader of Data Specialist</b>
-              <span>Career Center, UIN Syarif Hidayatullah Jakarta</span>
-              <span>Led 10 staff managing institutional alumni dataset pipelines across 13 faculties with automated spreadsheet validation and executive dashboard reporting.</span>
-            </div>
+        <div class="stats-mini-grid reveal">
+          <div class="stat-px-box">
+            <div class="stat-px-num">4</div>
+            <div class="stat-px-lbl">Analytics Case Studies</div>
           </div>
-
-          <div class="exp-tag-list">
-            <span class="tag-pill">#DataAnalytics</span>
-            <span class="tag-pill">#PowerBI</span>
-            <span class="tag-pill">#SpreadsheetAutomation</span>
-            <span class="tag-pill">#DataGovernance</span>
-            <span class="tag-pill">#ExecutiveReporting</span>
+          <div class="stat-px-box">
+            <div class="stat-px-num">7,530+</div>
+            <div class="stat-px-lbl">Alumni Records Governed</div>
           </div>
-
-          <div style="margin-top: 18px;">
-            <a href="experience.html" class="btn btn-primary" style="font-size:12.5px;">View Work Experience Details →</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right Column: Organizational Leadership & Technical Skills -->
-      <div class="resume-right-col">
-        <!-- Organizational Leadership Block (Separated) -->
-        <div class="org-block-warm reveal">
-          <h3><span class="star-icon">✦</span> Organizational Leadership</h3>
-
-          <div class="timeline-item">
-            <span class="timeline-star">✦</span>
-            <div class="timeline-year">2026 – Now</div>
-            <div class="timeline-details">
-              <b>Head of PSDM Department</b>
-              <span>HIMSI UIN Jakarta (Student Association)</span>
-              <span>Governed human resource development, implemented Work Breakdown Structures (WBS), and evaluated department work program KPIs.</span>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <span class="timeline-star">✦</span>
-            <div class="timeline-year">2024</div>
-            <div class="timeline-details">
-              <b>Project Director : HIMSI Anniversary</b>
-              <span>Organizing Committee Chairman</span>
-              <span>Directly led 40 committee staff members across 8 operational divisions for a milestone celebration with 180+ attendees.</span>
-            </div>
-          </div>
-
-          <div class="org-tag-list">
-            <span class="tag-pill tag-pill--green">#Leadership</span>
-            <span class="tag-pill tag-pill--green">#HumanResources</span>
-            <span class="tag-pill tag-pill--green">#ProjectManagement</span>
-            <span class="tag-pill tag-pill--green">#EventDirector</span>
-            <span class="tag-pill tag-pill--green">#KPIEvaluation</span>
-          </div>
-
-          <div style="margin-top: 18px;">
-            <a href="organization.html" class="btn btn-yellow" style="font-size:12.5px;">View Organizational Details →</a>
-          </div>
-        </div>
-
-        <!-- Technical Skills Card (Focused only on Software & Domains) -->
-        <div class="skills-card-clean reveal" id="skills">
-          <h3><span class="star-icon">✦</span> Technical Skills</h3>
-
-          <div class="skill-category-label">Software &amp; BI Tools</div>
-          <div class="software-icons-grid">
-            <div class="software-tile">
-              <img src="public/powerbi.png" alt="Power BI" loading="lazy">
-              <span>Power BI</span>
-            </div>
-            <div class="software-tile">
-              <img src="public/sql.png" alt="PostgreSQL" loading="lazy">
-              <span>PostgreSQL</span>
-            </div>
-            <div class="software-tile">
-              <img src="public/knime.png" alt="KNIME" loading="lazy">
-              <span>KNIME</span>
-            </div>
-            <div class="software-tile">
-              <img src="public/excel.png" alt="Excel" loading="lazy">
-              <span>Excel</span>
-            </div>
-            <div class="software-tile">
-              <img src="public/tableau.png" alt="Tableau" loading="lazy">
-              <span>Tableau</span>
-            </div>
-            <div class="software-tile">
-              <img src="public/looker.png" alt="Looker" loading="lazy">
-              <span>Looker</span>
-            </div>
-            <div class="software-tile">
-              <img src="public/sheets.png" alt="Sheets" loading="lazy">
-              <span>Sheets</span>
-            </div>
-            <div class="software-tile">
-              <img src="public/notion.png" alt="Notion" loading="lazy">
-              <span>Notion</span>
-            </div>
-          </div>
-
-          <div class="skill-category-label">Analytical Domains</div>
-          <div class="coding-pills-list">
-            <span class="tag-pill tag-pill--light">Data Modeling</span>
-            <span class="tag-pill tag-pill--light">Business Intelligence</span>
-            <span class="tag-pill tag-pill--light">ETL Data Pipelines</span>
-            <span class="tag-pill tag-pill--light">Data Cleaning &amp; Validation</span>
-            <span class="tag-pill tag-pill--light">Executive Storytelling</span>
+          <div class="stat-px-box">
+            <div class="stat-px-num">10+</div>
+            <div class="stat-px-lbl">Data Staff Mentored</div>
           </div>
         </div>
       </div>
@@ -1403,14 +1323,171 @@ footer {
 </section>
 
 <!-- ============================================
-     PROJECTS SHOWCASE
+     SECTION 2: QUEST LOG (EXPERIENCE, EDU, ORG, SKILLS)
      ============================================ -->
-<section class="projects-section" id="projects">
+<section class="section-pad section-alt" id="quest-log">
   <div class="wrap">
-    <div class="section-header-center reveal">
-      <span class="star-accent">✦</span>
-      <h2>Featured Projects</h2>
-      <p>End-to-end data pipelines, database staging, and interactive business intelligence case studies.</p>
+    <div class="px-section-head reveal">
+      <span class="px-stage-tag">STAGE 02 : QUEST LOG &amp; INVENTORY</span>
+      <h2>Experience, Education &amp; Toolkit</h2>
+      <p>Active internships, institutional data leadership, academic progression, and equipped analytics software.</p>
+    </div>
+
+    <div class="quest-columns">
+      <!-- Left Column: Work Experience & Education -->
+      <div>
+        <div class="quest-panel quest-panel--highlight reveal">
+          <h3 class="quest-panel-title"><span>⚔</span> Work Experience</h3>
+
+          <!-- NEW: Roote Trails Internship -->
+          <div class="quest-entry">
+            <div class="quest-logo">
+              <img src="public/rootetrails_logo.jpg" alt="Roote Trails Logo">
+            </div>
+            <div class="quest-details">
+              <span class="quest-badge-active">ACTIVE QUEST · NOV 2026 – FEB 2027</span>
+              <h4>Data Entry &amp; Management (Intern)</h4>
+              <div class="quest-org">Roote Trails · Internship (Magang)</div>
+              <div class="quest-meta">Daerah Istimewa Yogyakarta, Indonesia · Remote (Jarak Jauh)</div>
+              <p class="quest-desc">
+                Managing structured data entry pipelines, database organization, quality validation, and operational data administration remotely for Roote Trails through February 2027.
+              </p>
+            </div>
+          </div>
+
+          <!-- Career Center UIN Jakarta -->
+          <div class="quest-entry">
+            <div class="quest-logo">
+              <img src="public/puskar.jpg" alt="Pusat Karier UIN Jakarta Logo">
+            </div>
+            <div class="quest-details">
+              <span class="quest-badge-period">2025 – 2026</span>
+              <h4>Leader of Data Specialist</h4>
+              <div class="quest-org">Career Center (Pusat Karier), UIN Syarif Hidayatullah Jakarta</div>
+              <div class="quest-meta">DKI Jakarta, Indonesia · Official Internship</div>
+              <p class="quest-desc">
+                Led 10 staff managing institutional alumni dataset pipelines across 13 faculties with automated spreadsheet validation and executive Tracer Study dashboard reporting.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-tags-row">
+            <span class="px-tag">#DataManagement</span>
+            <span class="px-tag">#DataEntry</span>
+            <span class="px-tag">#DataGovernance</span>
+            <span class="px-tag">#PowerBI</span>
+            <span class="px-tag">#SpreadsheetAutomation</span>
+          </div>
+
+          <div style="margin-top: 20px;">
+            <a href="experience.html" class="px-btn px-btn-dark" style="font-size: 13.5px;">View Work Experience Details →</a>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="quest-panel reveal">
+          <h3 class="quest-panel-title"><span>📜</span> Education</h3>
+          <div class="quest-entry">
+            <div class="quest-logo">
+              <img src="public/uin.png" alt="UIN Syarif Hidayatullah Jakarta">
+            </div>
+            <div class="quest-details">
+              <span class="quest-badge-active">2024 – NOW</span>
+              <h4>UIN Syarif Hidayatullah Jakarta</h4>
+              <div class="quest-org">Information Systems · Faculty of Science and Technology</div>
+              <div class="quest-meta">Current GPA: 3.47 / 4.00</div>
+              <p class="quest-desc">
+                Focus: Database Systems, Business Intelligence, Data Mining &amp; Statistical Analytics.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Organizational Leadership & Skills -->
+      <div>
+        <div class="quest-panel reveal">
+          <h3 class="quest-panel-title"><span>🛡</span> Organizational Leadership</h3>
+
+          <div class="quest-entry">
+            <div class="quest-logo">
+              <img src="public/himsi.jpg" alt="HIMSI UIN Jakarta Logo">
+            </div>
+            <div class="quest-details">
+              <span class="quest-badge-active">2026 – NOW</span>
+              <h4>Head of PSDM Department</h4>
+              <div class="quest-org">HIMSI UIN Jakarta (Student Association)</div>
+              <p class="quest-desc">
+                Governed human resource development, implemented Work Breakdown Structures (WBS), and evaluated department work program KPIs.
+              </p>
+            </div>
+          </div>
+
+          <div class="quest-entry">
+            <div class="quest-logo">
+              <img src="public/himsi.jpg" alt="HIMSI Anniversary">
+            </div>
+            <div class="quest-details">
+              <span class="quest-badge-period">2024</span>
+              <h4>Project Director : HIMSI Anniversary</h4>
+              <div class="quest-org">Organizing Committee Chairman</div>
+              <p class="quest-desc">
+                Directly led 40 committee staff members across 8 operational divisions for a milestone celebration with 180+ attendees.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-tags-row">
+            <span class="px-tag">#Leadership</span>
+            <span class="px-tag">#HumanResources</span>
+            <span class="px-tag">#ProjectManagement</span>
+            <span class="px-tag">#KPIEvaluation</span>
+          </div>
+
+          <div style="margin-top: 20px;">
+            <a href="organization.html" class="px-btn px-btn-yellow" style="font-size: 13.5px;">View Organizational Details →</a>
+          </div>
+        </div>
+
+        <!-- Technical Skills Inventory -->
+        <div class="quest-panel reveal" id="skills">
+          <h3 class="quest-panel-title"><span>🎒</span> Equipped Toolkit</h3>
+          <div style="font-family: var(--font-pixel); font-size: 9.5px; color: var(--arcade-red); margin-bottom: 10px;">SOFTWARE &amp; BI TOOLS</div>
+
+          <div class="inventory-grid">
+            <div class="inv-slot"><img src="public/powerbi.png" alt="Power BI" loading="lazy"><span>Power BI</span></div>
+            <div class="inv-slot"><img src="public/sql.png" alt="PostgreSQL" loading="lazy"><span>PostgreSQL</span></div>
+            <div class="inv-slot"><img src="public/knime.png" alt="KNIME" loading="lazy"><span>KNIME</span></div>
+            <div class="inv-slot"><img src="public/excel.png" alt="Excel" loading="lazy"><span>Excel</span></div>
+            <div class="inv-slot"><img src="public/tableau.png" alt="Tableau" loading="lazy"><span>Tableau</span></div>
+            <div class="inv-slot"><img src="public/looker.png" alt="Looker" loading="lazy"><span>Looker</span></div>
+            <div class="inv-slot"><img src="public/sheets.png" alt="Sheets" loading="lazy"><span>Sheets</span></div>
+            <div class="inv-slot"><img src="public/notion.png" alt="Notion" loading="lazy"><span>Notion</span></div>
+          </div>
+
+          <div style="font-family: var(--font-pixel); font-size: 9.5px; color: var(--arcade-red); margin: 18px 0 10px;">ANALYTICAL DOMAINS</div>
+          <div class="px-tags-row" style="margin-top: 0;">
+            <span class="px-tag">Data Modeling</span>
+            <span class="px-tag">Business Intelligence</span>
+            <span class="px-tag">ETL Data Pipelines</span>
+            <span class="px-tag">Data Cleaning &amp; Validation</span>
+            <span class="px-tag">Executive Storytelling</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     SECTION 3: COMPLETED QUESTS (4 PROJECTS)
+     ============================================ -->
+<section class="section-pad" id="projects">
+  <div class="wrap">
+    <div class="px-section-head reveal">
+      <span class="px-stage-tag">STAGE 03 : COMPLETED MISSIONS</span>
+      <h2>Featured Analytics Projects</h2>
+      <p>End-to-end data pipelines, relational SQL staging, national education research, and interactive Power BI case studies.</p>
     </div>
 
     <div class="projects-grid">
@@ -1418,7 +1495,8 @@ footer {
       <div class="project-card reveal">
         <div class="project-thumb-wrap">
           <img src="project/project_1/project_1.jpg" alt="Superstore Sales & Profit Dashboard Power BI" loading="lazy">
-          <span class="project-status-badge">Completed</span>
+          <span class="project-stage-badge">QUEST 01</span>
+          <span class="project-status-badge">CLEAR!</span>
         </div>
         <div class="project-body">
           <h3>Superstore Sales &amp; Profit Performance Dashboard</h3>
@@ -1431,7 +1509,7 @@ footer {
             <span>DAX Measures</span>
             <span>Kaggle Dataset</span>
           </div>
-          <a href="project-1.html" class="btn btn-primary" style="align-self: flex-start;">
+          <a href="project-1.html" class="px-btn px-btn-dark" style="align-self: flex-start;">
             Explore Case Study →
           </a>
         </div>
@@ -1441,7 +1519,8 @@ footer {
       <div class="project-card reveal">
         <div class="project-thumb-wrap">
           <img src="project/project_2/project_2.jpg" alt="Spotify Artist Streaming Analytics Power BI" loading="lazy">
-          <span class="project-status-badge">Completed</span>
+          <span class="project-stage-badge">QUEST 02</span>
+          <span class="project-status-badge">CLEAR!</span>
         </div>
         <div class="project-body">
           <h3>Spotify Artist Streaming Analytics &amp; BI Dashboard</h3>
@@ -1454,7 +1533,7 @@ footer {
             <span>Advanced SQL</span>
             <span>Microsoft Power BI</span>
           </div>
-          <a href="project-2.html" class="btn btn-yellow" style="align-self: flex-start;">
+          <a href="project-2.html" class="px-btn px-btn-yellow" style="align-self: flex-start;">
             Explore Case Study →
           </a>
         </div>
@@ -1464,7 +1543,8 @@ footer {
       <div class="project-card reveal">
         <div class="project-thumb-wrap">
           <img src="project/project_3/project_3.jpg" alt="University Tracer Study Analytics & Executive Report" loading="lazy">
-          <span class="project-status-badge">Completed</span>
+          <span class="project-stage-badge">QUEST 03</span>
+          <span class="project-status-badge">CLEAR!</span>
         </div>
         <div class="project-body">
           <h3>UIN Jakarta University Tracer Study Analytics &amp; Executive Report</h3>
@@ -1475,10 +1555,33 @@ footer {
             <span>Executive Reporting</span>
             <span>Survey Analytics</span>
             <span>Competency Gap Analysis</span>
-            <span>Data Governance</span>
             <span>Pusat Karier UIN Jakarta</span>
           </div>
-          <a href="project-3.html" class="btn btn-primary" style="align-self: flex-start;">
+          <a href="project-3.html" class="px-btn px-btn-red" style="align-self: flex-start;">
+            Explore Case Study →
+          </a>
+        </div>
+      </div>
+
+      <!-- PROJECT 4 -->
+      <div class="project-card reveal">
+        <div class="project-thumb-wrap">
+          <img src="project/project_4/project_4.jpg" alt="National Assessment 2022 Anti-Bullying Data Analysis" loading="lazy">
+          <span class="project-stage-badge">QUEST 04 · NEW</span>
+          <span class="project-status-badge">CLEAR!</span>
+        </div>
+        <div class="project-body">
+          <h3>Every Child Deserves to Be Free from Bullying (Asesmen Nasional 2022)</h3>
+          <p>
+            Data storytelling and key influencer analysis of Indonesia's 2022 National Assessment Public Report at the elementary level (SD/MI). Evaluates the national safety score (66.6/100), public vs. private and urban vs. regency vulnerability gaps, and teacher guidance drivers raising school safety scores up to 92.
+          </p>
+          <div class="project-tags-wrap">
+            <span>Key Influencer Analysis</span>
+            <span>Asesmen Nasional 2022</span>
+            <span>Data Storytelling</span>
+            <span>Public Policy Insights</span>
+          </div>
+          <a href="project-4.html" class="px-btn px-btn-yellow" style="align-self: flex-start;">
             Explore Case Study →
           </a>
         </div>
@@ -1488,18 +1591,17 @@ footer {
 </section>
 
 <!-- ============================================
-     CERTIFICATES & CREDENTIALS
+     SECTION 4: ACHIEVEMENTS & CERTIFICATES
      ============================================ -->
-<section class="certs-section" id="certificates">
+<section class="section-pad section-alt" id="certificates">
   <div class="wrap">
-    <div class="section-header-center reveal">
-      <span class="star-accent">✦</span>
+    <div class="px-section-head reveal">
+      <span class="px-stage-tag">STAGE 04 : UNLOCKED BADGES</span>
       <h2>Credentials &amp; Certificates</h2>
-      <p>Verified certifications in business intelligence, SQL querying, data preparation, and analytics.</p>
+      <p>Verified certifications in business intelligence, data visualization, data preparation, and analytics.</p>
     </div>
 
     <div class="certs-grid">
-      <!-- CERT 1 -->
       <div class="cert-card reveal">
         <div class="cert-thumb-box">
           <img src="public/ID 5AYNV7AW1R7PSX.png" alt="Tableau Mastery Certificate" loading="lazy" onerror="this.src='https://img-certificate.ruangguru.com/USERJE8LJ4R8/CERT-BGZR59L2.jpg?orig=1'">
@@ -1508,13 +1610,11 @@ footer {
           <h4>Tableau Mastery: Creating Engaging Data Visualizations</h4>
           <div class="cert-issuer">Skill Academy by Ruangguru · Nov 2025</div>
           <a class="cert-link-btn" href="https://img-certificate.ruangguru.com/USERJE8LJ4R8/CERT-BGZR59L2.jpg?orig=1" target="_blank" rel="noopener">
-            View Verified Credential
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            View Verified Credential ↗
           </a>
         </div>
       </div>
 
-      <!-- CERT 2 -->
       <div class="cert-card reveal">
         <div class="cert-thumb-box">
           <img src="public/ID M5U9FA7L0W7WV9.png" alt="Data Preparation Certificate" loading="lazy" onerror="this.src='https://img-certificate.ruangguru.com/USERJE8LJ4R8/CERT-4P7UI9L2.jpg?orig=1'">
@@ -1523,13 +1623,11 @@ footer {
           <h4>Introduction to Data and Data Preparation</h4>
           <div class="cert-issuer">Skill Academy by Ruangguru · Mar 2025</div>
           <a class="cert-link-btn" href="https://img-certificate.ruangguru.com/USERJE8LJ4R8/CERT-4P7UI9L2.jpg?orig=1" target="_blank" rel="noopener">
-            View Verified Credential
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            View Verified Credential ↗
           </a>
         </div>
       </div>
 
-      <!-- CERT 3 -->
       <div class="cert-card reveal">
         <div class="cert-thumb-box">
           <img src="https://img-certificate.ruangguru.com/USERJE8LJ4R8/CERT-P6USS29G.jpg?orig=1" alt="Basic Data Visualization Certificate" loading="lazy">
@@ -1538,13 +1636,11 @@ footer {
           <h4>Basic Data Visualization</h4>
           <div class="cert-issuer">Skill Academy by Ruangguru · Mar 2025</div>
           <a class="cert-link-btn" href="https://kelas.work/certificate/issue/1316282/77" target="_blank" rel="noopener">
-            View Verified Credential
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            View Verified Credential ↗
           </a>
         </div>
       </div>
 
-      <!-- CERT 4 -->
       <div class="cert-card reveal">
         <div class="cert-thumb-box">
           <img src="public/RLQPTXAK8MS5.png" alt="Excel Expert Certificate" loading="lazy" onerror="this.src='https://img-certificate.ruangguru.com/USERJE8LJ4R8/CERT-EIU8053F.jpg?orig=1'">
@@ -1553,13 +1649,11 @@ footer {
           <h4>Expert in Data Management with Microsoft Excel</h4>
           <div class="cert-issuer">Skill Academy by Ruangguru · Mar 2025</div>
           <a class="cert-link-btn" href="https://img-certificate.ruangguru.com/USERJE8LJ4R8/CERT-EIU8053F.jpg?orig=1" target="_blank" rel="noopener">
-            View Verified Credential
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            View Verified Credential ↗
           </a>
         </div>
       </div>
 
-      <!-- CERT 5 -->
       <div class="cert-card reveal">
         <div class="cert-thumb-box">
           <img src="public/Introduction to Data Analytics.png" alt="Introduction to Data Analytics Certificate" loading="lazy">
@@ -1568,8 +1662,7 @@ footer {
           <h4>Introduction to Data Analytics</h4>
           <div class="cert-issuer">Kelas.work by Kelas.com · Mar 2025</div>
           <a class="cert-link-btn" href="https://kelas.work/certificate/issue/1316282/77" target="_blank" rel="noopener">
-            View Verified Credential
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            View Verified Credential ↗
           </a>
         </div>
       </div>
@@ -1578,68 +1671,64 @@ footer {
 </section>
 
 <!-- ============================================
-     CONTACT SECTION (BUTTON-BASED REACH)
+     SECTION 5: SAVE POINT (CONTACT)
      ============================================ -->
-<section class="contact-section" id="contact">
+<section class="section-pad section-dark" id="contact">
   <div class="wrap">
-    <div class="contact-panel">
-      <div class="contact-left reveal">
-        <h2>Let's Discuss Data &amp; Analytics</h2>
-        <p>
-          Open to internship opportunities, data analytics collaborations, or discussing business intelligence and database solutions. Feel free to connect directly via any channel below.
+    <div class="contact-grid">
+      <div class="reveal">
+        <span class="px-stage-tag">SAVE POINT : CONNECT</span>
+        <h2 style="font-size: clamp(28px, 4vw, 42px); margin-bottom: 14px;">Let's Discuss Data &amp; Analytics</h2>
+        <p style="color: var(--text-light-sub); font-size: 15.5px; line-height: 1.65;">
+          Open to data analytics collaborations, business intelligence projects, or database management opportunities. Select a channel below or send a direct message.
         </p>
 
         <div class="contact-buttons-stack">
-          <!-- Button 1: Send Email -->
           <a href="mailto:alganiyukafaa@gmail.com" class="contact-pill-btn">
-            <div class="contact-pill-btn-left">
+            <div class="contact-pill-left">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              <span>Email: alganiyukafaa@gmail.com</span>
+              <span>Send Email</span>
             </div>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <span>→</span>
           </a>
 
-          <!-- Button 2: LinkedIn -->
           <a href="https://www.linkedin.com/in/kafaalganiyu/" target="_blank" rel="noopener" class="contact-pill-btn">
-            <div class="contact-pill-btn-left">
+            <div class="contact-pill-left">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              <span>LinkedIn Network Connection</span>
+              <span>LinkedIn Profile</span>
             </div>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <span>→</span>
           </a>
 
-          <!-- Button 3: Instagram -->
           <a href="https://instagram.com/Kafaalganiyu_" target="_blank" rel="noopener" class="contact-pill-btn">
-            <div class="contact-pill-btn-left">
+            <div class="contact-pill-left">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
               <span>Instagram Profile</span>
             </div>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <span>→</span>
           </a>
         </div>
       </div>
 
-      <!-- Contact Message Form -->
       <div class="contact-form-box reveal">
         <form id="contactForm" onsubmit="handleContactSubmit(event)">
           <div class="form-field">
-            <label for="cName">Your Name</label>
+            <label for="cName">PLAYER NAME</label>
             <input type="text" id="cName" required placeholder="e.g. Sarah Jenkins">
           </div>
           <div class="form-field">
-            <label for="cEmail">Your Email</label>
+            <label for="cEmail">YOUR EMAIL</label>
             <input type="email" id="cEmail" required placeholder="name@company.com">
           </div>
           <div class="form-field">
-            <label for="cMessage">Message</label>
+            <label for="cMessage">MESSAGE</label>
             <textarea id="cMessage" required placeholder="Tell me about your project, inquiry, or opportunity..."></textarea>
           </div>
-          <button type="submit" class="btn btn-yellow" style="width:100%; font-size:14px; padding:12px;">
-            Send Message
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          <button type="submit" class="px-btn px-btn-red" style="width:100%; font-size:16px; padding:12px;">
+            SEND MESSAGE →
           </button>
           <div id="formSuccessMsg" class="form-feedback-modal">
-            ✓ Message prepared! Opening your mail client... If it doesn't open automatically, feel free to send an email directly to alganiyukafaa@gmail.com.
+            ✓ Message prepared! Opening your mail client... If it doesn't open automatically, feel free to reach out via the email button.
           </div>
         </form>
       </div>
@@ -1653,10 +1742,10 @@ footer {
 <footer>
   <div class="wrap">
     <div class="footer-inner">
-      <div class="footer-logo"><span class="star">✦</span> Kafa Al Ganiyu</div>
+      <div class="footer-logo">KAFA AL GANIYU // 2026</div>
       <div class="footer-links">
         <a href="#about">About</a>
-        <a href="#resume">Experience</a>
+        <a href="#quest-log">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#certificates">Certificates</a>
         <a href="#contact">Contact</a>
@@ -1667,7 +1756,7 @@ footer {
 </footer>
 
 <button class="totop" id="totop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
 <script>
@@ -1692,9 +1781,18 @@ footer {
     });
   }
 
+  // Interactive arcade menu hover active state
+  const menuLinks = document.querySelectorAll('.arcade-menu-link');
+  menuLinks.forEach(item => {
+    item.addEventListener('mouseenter', () => {
+      menuLinks.forEach(l => l.classList.remove('active'));
+      item.classList.add('active');
+    });
+  });
+
   window.addEventListener('scroll', () => {
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const scrolled = (window.scrollY / docHeight) * 100;
+    const scrolled = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
     const bar = document.getElementById('scrollProgress');
     if (bar) bar.style.width = scrolled + '%';
 
@@ -1719,7 +1817,7 @@ footer {
         entry.target.classList.add('in');
       }
     });
-  }, { threshold: 0.1 });
+  }, { threshold: 0.08 });
   reveals.forEach(r => observer.observe(r));
 
   function handleContactSubmit(e) {
