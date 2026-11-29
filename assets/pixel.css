@@ -634,9 +634,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .hero-grass-stage {
   position: relative;
   z-index: 5;
-  margin-top: -28px;
+  margin-top: -42px;
   background: transparent;
-  padding: 86px 24px 52px;
+  padding: 114px 24px 52px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -666,10 +666,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   image-rendering: pixelated;
 }
 
-/* Horizon Anchor locks house & mage bottoms onto the sunlit meadow at any width */
+/* Horizon Anchor locks house & mage bottoms firmly inside the sunlit meadow */
 .hero-horizon-anchor {
   position: absolute;
-  top: 66px;
+  top: 102px;
   left: 0;
   right: 0;
   height: 0;
@@ -2366,10 +2366,10 @@ footer {
   .hero-level-pill { font-size: 7.5px; padding: 6px 10px; max-width: 100%; }
   .hero-sub-100 { font-size: 10px; padding: 8px 14px; }
   .hero-sub-tag { font-size: 7.5px; padding: 8px 10px; }
-  .hero-sky-content { padding: 36px 16px 120px; }
+  .hero-sky-content { padding: 34px 16px 124px; }
   .hero-grass-stage {
-    margin-top: -22px;
-    padding: 68px 14px 38px;
+    margin-top: -24px;
+    padding: 72px 14px 38px;
   }
   .hero-grass-fill {
     top: 160px;
@@ -2384,7 +2384,7 @@ footer {
     height: 220px;
     background-size: 1100px auto;
   }
-  .hero-horizon-anchor { top: 46px; }
+  .hero-horizon-anchor { top: 52px; }
   .hero-prop-house { left: 10px; width: 106px; }
   .hero-prop-mage { right: 12px; width: 76px; }
 
