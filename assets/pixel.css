@@ -687,6 +687,65 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   height: auto;
   image-rendering: pixelated;
   filter: drop-shadow(5px 6px 0 rgba(22, 24, 38, 0.38));
+  display: block;
+}
+
+/* Cozy Pixel Chimney Smoke Puffs */
+.chimney-smoke {
+  position: absolute;
+  left: 65%;
+  bottom: 87%;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  z-index: 2;
+}
+.smoke-puff {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 10px;
+  height: 10px;
+  background: #E2E8F0;
+  box-shadow:
+    4px -2px 0 0 #E2E8F0,
+    -2px -4px 0 0 #CBD5E1,
+    2px -6px 0 0 #F8FAFC;
+  opacity: 0;
+  animation: chimneyPuff 3.2s steps(10) infinite;
+}
+.smoke-puff.p2 {
+  width: 8px;
+  height: 8px;
+  animation-delay: -0.8s;
+}
+.smoke-puff.p3 {
+  width: 10px;
+  height: 10px;
+  animation-delay: -1.6s;
+}
+.smoke-puff.p4 {
+  width: 8px;
+  height: 8px;
+  animation-delay: -2.4s;
+}
+@keyframes chimneyPuff {
+  0% {
+    opacity: 0;
+    transform: translate(0px, 0px) scale(0.7);
+  }
+  15% {
+    opacity: 0.92;
+    transform: translate(2px, -8px) scale(0.95);
+  }
+  65% {
+    opacity: 0.72;
+    transform: translate(10px, -32px) scale(1.25);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(18px, -54px) scale(1.5);
+  }
 }
 
 .hero-prop-mage {
