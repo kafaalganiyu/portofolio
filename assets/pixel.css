@@ -625,7 +625,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   shape-rendering: crispEdges;
 }
 
-/* Hero Grass Stage */
+/* Grass Foreground Stage */
 .hero-grass-stage {
   position: relative;
   z-index: 4;
@@ -633,7 +633,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     repeating-linear-gradient(90deg, rgba(255,255,255,0.04) 0 16px, transparent 16px 32px),
     linear-gradient(180deg, var(--grass-light) 0%, var(--grass-mid) 48%, var(--grass-dark) 100%);
   border-top: 4px solid var(--ink);
-  padding: 36px 24px 48px;
+  padding: 42px 24px 48px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -644,6 +644,78 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   top: 0; left: 0; right: 0;
   height: 8px;
   background: repeating-linear-gradient(90deg, #83C75D 0 12px, var(--grass-light) 12px 24px, #4F9236 24px 36px);
+}
+
+/* Pixel Runner Track & 2-Frame Sprite Animation (Mob Psycho 100 Homage) */
+.pixel-runner-track {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  right: 0;
+  height: 52px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 6;
+}
+.pixel-runner {
+  position: absolute;
+  bottom: 2px;
+  left: 0;
+  width: 52px;
+  height: 50px;
+  animation: runnerAcross 13s linear -3.5s infinite;
+}
+.pixel-runner-sprite {
+  width: 48px;
+  height: 48px;
+  position: relative;
+  animation: runnerBob 0.28s steps(2) infinite;
+}
+.pixel-runner-sprite svg {
+  position: absolute;
+  inset: 0;
+  width: 48px;
+  height: 48px;
+  shape-rendering: crispEdges;
+}
+.pixel-runner-sprite .frame-a {
+  animation: frameToggleA 0.28s steps(1) infinite;
+}
+.pixel-runner-sprite .frame-b {
+  animation: frameToggleB 0.28s steps(1) infinite;
+}
+.runner-spark {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: #FFFDF7;
+  box-shadow: 0 0 0 1px var(--ink);
+  opacity: 0;
+  animation: sparkTrail 0.56s steps(2) infinite;
+}
+.runner-spark.s1 { left: -10px; top: 10px; animation-delay: 0s; }
+.runner-spark.s2 { left: -18px; top: 20px; animation-delay: 0.18s; background: var(--gold-bright); }
+.runner-spark.s3 { left: -12px; bottom: 6px; animation-delay: 0.34s; }
+
+@keyframes runnerAcross {
+  0%   { transform: translateX(-70px); }
+  100% { transform: translateX(calc(100vw + 70px)); }
+}
+@keyframes runnerBob {
+  0%, 100% { transform: translateY(0px); }
+  50%      { transform: translateY(-3px); }
+}
+@keyframes frameToggleA {
+  0%, 49.9%   { opacity: 1; }
+  50%, 100%   { opacity: 0; }
+}
+@keyframes frameToggleB {
+  0%, 49.9%   { opacity: 0; }
+  50%, 100%   { opacity: 1; }
+}
+@keyframes sparkTrail {
+  0%   { opacity: 0.95; transform: translate(0, 0); }
+  100% { opacity: 0; transform: translate(-10px, -4px); }
 }
 
 /* Pixel Menu + Character Card Layout */

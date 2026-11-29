@@ -1,74 +1,112 @@
 /* ==========================================================================
-   KAFA AL GANIYU — 16-BIT PIXEL INTERACTIVE UI ENGINE
+   KAFA AL GANIYU — 16-BIT PIXEL INTERACTIVE UI & AUDIO ENGINE
    Shared across index.html, experience.html, organization.html, project-1..4
    ========================================================================== */
 
 (() => {
-  // 1. Preloader
+  // 1. Preloader (snappy, doesn't block on audio buffering)
   const preloader = document.getElementById('preloader');
   const preloaderProgress = document.getElementById('preloaderProgress');
   if (preloader) {
     const finishPreloader = () => {
       if (preloaderProgress) preloaderProgress.style.width = '100%';
-      setTimeout(() => preloader.classList.add('fade-out'), 240);
+      setTimeout(() => preloader.classList.add('fade-out'), 220);
     };
-    if (document.readyState === 'complete') finishPreloader();
-    else {
-      window.addEventListener('load', finishPreloader);
-      setTimeout(finishPreloader, 1400); // safety fallback
+    if (document.readyState === 'interactive' || document.readyState === 'complete') {
+      finishPreloader();
+    } else {
+      document.addEventListener('DOMContentLoaded', finishPreloader, { once: true });
+      setTimeout(finishPreloader, 700);
     }
   }
 
-  // 2. Optional 8-Bit Chiptune Sound Effects (Web Audio API, zero external assets)
-  let sfxEnabled = false;
-  try {
-    sfxEnabled = localStorage.getItem('kafa_sfx') === 'on';
-  } catch (_) {}
-
+  // 2. Mandatory 8-Bit Chiptune Sound Effects (Always Enabled)
   let audioCtx = null;
-  function playBlip(freq = 540, duration = 0.045, type = 'square', gainVal = 0.035) {
-    if (!sfxEnabled) return;
+  function ensureAudioCtx() {
     try {
       const Ctx = window.AudioContext || window.webkitAudioContext;
-      if (!Ctx) return;
+      if (!Ctx) return null;
       if (!audioCtx) audioCtx = new Ctx();
       if (audioCtx.state === 'suspended') audioCtx.resume();
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
+      return audioCtx;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function playBlip(freq = 540, duration = 0.05, type = 'square', gainVal = 0.04) {
+    const ctx = ensureAudioCtx();
+    if (!ctx) return;
+    try {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
       osc.type = type;
-      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
-      gain.gain.setValueAtTime(gainVal, audioCtx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+      osc.frequency.setValueAtTime(freq, ctx.currentTime);
+      gain.gain.setValueAtTime(gainVal, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
       osc.connect(gain);
-      gain.connect(audioCtx.destination);
+      gain.connect(ctx.destination);
       osc.start();
-      osc.stop(audioCtx.currentTime + duration);
+      osc.stop(ctx.currentTime + duration);
     } catch (_) {}
   }
 
-  const sfxBtn = document.getElementById('sfxToggle');
-  function syncSfxBtn() {
-    if (!sfxBtn) return;
-    sfxBtn.classList.toggle('on', sfxEnabled);
-    sfxBtn.setAttribute('aria-pressed', String(sfxEnabled));
-    sfxBtn.textContent = sfxEnabled ? '♪ SFX: ON' : '♪ SFX: OFF';
+  // 3. Background Music (Autoplay + Seamless Start on First Interaction if Blocked)
+  let bgMusic = document.getElementById('bgMusic');
+  if (!bgMusic) {
+    bgMusic = document.createElement('audio');
+    bgMusic.id = 'bgMusic';
+    bgMusic.src = 'public/The%20Deli%20-%20Day%20in%20the%20life.mp3';
+    bgMusic.loop = true;
+    bgMusic.autoplay = true;
+    bgMusic.preload = 'auto';
+    bgMusic.setAttribute('playsinline', '');
+    document.body.appendChild(bgMusic);
   }
-  syncSfxBtn();
-  if (sfxBtn) {
-    sfxBtn.addEventListener('click', () => {
-      sfxEnabled = !sfxEnabled;
-      try { localStorage.setItem('kafa_sfx', sfxEnabled ? 'on' : 'off'); } catch (_) {}
-      syncSfxBtn();
-      if (sfxEnabled) playBlip(660, 0.07, 'square', 0.045);
-    });
+  bgMusic.volume = 0.42;
+
+  let musicStarted = false;
+  const unlockEvents = ['pointerdown', 'keydown', 'touchstart', 'click'];
+  const removeUnlock = () => {
+    unlockEvents.forEach(ev => document.removeEventListener(ev, unlockAudio));
+  };
+
+  const tryPlayMusic = () => {
+    if (!bgMusic) return;
+    if (!bgMusic.paused) {
+      musicStarted = true;
+      removeUnlock();
+      return;
+    }
+    const p = bgMusic.play();
+    if (p && typeof p.then === 'function') {
+      p.then(() => {
+        musicStarted = true;
+        removeUnlock();
+      }).catch(() => {
+        // Browser autoplay policy blocked before user gesture; retry on first interaction
+      });
+    }
+  };
+
+  function unlockAudio() {
+    ensureAudioCtx();
+    if (!musicStarted || bgMusic.paused) {
+      tryPlayMusic();
+    }
   }
 
+  tryPlayMusic();
+  window.addEventListener('load', tryPlayMusic, { once: true });
+  unlockEvents.forEach(ev => document.addEventListener(ev, unlockAudio, { passive: true }));
+
+  // Play SFX on interactive pixel elements
   document.addEventListener('click', (e) => {
-    const btn = e.target.closest('.px-btn, .filter-tab, .arcade-menu-link, .px-connect-btn, .contact-pill-btn');
-    if (btn && sfxEnabled) playBlip(620, 0.05);
+    const btn = e.target.closest('a, button, .filter-tab, .inv-slot, .gallery-item, .gallery-card, .sql-gallery-item, .showcase-card, .cert-thumb-box');
+    if (btn) playBlip(640, 0.055);
   });
 
-  // 3. Mobile Nav Toggle
+  // 4. Mobile Nav Toggle
   const mobileToggle = document.getElementById('mobileToggle');
   const navLinks = document.getElementById('navLinks');
   if (mobileToggle && navLinks) {
@@ -81,7 +119,7 @@
     });
   }
 
-  // 4. Hero RPG Command Menu (Hover + Keyboard Arrow Navigation + Live Mission Preview)
+  // 5. Hero RPG Command Menu (Hover + Keyboard Arrow Navigation + Live Mission Preview)
   const menuLinks = Array.from(document.querySelectorAll('.arcade-menu-link'));
   const previewText = document.getElementById('menuPreviewText');
   if (menuLinks.length > 0) {
@@ -100,7 +138,6 @@
     });
 
     document.addEventListener('keydown', (e) => {
-      // Only handle arrows when hero is near viewport and not typing in a form field
       const tag = document.activeElement ? document.activeElement.tagName : '';
       if (tag === 'INPUT' || tag === 'TEXTAREA') return;
       if (window.scrollY > 420) return;
@@ -113,13 +150,13 @@
         e.preventDefault();
         activateMenu((currentIdx - 1 + menuLinks.length) % menuLinks.length, true);
       } else if (e.key === 'Enter' && document.activeElement === document.body) {
-        playBlip(720, 0.07);
+        playBlip(740, 0.075);
         menuLinks[currentIdx].click();
       }
     });
   }
 
-  // 5. Project Filter Tabs
+  // 6. Project Filter Tabs
   const filterTabs = document.querySelectorAll('.filter-tab[data-filter]');
   const projectCards = document.querySelectorAll('.project-card[data-category]');
   if (filterTabs.length && projectCards.length) {
@@ -136,7 +173,7 @@
     });
   }
 
-  // 6. Scroll Progress & Back-to-Top
+  // 7. Scroll Progress & Back-to-Top
   const progressBar = document.getElementById('scrollProgress');
   const totopBtn = document.getElementById('totop');
   const updateScroll = () => {
@@ -150,12 +187,12 @@
 
   if (totopBtn) {
     totopBtn.addEventListener('click', () => {
-      playBlip(680, 0.05);
+      playBlip(700, 0.055);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
 
-  // 7. Reveal IntersectionObserver
+  // 8. Reveal IntersectionObserver
   const reveals = document.querySelectorAll('.reveal');
   if (reveals.length && 'IntersectionObserver' in window) {
     const io = new IntersectionObserver((entries) => {
@@ -171,7 +208,7 @@
     reveals.forEach(r => r.classList.add('in'));
   }
 
-  // 8. Global Lightbox Modal
+  // 9. Global Lightbox Modal
   const lightboxModal = document.getElementById('lightboxModal');
   const lightboxImg = document.getElementById('lightboxImg');
   const lightboxTitle = document.getElementById('lightboxTitle');
@@ -184,14 +221,14 @@
     if (lightboxDesc) lightboxDesc.textContent = desc || '';
     lightboxModal.classList.add('active');
     document.body.style.overflow = 'hidden';
-    playBlip(680, 0.05);
+    playBlip(720, 0.055);
   };
 
   window.closeLightbox = function () {
     if (!lightboxModal) return;
     lightboxModal.classList.remove('active');
     document.body.style.overflow = '';
-    playBlip(360, 0.04);
+    playBlip(360, 0.045);
   };
 
   document.addEventListener('keydown', (e) => {
@@ -200,7 +237,7 @@
     }
   });
 
-  // 9. Contact Form Mailto Handler
+  // 10. Contact Form Mailto Handler
   window.handleContactSubmit = function (e) {
     e.preventDefault();
     const nameEl = document.getElementById('cName');
@@ -213,7 +250,7 @@
     const msg = msgEl ? msgEl.value.trim() : '';
 
     if (successBox) successBox.style.display = 'block';
-    playBlip(760, 0.08);
+    playBlip(780, 0.085);
 
     const subject = encodeURIComponent('Portfolio Contact Inquiry from ' + name);
     const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + msg);

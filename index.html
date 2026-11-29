@@ -44,7 +44,6 @@
         <a href="#contact">Save Point</a>
       </div>
       <div class="nav-cta">
-        <button type="button" class="sfx-toggle" id="sfxToggle" aria-pressed="false" title="Toggle 8-bit sound effects">♪ SFX: OFF</button>
         <a href="#contact" class="px-btn px-btn-yellow" style="padding: 8px 14px; font-size: 13.5px;">PRESS START</a>
         <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -87,6 +86,64 @@
 
   <!-- Grass Foreground Stage -->
   <div class="hero-grass-stage">
+    <!-- Animated Pixel Runner along the grassy horizon -->
+    <div class="pixel-runner-track" aria-hidden="true">
+      <div class="pixel-runner">
+        <span class="runner-spark s1"></span>
+        <span class="runner-spark s2"></span>
+        <span class="runner-spark s3"></span>
+        <div class="pixel-runner-sprite">
+          <!-- Frame A -->
+          <svg class="frame-a" viewBox="0 0 16 16" fill="none">
+            <!-- Hair -->
+            <rect x="6" y="1" width="5" height="2" fill="#161826"/>
+            <rect x="5" y="2" width="2" height="2" fill="#161826"/>
+            <rect x="10" y="2" width="2" height="1" fill="#161826"/>
+            <!-- Head -->
+            <rect x="6" y="3" width="5" height="3" fill="#F6C89F"/>
+            <rect x="9" y="4" width="1" height="1" fill="#161826"/>
+            <rect x="10" y="5" width="1" height="1" fill="#161826"/>
+            <!-- White Shirt & Swinging Arms -->
+            <rect x="6" y="6" width="4" height="4" fill="#FFFDF7"/>
+            <rect x="4" y="7" width="2" height="2" fill="#FFFDF7"/>
+            <rect x="3" y="8" width="1" height="1" fill="#F6C89F"/>
+            <rect x="10" y="7" width="2" height="2" fill="#FFFDF7"/>
+            <rect x="12" y="6" width="1" height="2" fill="#F6C89F"/>
+            <!-- Red Shorts -->
+            <rect x="6" y="10" width="4" height="2" fill="#E63946"/>
+            <rect x="5" y="11" width="2" height="1" fill="#E63946"/>
+            <rect x="9" y="11" width="2" height="1" fill="#E63946"/>
+            <!-- Legs Stride A -->
+            <rect x="4" y="12" width="2" height="2" fill="#F6C89F"/>
+            <rect x="3" y="14" width="2" height="1" fill="#FFFDF7"/>
+            <rect x="10" y="12" width="2" height="2" fill="#F6C89F"/>
+            <rect x="11" y="14" width="2" height="1" fill="#FFFDF7"/>
+          </svg>
+          <!-- Frame B -->
+          <svg class="frame-b" viewBox="0 0 16 16" fill="none">
+            <!-- Hair -->
+            <rect x="6" y="1" width="5" height="2" fill="#161826"/>
+            <rect x="5" y="2" width="2" height="2" fill="#161826"/>
+            <rect x="10" y="2" width="2" height="1" fill="#161826"/>
+            <!-- Head -->
+            <rect x="6" y="3" width="5" height="3" fill="#F6C89F"/>
+            <rect x="9" y="4" width="1" height="1" fill="#161826"/>
+            <rect x="10" y="5" width="1" height="1" fill="#161826"/>
+            <!-- White Shirt & Arms Passed -->
+            <rect x="6" y="6" width="4" height="4" fill="#FFFDF7"/>
+            <rect x="7" y="7" width="2" height="2" fill="#E2E8F0"/>
+            <rect x="8" y="8" width="2" height="1" fill="#F6C89F"/>
+            <!-- Red Shorts -->
+            <rect x="6" y="10" width="4" height="2" fill="#E63946"/>
+            <!-- Legs Stride B -->
+            <rect x="7" y="12" width="2" height="2" fill="#F6C89F"/>
+            <rect x="7" y="14" width="3" height="1" fill="#FFFDF7"/>
+            <rect x="5" y="12" width="2" height="1" fill="#F6C89F"/>
+            <rect x="4" y="13" width="2" height="1" fill="#FFFDF7"/>
+          </svg>
+        </div>
+      </div>
+    </div>
     <div class="pixel-menu-layout">
       <!-- Interactive RPG Command Menu -->
       <div class="arcade-menu-box">
@@ -397,42 +454,34 @@
             <div class="inv-slot">
               <img src="public/powerbi.png" alt="Power BI" loading="lazy">
               <span>Power BI</span>
-              <div class="inv-lvl-bar" title="Proficiency 95%"><div class="inv-lvl-fill" style="width:95%;"></div></div>
             </div>
             <div class="inv-slot">
               <img src="public/sql.png" alt="PostgreSQL" loading="lazy">
               <span>PostgreSQL</span>
-              <div class="inv-lvl-bar" title="Proficiency 90%"><div class="inv-lvl-fill" style="width:90%;"></div></div>
             </div>
             <div class="inv-slot">
               <img src="public/knime.png" alt="KNIME" loading="lazy">
               <span>KNIME</span>
-              <div class="inv-lvl-bar" title="Proficiency 85%"><div class="inv-lvl-fill" style="width:85%;"></div></div>
             </div>
             <div class="inv-slot">
               <img src="public/excel.png" alt="Excel" loading="lazy">
               <span>Excel</span>
-              <div class="inv-lvl-bar" title="Proficiency 95%"><div class="inv-lvl-fill" style="width:95%;"></div></div>
             </div>
             <div class="inv-slot">
               <img src="public/tableau.png" alt="Tableau" loading="lazy">
               <span>Tableau</span>
-              <div class="inv-lvl-bar" title="Proficiency 86%"><div class="inv-lvl-fill" style="width:86%;"></div></div>
             </div>
             <div class="inv-slot">
               <img src="public/looker.png" alt="Looker" loading="lazy">
               <span>Looker</span>
-              <div class="inv-lvl-bar" title="Proficiency 84%"><div class="inv-lvl-fill" style="width:84%;"></div></div>
             </div>
             <div class="inv-slot">
               <img src="public/sheets.png" alt="Sheets" loading="lazy">
               <span>Sheets</span>
-              <div class="inv-lvl-bar" title="Proficiency 96%"><div class="inv-lvl-fill" style="width:96%;"></div></div>
             </div>
             <div class="inv-slot">
               <img src="public/notion.png" alt="Notion" loading="lazy">
               <span>Notion</span>
-              <div class="inv-lvl-bar" title="Proficiency 90%"><div class="inv-lvl-fill" style="width:90%;"></div></div>
             </div>
           </div>
 
@@ -769,6 +818,7 @@
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
+<audio id="bgMusic" src="public/The%20Deli%20-%20Day%20in%20the%20life.mp3" autoplay loop preload="metadata" playsinline></audio>
 <script src="assets/pixel.js"></script>
 </body>
 </html>
