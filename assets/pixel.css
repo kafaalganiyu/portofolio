@@ -612,6 +612,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .hero-sky-stage {
   position: relative;
   z-index: 4;
+  padding-bottom: 24px;
 }
 .hero-skyline {
   position: relative;
@@ -629,29 +630,54 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   shape-rendering: crispEdges;
 }
 
+/* Grass Foreground Stage using public/rumput.png */
+.hero-grass-stage {
+  position: relative;
+  z-index: 5;
+  margin-top: -48px;
+  background: linear-gradient(180deg, transparent 0 48px, #193727 48px 100%);
+  padding: 88px 24px 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-grass-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('../public/rumput.png');
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Hero Scenic Pixel Props (Tree & Animated Mage standing on the grass) */
 .hero-prop-tree {
   position: absolute;
-  left: max(18px, calc(50% - 610px));
-  bottom: -18px;
-  width: clamp(120px, 14vw, 195px);
-  z-index: 5;
+  left: max(0px, calc(50% - 710px));
+  top: -165px;
+  width: clamp(235px, 22vw, 325px);
+  z-index: 3;
   pointer-events: none;
 }
 .hero-prop-tree img {
   width: 100%;
   height: auto;
   image-rendering: pixelated;
-  filter: drop-shadow(4px 4px 0 rgba(22, 24, 38, 0.35));
+  filter: drop-shadow(5px 6px 0 rgba(22, 24, 38, 0.35));
 }
 
 .hero-prop-mage {
   position: absolute;
-  right: max(24px, calc(50% - 570px));
-  bottom: -4px;
-  width: clamp(92px, 10vw, 138px);
+  right: max(14px, calc(50% - 640px));
+  top: -96px;
+  width: clamp(112px, 11vw, 152px);
   aspect-ratio: 240 / 289;
   overflow: hidden;
-  z-index: 5;
+  z-index: 4;
   pointer-events: none;
 }
 .hero-prop-mage img {
@@ -660,39 +686,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   height: 100%;
   image-rendering: pixelated;
   animation: mageIdleStrip 0.8s steps(8) infinite;
-  filter: drop-shadow(3px 3px 0 rgba(22, 24, 38, 0.35));
+  filter: drop-shadow(3px 4px 0 rgba(22, 24, 38, 0.35));
 }
 @keyframes mageIdleStrip {
   from { transform: translateX(0); }
   to   { transform: translateX(-100%); }
 }
 
-/* Grass Foreground Stage */
-.hero-grass-stage {
-  position: relative;
-  z-index: 4;
-  background:
-    repeating-linear-gradient(90deg, rgba(255,255,255,0.04) 0 16px, transparent 16px 32px),
-    linear-gradient(180deg, var(--grass-light) 0%, var(--grass-mid) 48%, var(--grass-dark) 100%);
-  border-top: 4px solid var(--ink);
-  padding: 42px 24px 48px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.hero-grass-stage::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 8px;
-  background: repeating-linear-gradient(90deg, #83C75D 0 12px, var(--grass-light) 12px 24px, #4F9236 24px 36px);
-}
-
 /* Pixel Menu + Character Card Layout */
 .pixel-menu-layout {
   position: relative;
-  z-index: 5;
-  max-width: 1040px;
+  z-index: 6;
+  max-width: 960px;
   width: 100%;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 275px;
@@ -2344,10 +2349,17 @@ footer {
   .hero-level-pill { font-size: 7.5px; padding: 6px 10px; max-width: 100%; }
   .hero-sub-100 { font-size: 10px; padding: 8px 14px; }
   .hero-sub-tag { font-size: 7.5px; padding: 8px 10px; }
-  .hero-sky-content { padding: 40px 16px 84px; }
-  .hero-prop-tree { left: 10px; bottom: -14px; width: 96px; }
-  .hero-prop-mage { right: 12px; bottom: -2px; width: 74px; }
-  .hero-grass-stage { padding: 26px 14px 38px; }
+  .hero-sky-content { padding: 40px 16px 96px; }
+  .hero-grass-stage {
+    margin-top: -34px;
+    padding: 66px 14px 38px;
+    background: linear-gradient(180deg, transparent 0 34px, #16331B 34px 100%);
+  }
+  .hero-grass-stage::before {
+    background-size: cover;
+  }
+  .hero-prop-tree { left: 6px; top: -112px; width: 132px; }
+  .hero-prop-mage { right: 10px; top: -66px; width: 78px; }
 
   .pixel-menu-layout {
     grid-template-columns: minmax(0, 1fr);
