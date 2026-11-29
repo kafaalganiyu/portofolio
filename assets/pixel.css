@@ -634,15 +634,29 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .hero-grass-stage {
   position: relative;
   z-index: 5;
-  margin-top: -48px;
-  background: linear-gradient(180deg, transparent 0 48px, #193727 48px 100%);
-  padding: 88px 24px 52px;
+  margin-top: -28px;
+  background: transparent;
+  padding: 86px 24px 52px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
-.hero-grass-stage::before {
-  content: '';
+.hero-grass-backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+.hero-grass-fill {
+  position: absolute;
+  top: 55%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #143025;
+}
+.hero-grass-img {
   position: absolute;
   inset: 0;
   background-image: url('../public/rumput.png');
@@ -650,18 +664,23 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   background-size: cover;
   background-repeat: no-repeat;
   image-rendering: pixelated;
-  pointer-events: none;
-  z-index: 1;
 }
 
-/* Hero Scenic Pixel Props (House & Animated Mage standing on the grass) */
+/* Horizon Anchor locks house & mage bottoms onto the sunlit meadow at any width */
+.hero-horizon-anchor {
+  position: absolute;
+  top: 66px;
+  left: 0;
+  right: 0;
+  height: 0;
+  z-index: 4;
+  pointer-events: none;
+}
 .hero-prop-house {
   position: absolute;
   left: max(14px, calc(50% - 680px));
-  top: -170px;
-  width: clamp(185px, 17vw, 250px);
-  z-index: 3;
-  pointer-events: none;
+  bottom: 0;
+  width: clamp(185px, 17vw, 245px);
 }
 .hero-prop-house img {
   width: 100%;
@@ -672,13 +691,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .hero-prop-mage {
   position: absolute;
-  right: max(14px, calc(50% - 640px));
-  top: -96px;
-  width: clamp(112px, 11vw, 152px);
+  right: max(18px, calc(50% - 640px));
+  bottom: 0;
+  width: clamp(112px, 11vw, 150px);
   aspect-ratio: 240 / 289;
   overflow: hidden;
-  z-index: 4;
-  pointer-events: none;
 }
 .hero-prop-mage img {
   width: 800%;
@@ -2349,17 +2366,27 @@ footer {
   .hero-level-pill { font-size: 7.5px; padding: 6px 10px; max-width: 100%; }
   .hero-sub-100 { font-size: 10px; padding: 8px 14px; }
   .hero-sub-tag { font-size: 7.5px; padding: 8px 10px; }
-  .hero-sky-content { padding: 40px 16px 96px; }
+  .hero-sky-content { padding: 36px 16px 120px; }
   .hero-grass-stage {
-    margin-top: -34px;
-    padding: 66px 14px 38px;
-    background: linear-gradient(180deg, transparent 0 34px, #16331B 34px 100%);
+    margin-top: -22px;
+    padding: 68px 14px 38px;
   }
-  .hero-grass-stage::before {
-    background-size: cover;
+  .hero-grass-fill {
+    top: 160px;
+    background: linear-gradient(180deg, rgba(20, 48, 37, 0) 0%, #143025 55px, #143025 100%);
+    z-index: 2;
   }
-  .hero-prop-house { left: 8px; top: -102px; width: 108px; }
-  .hero-prop-mage { right: 10px; top: -66px; width: 78px; }
+  .hero-grass-img {
+    inset: auto;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 220px;
+    background-size: 1100px auto;
+  }
+  .hero-horizon-anchor { top: 46px; }
+  .hero-prop-house { left: 10px; width: 106px; }
+  .hero-prop-mage { right: 12px; width: 76px; }
 
   .pixel-menu-layout {
     grid-template-columns: minmax(0, 1fr);
