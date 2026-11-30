@@ -20,9 +20,15 @@
     }
   }
 
-  // 2. Mandatory 8-Bit Chiptune Sound Effects (Always Enabled)
+  // 2. Audio State (BGM + 8-Bit SFX, Unmuted by Default with Mute Toggle)
+  let isMuted = false;
+  try {
+    isMuted = localStorage.getItem('kafa_muted') === 'true';
+  } catch (_) {}
+
   let audioCtx = null;
   function ensureAudioCtx() {
+    if (isMuted) return null;
     try {
       const Ctx = window.AudioContext || window.webkitAudioContext;
       if (!Ctx) return null;
@@ -35,6 +41,7 @@
   }
 
   function playBlip(freq = 540, duration = 0.05, type = 'square', gainVal = 0.04) {
+    if (isMuted) return;
     const ctx = ensureAudioCtx();
     if (!ctx) return;
     try {
@@ -59,11 +66,12 @@
     bgMusic.src = 'public/The%20Deli%20-%20Day%20in%20the%20life.mp3';
     bgMusic.loop = true;
     bgMusic.autoplay = true;
-    bgMusic.preload = 'auto';
+    bgMusic.preload = 'metadata';
     bgMusic.setAttribute('playsinline', '');
     document.body.appendChild(bgMusic);
   }
   bgMusic.volume = 0.42;
+  bgMusic.muted = isMuted;
 
   let musicStarted = false;
   const unlockEvents = ['pointerdown', 'keydown', 'touchstart', 'click'];
@@ -72,7 +80,7 @@
   };
 
   const tryPlayMusic = () => {
-    if (!bgMusic) return;
+    if (!bgMusic || isMuted) return;
     if (!bgMusic.paused) {
       musicStarted = true;
       removeUnlock();
@@ -89,19 +97,57 @@
     }
   };
 
-  function unlockAudio() {
+  function unlockAudio(e) {
+    if (isMuted) return;
+    if (e && e.target && e.target.closest && e.target.closest('#muteToggle')) return;
     ensureAudioCtx();
     if (!musicStarted || bgMusic.paused) {
       tryPlayMusic();
     }
   }
 
-  tryPlayMusic();
-  window.addEventListener('load', tryPlayMusic, { once: true });
-  unlockEvents.forEach(ev => document.addEventListener(ev, unlockAudio, { passive: true }));
+  if (!isMuted) {
+    tryPlayMusic();
+    window.addEventListener('load', tryPlayMusic, { once: true });
+    unlockEvents.forEach(ev => document.addEventListener(ev, unlockAudio, { passive: true }));
+  }
+
+  // Mute Toggle Button UI
+  const speakerOnSvg = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10L5 10H2V6zm9 0h1v4h-1V6zm2-2h1v8h-1V4z"/></svg>';
+  const speakerMuteSvg = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10L5 10H2V6zm9 0l1.5 1.5L14 6l1 1-1.5 1.5L15 10l-1 1-1.5-1.5L11 11l-1-1 1.5-1.5L10 7l1-1z"/></svg>';
+
+  const muteBtn = document.getElementById('muteToggle');
+  const syncMuteBtn = () => {
+    if (!muteBtn) return;
+    muteBtn.classList.toggle('muted', isMuted);
+    muteBtn.setAttribute('aria-pressed', String(isMuted));
+    muteBtn.setAttribute('title', isMuted ? 'Unmute Music & SFX' : 'Mute Music & SFX');
+    muteBtn.innerHTML = (isMuted ? speakerMuteSvg : speakerOnSvg) +
+      '<span class="mute-label">' + (isMuted ? 'MUTED' : 'SOUND') + '</span>';
+  };
+  syncMuteBtn();
+
+  if (muteBtn) {
+    muteBtn.addEventListener('click', () => {
+      isMuted = !isMuted;
+      try { localStorage.setItem('kafa_muted', String(isMuted)); } catch (_) {}
+      if (bgMusic) {
+        bgMusic.muted = isMuted;
+        if (!isMuted && bgMusic.paused) {
+          tryPlayMusic();
+        }
+      }
+      syncMuteBtn();
+      if (!isMuted) {
+        ensureAudioCtx();
+        playBlip(660, 0.06);
+      }
+    });
+  }
 
   // Play SFX on interactive pixel elements
   document.addEventListener('click', (e) => {
+    if (e.target.closest('#muteToggle')) return;
     const btn = e.target.closest('a, button, .filter-tab, .inv-slot, .gallery-item, .gallery-card, .sql-gallery-item, .showcase-card, .cert-thumb-box');
     if (btn) playBlip(640, 0.055);
   });
