@@ -116,16 +116,20 @@
   const speakerOnSvg = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10L5 10H2V6zm9 0h1v4h-1V6zm2-2h1v8h-1V4z"/></svg>';
   const speakerMuteSvg = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10L5 10H2V6zm9 0l1.5 1.5L14 6l1 1-1.5 1.5L15 10l-1 1-1.5-1.5L11 11l-1-1 1.5-1.5L10 7l1-1z"/></svg>';
 
+  const tr = (str) => (window.kafaI18n && window.kafaI18n.t ? window.kafaI18n.t(str) : str);
+
   const muteBtn = document.getElementById('muteToggle');
   const syncMuteBtn = () => {
     if (!muteBtn) return;
     muteBtn.classList.toggle('muted', isMuted);
     muteBtn.setAttribute('aria-pressed', String(isMuted));
     muteBtn.setAttribute('title', isMuted ? 'Unmute Music & SFX' : 'Mute Music & SFX');
+    const labelText = tr(isMuted ? 'MUTED' : 'SOUND');
     muteBtn.innerHTML = (isMuted ? speakerMuteSvg : speakerOnSvg) +
-      '<span class="mute-label">' + (isMuted ? 'MUTED' : 'SOUND') + '</span>';
+      '<span class="mute-label">' + labelText + '</span>';
   };
   syncMuteBtn();
+  window.addEventListener('kafa:langchange', syncMuteBtn);
 
   if (muteBtn) {
     muteBtn.addEventListener('click', () => {
@@ -173,7 +177,7 @@
       menuLinks.forEach((l, i) => l.classList.toggle('active', i === index));
       const target = menuLinks[index];
       if (previewText && target && target.dataset.preview) {
-        previewText.textContent = target.dataset.preview;
+        previewText.textContent = tr(target.dataset.preview);
       }
       if (withSound) playBlip(420, 0.035);
     };
@@ -263,8 +267,8 @@
   window.openLightbox = function (src, title, desc) {
     if (!lightboxModal) return;
     if (lightboxImg) lightboxImg.src = src;
-    if (lightboxTitle) lightboxTitle.textContent = title || '';
-    if (lightboxDesc) lightboxDesc.textContent = desc || '';
+    if (lightboxTitle) lightboxTitle.textContent = tr(title || '');
+    if (lightboxDesc) lightboxDesc.textContent = tr(desc || '');
     lightboxModal.classList.add('active');
     document.body.style.overflow = 'hidden';
     playBlip(720, 0.055);
