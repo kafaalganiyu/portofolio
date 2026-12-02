@@ -116,7 +116,7 @@
     ['QUEST 04 · NEW', 'PROYEK 04 · BARU'],
     ['CLEAR!', 'SELESAI!'],
     ['9,994 ORDERS · 4 YRS', '9.994 TRANSAKSI · 4 THN'],
-    ['85,000+ TRACKS · 10B+ STREAMS', '85.000+ LAGU · 10M+ STREAM'],
+    ['85,000+ TRACKS · 10B+ STREAMS', '85.000+ LAGU · 10 MILIAR+ STREAM'],
     ['3,862 ALUMNI · 13 FACULTIES', '3.862 ALUMNI · 13 FAKULTAS'],
     ['66.6 SAFETY SCORE · SD/MI', 'SKOR KEAMANAN 66,6 · SD/MI'],
     ['Superstore Sales & Profit Performance Dashboard', 'Dashboard Kinerja Penjualan & Profit Superstore'],
@@ -757,13 +757,13 @@
     t: (str) => translatePlain(str, currentLang)
   };
 
-  // Wire toggle button
-  const langBtn = document.getElementById('langToggle');
-  if (langBtn) {
-    langBtn.addEventListener('click', () => {
-      setLanguage(currentLang === 'en' ? 'id' : 'en');
-    });
-  }
+  // Wire toggle button via event delegation (resilient across DOM updates)
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest && e.target.closest('#langToggle');
+    if (!btn) return;
+    e.preventDefault();
+    setLanguage(currentLang === 'en' ? 'id' : 'en');
+  });
 
   // Apply on load (including saved Indonesian preference across subpages)
   if (currentLang === 'id') {
