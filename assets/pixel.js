@@ -304,7 +304,7 @@
 
     const subject = encodeURIComponent('Portfolio Contact Inquiry from ' + name);
     const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + msg);
-    const mailtoUrl = 'mailto:alganiyukafaa@gmail.com?subject=' + subject + '&body=' + body;
+    const mailtoUrl = 'mailto:kafaalganiyu.work@gmail.com?subject=' + subject + '&body=' + body;
 
     setTimeout(() => {
       window.location.href = mailtoUrl;
