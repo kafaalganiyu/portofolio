@@ -704,20 +704,25 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .hero-grass-fill {
   position: absolute;
-  top: 55%;
+  top: 410px;
   left: 0;
   right: 0;
   bottom: 0;
-  background: #143025;
+  background: linear-gradient(180deg, rgba(20, 48, 37, 0) 0%, #143025 105px, #143025 100%);
+  z-index: 2;
 }
 .hero-grass-img {
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 520px;
   background-image: url('../public/rumput.png');
   background-position: center top;
   background-size: cover;
   background-repeat: no-repeat;
   image-rendering: pixelated;
+  z-index: 1;
 }
 
 /* Horizon Anchor locks house & mage bottoms firmly inside the sunlit meadow */
@@ -936,10 +941,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .arcade-menu-preview {
   margin-top: 14px;
   padding-top: 10px;
+  min-height: 50px;
   border-top: 2px dashed rgba(255, 255, 255, 0.22);
   font-family: var(--font-display);
   font-size: 14px;
   font-weight: 600;
+  line-height: 1.4;
   color: var(--text-light-sub);
   display: flex;
   align-items: center;

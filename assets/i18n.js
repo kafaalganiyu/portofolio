@@ -51,7 +51,7 @@
     ['PROFILE', 'PROFIL'],
     ['CONTACT', 'KONTAK'],
     ['Explore 4 end-to-end BI, PostgreSQL, and policy analytics case studies.', 'Jelajahi 4 studi kasus BI, PostgreSQL, dan analitik kebijakan end-to-end.'],
-    ['View Tangsel Education Dept study, Roote Trails internship, Pusat Karier leadership, and toolkit.', 'Lihat kajian Disdikbud Tangsel, magang Roote Trails, kepemimpinan Pusat Karier, dan keahlian teknis.'],
+    ['View Tangsel study, Roote Trails, Pusat Karier, and toolkit.', 'Lihat kajian Tangsel, Roote Trails, Pusat Karier, dan keahlian teknis.'],
     ["Read Kafa's biography, academic background, and career summary.", 'Baca biografi, latar belakang akademik, dan ringkasan karier Kafa.'],
     ['Get in touch via Email, LinkedIn, Instagram, or the contact form.', 'Hubungi melalui Email, LinkedIn, Instagram, atau formulir pesan.'],
 
