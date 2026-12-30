@@ -1,12 +1,12 @@
 /* ==========================================================================
-   KAFA AL GANIYU — CLEAN EDITORIAL PORTFOLIO INTERACTION ENGINE
+   KAFA AL GANIYU — PORTFOLIO INTERACTION ENGINE
    Shared across index.html, experience.html, organization.html, project-1..4
    ========================================================================== */
 
 (() => {
   const tr = (str) => (window.kafaI18n && window.kafaI18n.t ? window.kafaI18n.t(str) : str);
 
-  // 1. Optional Background Audio Toggle (muted off unless toggled by user or prior pref)
+  // 1. Optional Background Music Toggle (muted off by default)
   let isMuted = true;
   try {
     const saved = localStorage.getItem('kafa_muted');
@@ -73,7 +73,7 @@
     });
   }
 
-  // 3. Project Filter Tabs
+  // 3. Project Category Filter
   const filterTabs = document.querySelectorAll('.filter-tab[data-filter]');
   const projectCards = document.querySelectorAll('.project-card[data-category]');
   if (filterTabs.length && projectCards.length) {
@@ -107,7 +107,7 @@
     });
   }
 
-  // 5. Reveal IntersectionObserver (also immediately reveals elements above or inside viewport)
+  // 5. Reveal IntersectionObserver (immediately reveals items inside/above viewport)
   const reveals = document.querySelectorAll('.reveal');
   const revealVisible = () => {
     const thresholdY = window.innerHeight * 1.12;
@@ -157,96 +157,46 @@
     document.body.style.overflow = '';
   };
 
-  // 7. All Skills Modal
-  const skillsModal = document.getElementById('skillsModal');
-  window.openSkillsModal = function () {
-    if (!skillsModal) return;
-    skillsModal.classList.add('active');
-    document.body.style.overflow = 'hidden';
-  };
-  window.closeSkillsModal = function () {
-    if (!skillsModal) return;
-    skillsModal.classList.remove('active');
-    document.body.style.overflow = '';
-  };
-
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      if (lightboxModal && lightboxModal.classList.contains('active')) window.closeLightbox();
-      if (skillsModal && skillsModal.classList.contains('active')) window.closeSkillsModal();
+    if (e.key === 'Escape' && lightboxModal && lightboxModal.classList.contains('active')) {
+      window.closeLightbox();
     }
   });
 
-  // 8. Clean Interactive Message Form (#message)
-  const topicPills = document.querySelectorAll('.topic-pill[data-topic]');
-  let selectedTopic = 'Data analytics project';
-  topicPills.forEach(pill => {
-    pill.addEventListener('click', () => {
-      topicPills.forEach(p => p.classList.toggle('active', p === pill));
-      selectedTopic = pill.dataset.topic || pill.textContent.trim();
-    });
-  });
-
-  const dayPickerRow = document.getElementById('dayPickerRow');
-  let selectedCallDay = '';
-  if (dayPickerRow) {
-    const dayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-    const base = new Date();
-    for (let i = 1; i <= 7; i++) {
-      const d = new Date(base);
-      d.setDate(base.getDate() + i);
-      const label = dayNames[d.getDay()] + ' ' + d.getDate();
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'day-pill';
-      btn.dataset.day = label;
-      btn.innerHTML = '<span>' + dayNames[d.getDay()] + '</span><strong>' + d.getDate() + '</strong>';
-      btn.addEventListener('click', () => {
-        const wasActive = btn.classList.contains('active');
-        dayPickerRow.querySelectorAll('.day-pill').forEach(b => b.classList.remove('active'));
-        if (!wasActive) {
-          btn.classList.add('active');
-          selectedCallDay = label;
-        } else {
-          selectedCallDay = '';
-        }
-      });
-      dayPickerRow.appendChild(btn);
-    }
-  }
-
-  const msgTextarea = document.getElementById('cMessage');
-  const charCount = document.getElementById('charCount');
-  if (msgTextarea && charCount) {
-    msgTextarea.addEventListener('input', () => {
-      charCount.textContent = msgTextarea.value.length + '/1000';
+  // 7. Copy Email Button
+  const copyBtn = document.getElementById('copyEmailBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      const email = copyBtn.dataset.email || 'kafaalganiyu.work@gmail.com';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).catch(() => {});
+      }
+      copyBtn.textContent = tr('Copied!');
+      setTimeout(() => {
+        copyBtn.textContent = tr('Copy');
+      }, 1800);
     });
   }
 
+  // 8. Contact Form Mailto Handler
   window.handleContactSubmit = function (e) {
-    if (e) e.preventDefault();
+    e.preventDefault();
     const nameEl = document.getElementById('cName');
+    const emailEl = document.getElementById('cEmail');
+    const topicEl = document.getElementById('cTopic');
     const msgEl = document.getElementById('cMessage');
     const successBox = document.getElementById('formSuccessMsg');
 
     const name = nameEl ? nameEl.value.trim() : '';
+    const email = emailEl ? emailEl.value.trim() : '';
+    const topic = topicEl ? topicEl.value.trim() : 'Portfolio Inquiry';
     const msg = msgEl ? msgEl.value.trim() : '';
-    if (!msg && msgEl) {
-      msgEl.focus();
-      return;
-    }
 
     if (successBox) successBox.style.display = 'block';
 
-    const subject = encodeURIComponent('[' + selectedTopic + '] Inquiry' + (name ? ' from ' + name : ''));
-    const bodyLines = [
-      'Topic: ' + selectedTopic,
-      selectedCallDay ? 'Preferred call day: ' + selectedCallDay : '',
-      name ? 'Name / Organization: ' + name : '',
-      '',
-      msg
-    ].filter((line, idx, arr) => !(line === '' && idx < 3 && arr[idx] === ''));
-    const mailtoUrl = 'mailto:kafaalganiyu.work@gmail.com?subject=' + subject + '&body=' + encodeURIComponent(bodyLines.join('\n'));
+    const subject = encodeURIComponent('[' + topic + '] Inquiry from ' + name);
+    const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\nTopic: ' + topic + '\n\nMessage:\n' + msg);
+    const mailtoUrl = 'mailto:kafaalganiyu.work@gmail.com?subject=' + subject + '&body=' + body;
 
     setTimeout(() => {
       window.location.href = mailtoUrl;

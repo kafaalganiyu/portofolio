@@ -18,11 +18,93 @@
     ['UIN Jakarta University Tracer Study Analytics & Executive Report : Pusat Karier : Kafa Al Ganiyu', 'Analitik Tracer Study UIN Jakarta & Laporan Eksekutif : Pusat Karier : Kafa Al Ganiyu'],
     ['Every Child Deserves to Be Free from Bullying : Asesmen Nasional 2022 : Kafa Al Ganiyu', 'Setiap Anak Berhak Terbebas dari Bullying : Asesmen Nasional 2022 : Kafa Al Ganiyu'],
 
-    // Clean Theme Navigation & Hero
+    // Editorial Analytics Theme (Midnight Slate + Electric Teal)
+    ['Overview', 'Ringkasan'],
+    ['Experience', 'Pengalaman'],
+    ['Case Studies', 'Studi Kasus'],
+    ['Toolkit & Certs', 'Keahlian & Sertifikat'],
+    ['Hire / Contact', 'Hubungi'],
+    ['DATA ANALYTICS & POLICY RESEARCH · JAKARTA', 'ANALITIK DATA & RISET KEBIJAKAN · JAKARTA'],
+    ['Information Systems undergraduate and Data Analyst specializing in SQL data modeling, automated validation pipelines, statistical research, and executive Power BI reporting.', 'Mahasiswa Sistem Informasi sekaligus Data Analyst yang berfokus pada pemodelan SQL, pipeline validasi otomatis, riset statistika, dan pelaporan eksekutif Power BI.'],
+    ['Explore Case Studies →', 'Jelajahi Studi Kasus →'],
+    ['View Work History', 'Lihat Riwayat Kerja'],
+    ['Alumni & Institutional Records', 'Data Alumni & Institusi'],
+    ['Cross-Faculty Data Governance', 'Tata Kelola Data Lintas Fakultas'],
+    ['End-to-End BI & Policy Pipelines', 'Pipeline BI & Kebijakan End-to-End'],
+    ['Data Analyst & Statistics Specialist', 'Data Analyst & Tenaga Ahli Statistika'],
+    ['OPEN', 'TERSEDIA'],
+    ['Project-Based · Dec 2026', 'Per-Project · Des 2026'],
+    ['Active Internship · Nov 2026 – Present', 'Magang Aktif · Nov 2026 – Sekarang'],
+    ['Roote Trails · Yogyakarta (Remote)', 'Roote Trails · Yogyakarta (Jarak Jauh)'],
+    ['Core Stack', 'Teknologi Utama'],
+    ['Based in Jakarta, Indonesia', 'Berdomisili di Jakarta, Indonesia'],
+    ['Full Experience →', 'Pengalaman Lengkap →'],
+    ['01 / PROFILE & CAREER TIMELINE', '01 / PROFIL & LINIMASA KARIER'],
+    ['Hands-on delivery across municipal policy research, remote database operations, and university-wide institutional analytics.', 'Pengalaman langsung dalam riset kebijakan daerah, operasional basis data jarak jauh, dan analitik institusional tingkat universitas.'],
+    ['Executive Profile', 'Profil Singkat'],
+    ['Academic Track', 'Pendidikan'],
+    ['2024 – PRESENT', '2024 – SEKARANG'],
+    ['Information Systems · Faculty of Science and Technology', 'Sistem Informasi · Fakultas Sains dan Teknologi'],
+    ['GPA 3.47 / 4.00 · Data Mining & BI Focus', 'IPK 3,47 / 4,00 · Fokus Data Mining & BI'],
+    ['Dinas Pendidikan Kota Tangerang Selatan · Project-Based', 'Dinas Pendidikan Kota Tangerang Selatan · Per-Project'],
+    ['DEC 2026', 'DES 2026'],
+    ['December 2026 · Kota Tangerang Selatan, Banten · Dropout Risk Mapping & Prevention', 'Desember 2026 · Kota Tangerang Selatan, Banten · Pemetaan & Pengurangan Risiko Putus Sekolah'],
+    ['View job breakdown →', 'Lihat rincian pekerjaan →'],
+    ['Daerah Istimewa Yogyakarta, Indonesia · Remote', 'Daerah Istimewa Yogyakarta, Indonesia · Jarak Jauh'],
+    ['November 2025 – July 2026 · DKI Jakarta, Indonesia · Official Internship', 'November 2025 – Juli 2026 · DKI Jakarta, Indonesia · Magang Resmi'],
+    ['View job breakdown & gallery →', 'Lihat rincian & galeri →'],
+    ['02 / SELECTED WORK', '02 / KARYA PILIHAN'],
+    ['All (4)', 'Semua (4)'],
+    ['Storytelling', 'Data Storytelling'],
+    ['CASE STUDY 01 · RETAIL BUSINESS INTELLIGENCE', 'STUDI KASUS 01 · INTELIJEN BISNIS RITEL'],
+    ['CASE STUDY 02 · SQL DATA ENGINEERING & BI', 'STUDI KASUS 02 · REKAYASA DATA SQL & BI'],
+    ['CASE STUDY 03 · INSTITUTIONAL RESEARCH', 'STUDI KASUS 03 · RISET INSTITUSIONAL'],
+    ['CASE STUDY 04 · PUBLIC POLICY ANALYTICS', 'STUDI KASUS 04 · ANALITIK KEBIJAKAN PUBLIK'],
+    ['Interactive Power BI analytics dashboard built on the Kaggle Superstore dataset—visualizing multi-year revenue velocity, regional profit margin distributions, customer segment behavior, and DAX KPIs via Power Query ETL.', 'Dashboard analitik Power BI interaktif berbasis dataset Superstore Kaggle—memvisualisasikan tren pendapatan multi-tahun, distribusi margin laba regional, perilaku segmen pelanggan, serta KPI DAX melalui Power Query ETL.'],
+    ['End-to-end streaming analytics workflow: consolidated 24+ monthly transaction tables, staged and indexed relational queries in PostgreSQL 18 (pgAdmin), and designed an interactive Power BI executive report.', 'Alur analitik streaming end-to-end: menggabungkan 24+ tabel transaksi bulanan, menyusun query relasional terindeks di PostgreSQL 18 (pgAdmin), serta merancang laporan eksekutif Power BI interaktif.'],
+    ['University-wide graduate evaluation spanning 13 faculties (Wisuda 135–138). Engineered automated spreadsheet validation formulas, benchmarked graduate waiting times, and presented strategic recommendations to university leadership.', 'Evaluasi lulusan tingkat universitas lintas 13 fakultas (Wisuda 135–138). Merancang formula validasi spreadsheet otomatis, tolok ukur masa tunggu kerja, serta memaparkan rekomendasi strategis kepada pimpinan universitas.'],
+    ['Data storytelling and key influencer analysis of Indonesia’s 2022 National Assessment (SD/MI), evaluating urban vs. regency vulnerability gaps and teacher guidance drivers raising school safety scores up to 92.', 'Data storytelling dan analisis faktor pendorong Asesmen Nasional 2022 (SD/MI), mengevaluasi kesenjangan kerentanan kota vs kabupaten serta pengaruh bimbingan guru yang mengangkat skor keamanan hingga 92.'],
+    ['Read Case Study →', 'Baca Studi Kasus →'],
+    ['03 / CAPABILITIES & CREDENTIALS', '03 / KEAHLIAN & SERTIFIKASI'],
+    ['Technical stack, student organization leadership at HIMSI UIN Jakarta, and verified industry credentials.', 'Perangkat teknis, kepemimpinan organisasi di HIMSI UIN Jakarta, serta sertifikasi resmi terverifikasi.'],
+    ['Technical Toolkit', 'Perangkat Teknis'],
+    ['8 CORE TOOLS', '8 PERANGKAT UTAMA'],
+    ['Organizational Leadership', 'Kepemimpinan Organisasi'],
+    ['Details →', 'Detail →'],
+    ['HIMSI UIN JAKARTA · 2026 – PRESENT', 'HIMSI UIN JAKARTA · 2026 – SEKARANG'],
+    ['ORGANIZING COMMITTEE CHAIRMAN · 2024', 'KETUA PELAKSANA · 2024'],
+    ['Led 40 committee staff across 8 divisions for a milestone celebration with 180+ attendees.', 'Memimpin 40 panitia di 8 divisi untuk perayaan puncak dengan 180+ peserta.'],
+    ['View Organization Details →', 'Lihat Detail Organisasi →'],
+    ['Verified Certificates', 'Sertifikat Terverifikasi'],
+    ['CLICK IMAGE TO ZOOM', 'KLIK GAMBAR UNTUK MEMPERBESAR'],
+    ['Skill Academy · Nov 2025', 'Skill Academy · Nov 2025'],
+    ['Skill Academy · Mar 2025', 'Skill Academy · Mar 2025'],
+    ['Kelas.work · Mar 2025', 'Kelas.work · Mar 2025'],
+    ['04 / CONNECT', '04 / HUBUNGI'],
+    ['Open to data analytics collaborations, statistical policy research, business intelligence dashboards, or database engineering roles.', 'Terbuka untuk kolaborasi analitik data, riset statistika kebijakan, dashboard Business Intelligence, maupun peran rekayasa basis data.'],
+    ['Copy', 'Salin'],
+    ['Copied!', 'Disalin!'],
+    ['Your Name', 'Nama Anda'],
+    ['Your Email', 'Email Anda'],
+    ['Inquiry Topic', 'Topik Pesan'],
+    ['Message', 'Pesan'],
+    ['Data Analytics & BI Dashboard', 'Analitik Data & Dashboard BI'],
+    ['Statistical & Policy Research', 'Riset Statistika & Kebijakan'],
+    ['Data Analyst / Intern Opportunity', 'Peluang Kerja / Magang Data Analyst'],
+    ['Other Collaboration', 'Kolaborasi Lainnya'],
+    ['Send Direct Email →', 'Kirim Email Langsung →'],
+    ['✓ Draft prepared! Opening your mail client to kafaalganiyu.work@gmail.com...', '✓ Draf siap! Membuka aplikasi email ke kafaalganiyu.work@gmail.com...'],
+    ['Credentials', 'Sertifikat'],
+    ['© 2026 Kafa Al Ganiyu · Jakarta, Indonesia', '© 2026 Kafa Al Ganiyu · Jakarta, Indonesia'],
+
+    // Clean Theme Subpages
     ['About me', 'Tentang saya'],
     ['Work', 'Karya'],
     ['Beyond', 'Lainnya'],
     ['Get in touch', 'Hubungi saya'],
+    ['← Back to Experience', '← Kembali ke Pengalaman'],
+    ['← Back to Credentials', '← Kembali ke Sertifikat'],
+    ['← Back to Case Studies', '← Kembali ke Studi Kasus'],
     ['← Back to About', '← Kembali ke Profil'],
     ['← Back to Beyond', '← Kembali ke Lainnya'],
     ['← Back to Work', '← Kembali ke Karya'],
@@ -668,11 +750,40 @@
     ['name@company.com', 'nama@perusahaan.com'],
     ['Tell me about your project, inquiry, or opportunity...', 'Ceritakan proyek, pertanyaan, atau peluang kerja sama Anda...'],
     ['Your name or organization', 'Nama atau instansi Anda'],
+    ['Tell me about your dataset, project timeline, or role...', 'Ceritakan dataset, jadwal proyek, atau posisi yang ingin didiskusikan...'],
     ["Tell me about your dataset, timeline, role, or what you'd like to collaborate on...", 'Ceritakan dataset, jadwal, posisi, atau kolaborasi yang ingin Anda diskusikan...'],
   ]);
 
   // Exact normalized innerHTML dictionary for rich headings, paragraphs & list items
   const HTML_MAP = new Map([
+    [
+      'Turning Complex Datasets into <span class="serif-accent">Actionable Decisions.</span>',
+      'Mengubah Dataset Kompleks menjadi <span class="serif-accent">Keputusan Tepat.</span>'
+    ],
+    [
+      'Experience &amp; <span class="serif-accent">Background</span>',
+      'Pengalaman &amp; <span class="serif-accent">Latar Belakang</span>'
+    ],
+    [
+      'Analytics <span class="serif-accent">Case Studies</span>',
+      'Studi Kasus <span class="serif-accent">Analitik</span>'
+    ],
+    [
+      'Toolkit, Leadership &amp; <span class="serif-accent">Certifications</span>',
+      'Keahlian, Organisasi &amp; <span class="serif-accent">Sertifikasi</span>'
+    ],
+    [
+      'Let’s Collaborate on <span class="serif-accent">Data &amp; Insights.</span>',
+      'Mari Berkolaborasi dalam <span class="serif-accent">Data &amp; Riset.</span>'
+    ],
+    [
+      'I am a <strong>Data Analyst</strong> and Information Systems undergraduate at <strong>UIN Syarif Hidayatullah Jakarta</strong>, working as a <strong>Project-Based Data Analysis &amp; Statistics Specialist</strong> for the <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> dropout risk study and as a <strong>Data Entry &amp; Management Intern at Roote Trails</strong> (Remote, Yogyakarta).',
+      'Saya adalah seorang <strong>Data Analyst</strong> sekaligus mahasiswa Sistem Informasi di <strong>UIN Syarif Hidayatullah Jakarta</strong>, yang bekerja sebagai <strong>Tenaga Ahli Data Analisis dan Statistika (Per-Project)</strong> pada kajian risiko putus sekolah <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> serta menjalani magang sebagai <strong>Data Entry &amp; Management Intern di Roote Trails</strong> (Jarak Jauh, Yogyakarta).'
+    ],
+    [
+      'Previously, I led a 10-person data specialist team at the university Career Center (Pusat Karier) governing institutional records across 13 faculties and 7,530+ graduates.',
+      'Sebelumnya, saya memimpin tim berisi 10 spesialis data di Pusat Karier universitas untuk mengelola data institusional di 13 fakultas dan 7.530+ lulusan.'
+    ],
     [
       'Turning raw data into <span class="serif-em">clarity,</span>',
       'Mengubah data mentah menjadi <span class="serif-em">kejelasan,</span>'
