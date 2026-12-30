@@ -9,6 +9,7 @@
   // Exact plain-text dictionary (EN -> ID)
   const TEXT_MAP = new Map([
     // Document Titles
+    ['Kafa Al Ganiyu | Data Analyst & Statistics Specialist', 'Kafa Al Ganiyu | Data Analyst & Tenaga Ahli Statistika'],
     ['Kafa Al Ganiyu : Data Analyst Portfolio', 'Kafa Al Ganiyu : Portofolio Data Analyst'],
     ['Work Experience Details : Kafa Al Ganiyu', 'Detail Pengalaman Kerja : Kafa Al Ganiyu'],
     ['Organization Experience Details : Kafa Al Ganiyu', 'Detail Pengalaman Organisasi : Kafa Al Ganiyu'],
@@ -16,6 +17,105 @@
     ['Spotify Artist Streaming Analytics & BI Dashboard : PostgreSQL & Power BI : Kafa Al Ganiyu', 'Analitik Streaming Artis Spotify & Dashboard BI : PostgreSQL & Power BI : Kafa Al Ganiyu'],
     ['UIN Jakarta University Tracer Study Analytics & Executive Report : Pusat Karier : Kafa Al Ganiyu', 'Analitik Tracer Study UIN Jakarta & Laporan Eksekutif : Pusat Karier : Kafa Al Ganiyu'],
     ['Every Child Deserves to Be Free from Bullying : Asesmen Nasional 2022 : Kafa Al Ganiyu', 'Setiap Anak Berhak Terbebas dari Bullying : Asesmen Nasional 2022 : Kafa Al Ganiyu'],
+
+    // Clean Theme Navigation & Hero
+    ['About me', 'Tentang saya'],
+    ['Work', 'Karya'],
+    ['Beyond', 'Lainnya'],
+    ['Get in touch', 'Hubungi saya'],
+    ['← Back to About', '← Kembali ke Profil'],
+    ['← Back to Beyond', '← Kembali ke Lainnya'],
+    ['← Back to Work', '← Kembali ke Karya'],
+    ['← All Work', '← Semua Karya'],
+    ['All Work', 'Semua Karya'],
+    ['Case Study 01', 'Studi Kasus 01'],
+    ['Case Study 02', 'Studi Kasus 02'],
+    ['Case Study 03', 'Studi Kasus 03'],
+    ['Case Study 04', 'Studi Kasus 04'],
+    ['← Prev: Case Study 01', '← Sebelumnya: Studi Kasus 01'],
+    ['← Prev: Case Study 02', '← Sebelumnya: Studi Kasus 02'],
+    ['← Prev: Case Study 03', '← Sebelumnya: Studi Kasus 03'],
+    ['Next: Case Study 02 (Spotify BI) →', 'Berikutnya: Studi Kasus 02 (Spotify BI) →'],
+    ['Next: Case Study 03 (Tracer Study) →', 'Berikutnya: Studi Kasus 03 (Tracer Study) →'],
+    ['Next: Case Study 04 (Policy Data) →', 'Berikutnya: Studi Kasus 04 (Data Kebijakan) →'],
+    ['Explore More Analytics Case Studies', 'Jelajahi Studi Kasus Analitik Lainnya'],
+    ['I’ll make sure my analysis brings a clear and measurable impact to every decision.', 'Saya memastikan setiap analisis data memberikan dampak yang terukur bagi setiap keputusan.'],
+    ['Available now', 'Siap berkolaborasi'],
+    ['It’s Kafa Al Ganiyu', 'Saya Kafa Al Ganiyu'],
+    ["Hello, I'm Kafa, a Data Analyst & Statistics Specialist based in Indonesia.", 'Halo, saya Kafa, Data Analyst & Tenaga Ahli Statistika di Indonesia.'],
+    ['Living data & analytics', 'Analitik data & BI'],
+    ['Get to know about me', 'Kenali profil saya'],
+
+    // Clean Section 1: #about
+    ['Simply a data analyst who loves turning complexity into clarity.', 'Seorang analis data yang mengubah kompleksitas angka menjadi kejelasan keputusan.'],
+    ['Data Analyst based in Indonesia.', 'Data Analyst berbasis di Indonesia.'],
+    ['Data Analyst & Statistics Specialist based in Indonesia.', 'Data Analyst & Tenaga Ahli Statistika berbasis di Indonesia.'],
+    ['Working Experience', 'Pengalaman Kerja'],
+    ['View details per role →', 'Lihat detail per peran →'],
+    ['Roote Trails · Remote', 'Roote Trails · Jarak Jauh'],
+    ['Career Center UIN Syarif Hidayatullah Jakarta', 'Pusat Karier UIN Syarif Hidayatullah Jakarta'],
+    ['Dec 2026', 'Des 2026'],
+    ['Nov 2026 - Present', 'Nov 2026 - Sekarang'],
+    ['Nov 2025 - Jul 2026', 'Nov 2025 - Jul 2026'],
+    ["Because for me, working with data isn't just about charts. It's a craft.", 'Karena bagi saya, mengolah data bukan sekadar membuat grafik. Ini adalah sebuah keahlian.'],
+
+    // Clean Section 2: #work
+    ['From relational PostgreSQL pipelines to Power BI dashboards, I’ve got you covered.', 'Dari pipeline PostgreSQL relasional hingga dashboard Power BI, saya siap membantu.'],
+    ['All Projects (4)', 'Semua Proyek (4)'],
+    ['9,994 orders · 4 yrs', '9.994 pesanan · 4 thn'],
+    ['85,000+ tracks · 10B+ streams', '85.000+ lagu · 10M+ pemutaran'],
+    ['3,862 alumni · 13 faculties', '3.862 alumni · 13 fakultas'],
+    ['66.6 safety score · SD/MI', 'Skor aman 66,6 · SD/MI'],
+    ['Superstore Sales & Profit Dashboard', 'Dashboard Penjualan & Profit Superstore'],
+    ['Interactive Power BI analytics visualizing multi-year sales velocity, regional profit margin distributions, customer segments, and DAX measures via Power Query ETL.', 'Analitik Power BI interaktif yang memvisualisasikan tren penjualan multi-tahun, distribusi margin laba regional, segmen pelanggan, serta ukuran DAX melalui Power Query ETL.'],
+    ['Spotify Artist Streaming Analytics', 'Analitik Streaming Artis Spotify'],
+    ['End-to-end music intelligence pipeline cleaning 24+ monthly transaction tables, optimizing relational SQL in PostgreSQL 18, and visualizing global stream dynamics in Power BI.', 'Pipeline intelijen musik end-to-end yang membersihkan 24+ tabel transaksi bulanan, mengoptimalkan SQL relasional di PostgreSQL 18, dan memvisualisasikan tren global di Power BI.'],
+    ['UIN Jakarta Tracer Study & Executive Report', 'Tracer Study UIN Jakarta & Laporan Eksekutif'],
+    ['University-wide institutional research evaluating 3,862 graduate respondents across 13 faculties (Wisuda 135–138), automated validation pipelines, and executive policy slides.', 'Riset institusional universitas yang mengevaluasi 3.862 responden lulusan lintas 13 fakultas (Wisuda 135–138), pipeline validasi otomatis, dan presentasi eksekutif.'],
+    ['Anti-Bullying Insights (Asesmen Nasional 2022)', 'Wawasan Anti-Bullying (Asesmen Nasional 2022)'],
+    ['Data storytelling & key influencer analysis on Indonesia’s 2022 National Assessment (SD/MI), highlighting school vulnerability gaps and teacher guidance factors.', 'Data storytelling & analisis faktor pendorong pada Asesmen Nasional 2022 (SD/MI), menyoroti kesenjangan kerentanan sekolah dan peran bimbingan guru.'],
+    ['Explore case study →', 'Pelajari studi kasus →'],
+
+    // Clean Section 3: #beyond
+    ['Education, verified certifications, and the student communities I build with.', 'Pendidikan, sertifikasi terverifikasi, dan komunitas tempat saya bertumbuh.'],
+    ['Education', 'Pendidikan'],
+    ['2024 – Present', '2024 – Sekarang'],
+    ['Universitas Islam Negeri Syarif Hidayatullah Jakarta', 'Universitas Islam Negeri Syarif Hidayatullah Jakarta'],
+    ['Bachelor of Information Systems · Current GPA: 3.47 / 4.00', 'S1 Sistem Informasi · IPK Saat Ini: 3,47 / 4,00'],
+    ['Focus: Database Systems, Business Intelligence, Data Mining & Statistical Analytics', 'Fokus: Sistem Basis Data, Business Intelligence, Data Mining & Analitik Statistik'],
+    ['5 certifications in BI visualization, data preparation, Excel & analytics. Click any to preview.', '5 sertifikasi dalam visualisasi BI, persiapan data, Excel & analitik. Klik untuk memperbesar.'],
+    ['Tableau Mastery', 'Tableau Mastery'],
+    ['Data & Preparation', 'Persiapan Data'],
+    ['Excel Data Management', 'Manajemen Data Excel'],
+    ['Intro to Data Analytics', 'Pengantar Analitik Data'],
+    ['Community', 'Komunitas'],
+    ['HIMSI UIN Jakarta · 2026 – Present', 'HIMSI UIN Jakarta · 2026 – Sekarang'],
+    ['Governed human resource development, implemented Work Breakdown Structures (WBS), and evaluated department KPIs.', 'Mengelola pengembangan SDM, menerapkan Work Breakdown Structure (WBS), dan mengevaluasi KPI departemen.'],
+    ['Organizing Committee Chairman · 2024', 'Ketua Pelaksana · 2024'],
+    ['Led 40 committee staff across 8 operational divisions for a milestone celebration with 180+ attendees.', 'Memimpin 40 panitia di 8 divisi operasional untuk acara puncak dengan 180+ peserta.'],
+    ['View organization details →', 'Lihat detail organisasi →'],
+
+    // Clean Section 4: #contact & #message
+    ['This section highlights my analytical skill set and contact information. Thank you!', 'Bagian ini merangkum keahlian analitik serta informasi kontak saya. Terima kasih!'],
+    ['Core Capabilities', 'Kompetensi Utama'],
+    ['Primary Stack', 'Teknologi Utama'],
+    ['SQL & Databases', 'SQL & Basis Data'],
+    ['Wrangling & Stats', 'Pengolahan & Statistika'],
+    ['Show all tools', 'Lihat semua keahlian'],
+    ['This is my analytical toolkit that I can deliver to you.', 'Berikut perangkat analitik yang siap saya terapkan untuk Anda.'],
+    ['Based in', 'Domisili'],
+    ['Jakarta, Indonesia', 'Jakarta, Indonesia'],
+    ['or send a message below ↓', 'atau kirim pesan di bawah ↓'],
+    ['Have a data project in mind, a research collaboration, or a role? Pick a topic, choose an optional day to chat, and reach out directly.', 'Punya proyek data, kolaborasi riset, atau peluang kerja? Pilih topik, pilih hari diskusi opsional, dan hubungi langsung.'],
+    ['Data analytics project', 'Proyek analitik data'],
+    ['Full-time / Intern role', 'Posisi penuh waktu / magang'],
+    ['Research & policy study', 'Riset & kajian kebijakan'],
+    ['Other', 'Lainnya'],
+    ['(optional)', '(opsional)'],
+    ['Send via Email', 'Kirim lewat Email'],
+    ['Message on LinkedIn', 'Pesan di LinkedIn'],
+    ["✓ Message prepared! Opening your mail client to kafaalganiyu.work@gmail.com...", '✓ Pesan siap dikirim! Membuka aplikasi email ke kafaalganiyu.work@gmail.com...'],
+    ['Software, query engines, and analytical domains used across projects.', 'Perangkat lunak, mesin query, dan domain analitik yang digunakan di berbagai proyek.'],
 
     // Preloader & Navbar
     ['LOADING WORLD...', 'MEMUAT DUNIA...'],
@@ -567,10 +667,72 @@
     ['e.g. Sarah Jenkins', 'cth. Budi Santoso'],
     ['name@company.com', 'nama@perusahaan.com'],
     ['Tell me about your project, inquiry, or opportunity...', 'Ceritakan proyek, pertanyaan, atau peluang kerja sama Anda...'],
+    ['Your name or organization', 'Nama atau instansi Anda'],
+    ["Tell me about your dataset, timeline, role, or what you'd like to collaborate on...", 'Ceritakan dataset, jadwal, posisi, atau kolaborasi yang ingin Anda diskusikan...'],
   ]);
 
-  // Exact normalized innerHTML dictionary for rich paragraphs & list items containing <strong>/<code>
+  // Exact normalized innerHTML dictionary for rich headings, paragraphs & list items
   const HTML_MAP = new Map([
+    [
+      'Turning raw data into <span class="serif-em">clarity,</span>',
+      'Mengubah data mentah menjadi <span class="serif-em">kejelasan,</span>'
+    ],
+    [
+      'Let’s get to know more about <span class="serif-em">me</span>',
+      'Kenali lebih dekat tentang <span class="serif-em">saya</span>'
+    ],
+    [
+      'I’m <span class="serif-em">Kafa Al Ganiyu</span>',
+      'Saya <span class="serif-em">Kafa Al Ganiyu</span>'
+    ],
+    [
+      'I can help you analyze a <span class="serif-em">project</span> like this',
+      'Saya siap membantu menganalisis <span class="serif-em">proyek</span> seperti ini'
+    ],
+    [
+      'Beyond the <span class="serif-em">data</span>',
+      'Di balik <span class="serif-em">data</span>'
+    ],
+    [
+      'Verified <span class="serif-em">Credentials</span>',
+      'Sertifikat <span class="serif-em">Terverifikasi</span>'
+    ],
+    [
+      '<span class="serif-em">Extra</span> detail to know better',
+      'Detail <span class="serif-em">tambahan</span> untuk mengenal lebih baik'
+    ],
+    [
+      'They call me <span class="serif-em">data-driven</span> for a reason',
+      'Mengutamakan keputusan <span class="serif-em">berbasis data</span>'
+    ],
+    [
+      'Let’s have a <span class="serif-em">talk</span>',
+      'Mari <span class="serif-em">berdiskusi</span>'
+    ],
+    [
+      'Send me a <span class="serif-em">message</span>',
+      'Kirimkan <span class="serif-em">pesan</span>'
+    ],
+    [
+      '“Confident enough to turn data into <span class="serif-em">Clarity.”</span>',
+      '“Percaya diri mengubah data menjadi <span class="serif-em">Kejelasan.”</span>'
+    ],
+    [
+      'Analytical <span class="serif-em">Toolkit</span>',
+      'Perangkat <span class="serif-em">Analitik</span>'
+    ],
+    [
+      'What would you like to discuss? <span class="req">*</span>',
+      'Apa yang ingin Anda diskusikan? <span class="req">*</span>'
+    ],
+    [
+      'Pick a day for a call <span class="opt">(optional)</span>',
+      'Pilih hari untuk berdiskusi <span class="opt">(opsional)</span>'
+    ],
+    [
+      'Teams bring me fragmented datasets, and I turn them into structured databases, statistical insights, and executive-ready dashboards. Most recently, I worked as a <strong>Project-Based Data Analysis &amp; Statistics Specialist</strong> for the <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> dropout risk mapping study, while managing remote data pipelines at <strong>Roote Trails</strong>—building on my prior experience leading 10 data specialists across 13 faculties (7,530+ alumni records) at <strong>UIN Jakarta Career Center</strong>.',
+      'Tim memberikan dataset yang terpecah, dan saya mengolahnya menjadi basis data terstruktur, temuan statistika, serta dashboard siap keputusan. Terbaru, saya berperan sebagai <strong>Tenaga Ahli Data Analisis dan Statistika (Per-Project)</strong> pada kajian pemetaan risiko putus sekolah <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> sekaligus mengelola alur data jarak jauh di <strong>Roote Trails</strong>—melanjutkan pengalaman memimpin 10 spesialis data lintas 13 fakultas (7.530+ data alumni) di <strong>Pusat Karier UIN Jakarta</strong>.'
+    ],
     [
       'I am a <strong>Data Analyst</strong> and Information Systems undergraduate at <strong>UIN Syarif Hidayatullah Jakarta</strong>, currently serving as a <strong>Project-Based Data Analysis &amp; Statistics Specialist</strong> for the <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> dropout risk study and as a <strong>Data Entry &amp; Management Intern at Roote Trails</strong> (Remote, Yogyakarta). Previously, I led a 10-person data specialist team at the university Career Center (Pusat Karier) governing institutional records across 13 faculties.',
       'Saya adalah seorang <strong>Data Analyst</strong> sekaligus mahasiswa Sistem Informasi di <strong>UIN Syarif Hidayatullah Jakarta</strong>, yang saat ini berperan sebagai <strong>Tenaga Ahli Data Analisis dan Statistika (Per-Project)</strong> pada kajian risiko putus sekolah <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> serta menjalani magang sebagai <strong>Data Entry &amp; Management Intern di Roote Trails</strong> (Jarak Jauh, Yogyakarta). Sebelumnya, saya memimpin tim berisi 10 spesialis data di Pusat Karier universitas untuk mengelola data institusional di 13 fakultas.'
@@ -700,8 +862,8 @@
   }
 
   function applyHtmlElements(lang) {
-    // 1. Rich HTML paragraphs / list items
-    document.querySelectorAll('p, li').forEach(el => {
+    // 1. Rich HTML headings, paragraphs, list items, and quotes
+    document.querySelectorAll('h1, h2, h3, p, li, blockquote').forEach(el => {
       if (el.closest('script, style')) return;
       if (!origHtmlMap.has(el)) origHtmlMap.set(el, el.innerHTML);
       const orig = origHtmlMap.get(el);
