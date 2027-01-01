@@ -18,7 +18,42 @@
     ['UIN Jakarta University Tracer Study Analytics & Executive Report : Pusat Karier : Kafa Al Ganiyu', 'Analitik Tracer Study UIN Jakarta & Laporan Eksekutif : Pusat Karier : Kafa Al Ganiyu'],
     ['Every Child Deserves to Be Free from Bullying : Asesmen Nasional 2022 : Kafa Al Ganiyu', 'Setiap Anak Berhak Terbebas dari Bullying : Asesmen Nasional 2022 : Kafa Al Ganiyu'],
 
-    // Clean Theme Navigation & Hero
+    // Obsidian Theme Navigation & Hero
+    ['Sharpen your data decisions.', 'Tajamkan keputusan berbasis data.'],
+    ['Kafa Al Ganiyu turns raw datasets into statistical insights, clean SQL pipelines, and executive-ready dashboards.', 'Kafa Al Ganiyu mengolah data mentah menjadi temuan statistika, pipeline SQL yang rapi, dan dashboard eksekutif.'],
+    ['Explore my work', 'Lihat karya saya'],
+    ['View work experience →', 'Lihat pengalaman kerja →'],
+    ['Active Engagements', 'Pengalaman Aktif'],
+    ['Case Studies', 'Studi Kasus'],
+    ['Analytics & Policy Workspace', 'Ruang Kerja Analitik & Kebijakan'],
+    ['Data Analyst & Statistics Specialist based in Jakarta, Indonesia.', 'Data Analyst & Tenaga Ahli Statistika berbasis di Jakarta, Indonesia.'],
+    ['End-to-End Case Studies', 'Studi Kasus End-to-End'],
+    ['Power BI, PostgreSQL, SQL ETL, KNIME, and statistical policy research.', 'Power BI, PostgreSQL, SQL ETL, KNIME, dan riset statistika kebijakan.'],
+    ['About & Experience', 'Tentang & Pengalaman'],
+    ['Transforming fragmented datasets into structured databases, statistical findings, and clear decisions.', 'Mengubah dataset terpecah menjadi basis data terstruktur, temuan statistika, dan keputusan yang jelas.'],
+    ['Profile & Background', 'Profil & Latar Belakang'],
+    ['B.Sc. Information Systems · 2024 – Present · GPA 3.47 / 4.00', 'S1 Sistem Informasi · 2024 – Sekarang · IPK 3,47 / 4,00'],
+    ['Collected & analyzed school, socioeconomic, and kecamatan/kelurahan data; designed SD/SMP questionnaires; and produced risk maps, databases, and policy recommendations.', 'Mengumpulkan & menganalisis data sekolah, sosial ekonomi, serta kecamatan/kelurahan; menyusun kuesioner SD/SMP; dan menghasilkan peta risiko, database, serta rekomendasi kebijakan.'],
+    ['Managing structured data entry pipelines, database organization, quality validation, and remote operational data administration.', 'Mengelola alur entri data terstruktur, pengorganisasian basis data, validasi kualitas, dan administrasi data operasional jarak jauh.'],
+    ['Led 10 staff managing institutional alumni dataset pipelines across 13 faculties with automated spreadsheet validation and executive Tracer Study reporting.', 'Memimpin 10 staf mengelola alur data alumni lintas 13 fakultas dengan validasi spreadsheet otomatis dan pelaporan eksekutif Tracer Study.'],
+    ['View detailed breakdown per role →', 'Lihat rincian lengkap per peran →'],
+    ['Selected Case Studies', 'Studi Kasus Pilihan'],
+    ['From relational PostgreSQL pipelines to Power BI dashboards and policy storytelling.', 'Dari pipeline PostgreSQL relasional hingga dashboard Power BI dan storytelling kebijakan.'],
+    ['Toolkit, Credentials & Community', 'Keahlian, Sertifikat & Komunitas'],
+    ['The analytics stack, verified certifications, and student leadership behind the work.', 'Perangkat analitik, sertifikasi terverifikasi, dan kepemimpinan organisasi mahasiswa.'],
+    ['Analytical Toolkit', 'Perangkat Analitik'],
+    ['Community & Leadership', 'Komunitas & Kepemimpinan'],
+    ['Verified Credentials', 'Sertifikat Terverifikasi'],
+    ['Click any certificate to zoom', 'Klik sertifikat untuk memperbesar'],
+    ['Open to data analytics collaborations, research studies, and BI engineering roles.', 'Terbuka untuk kolaborasi analitik data, kajian riset, dan peran rekayasa BI.'],
+    ['Direct Channels', 'Kanal Langsung'],
+    ['Based in Jakarta, Indonesia. Reach out directly via email or social profiles.', 'Berbasis di Jakarta, Indonesia. Hubungi langsung melalui email atau media sosial.'],
+    ['Send a message', 'Kirim pesan'],
+    ['Topic', 'Topik'],
+    ['Preferred call day (optional)', 'Pilih hari diskusi (opsional)'],
+    ['Name (optional)', 'Nama (opsional)'],
+    ['Message *', 'Pesan *'],
+    ['Clean Theme Navigation & Hero', 'Navigasi & Hero'],
     ['About me', 'Tentang saya'],
     ['Work', 'Karya'],
     ['Beyond', 'Lainnya'],
@@ -730,8 +765,12 @@
       'Pilih hari untuk berdiskusi <span class="opt">(opsional)</span>'
     ],
     [
-      'Teams bring me fragmented datasets, and I turn them into structured databases, statistical insights, and executive-ready dashboards. Most recently, I worked as a <strong>Project-Based Data Analysis &amp; Statistics Specialist</strong> for the <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> dropout risk mapping study, while managing remote data pipelines at <strong>Roote Trails</strong>—building on my prior experience leading 10 data specialists across 13 faculties (7,530+ alumni records) at <strong>UIN Jakarta Career Center</strong>.',
-      'Tim memberikan dataset yang terpecah, dan saya mengolahnya menjadi basis data terstruktur, temuan statistika, serta dashboard siap keputusan. Terbaru, saya berperan sebagai <strong>Tenaga Ahli Data Analisis dan Statistika (Per-Project)</strong> pada kajian pemetaan risiko putus sekolah <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> sekaligus mengelola alur data jarak jauh di <strong>Roote Trails</strong>—melanjutkan pengalaman memimpin 10 spesialis data lintas 13 fakultas (7.530+ data alumni) di <strong>Pusat Karier UIN Jakarta</strong>.'
+      'I am a <strong>Data Analyst</strong> and Information Systems undergraduate at <strong>UIN Syarif Hidayatullah Jakarta</strong>. Most recently, I worked as a <strong>Project-Based Data Analysis &amp; Statistics Specialist</strong> for the <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> dropout risk mapping study, while managing remote data pipelines at <strong>Roote Trails</strong>.',
+      'Saya adalah seorang <strong>Data Analyst</strong> dan mahasiswa Sistem Informasi di <strong>UIN Syarif Hidayatullah Jakarta</strong>. Terbaru, saya berperan sebagai <strong>Tenaga Ahli Data Analisis dan Statistika (Per-Project)</strong> pada kajian pemetaan risiko putus sekolah <strong>Dinas Pendidikan Kota Tangerang Selatan</strong>, sekaligus mengelola alur data jarak jauh di <strong>Roote Trails</strong>.'
+    ],
+    [
+      'Previously, I led a 10-person data specialist team at the university Career Center (Pusat Karier) governing institutional alumni records across 13 faculties.',
+      'Sebelumnya, saya memimpin tim berisi 10 spesialis data di Pusat Karier universitas untuk mengelola data alumni institusional lintas 13 fakultas.'
     ],
     [
       'I am a <strong>Data Analyst</strong> and Information Systems undergraduate at <strong>UIN Syarif Hidayatullah Jakarta</strong>, currently serving as a <strong>Project-Based Data Analysis &amp; Statistics Specialist</strong> for the <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> dropout risk study and as a <strong>Data Entry &amp; Management Intern at Roote Trails</strong> (Remote, Yogyakarta). Previously, I led a 10-person data specialist team at the university Career Center (Pusat Karier) governing institutional records across 13 faculties.',

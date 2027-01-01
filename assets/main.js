@@ -89,14 +89,16 @@
     });
   }
 
-  // 4. Scroll Progress & Back-to-Top
+  // 4. Scroll Progress, Transparent-to-Solid Top Nav & Back-to-Top
   const progressBar = document.getElementById('scrollProgress');
   const totopBtn = document.getElementById('totop');
+  const topNav = document.getElementById('topNav');
   const updateScroll = () => {
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
     const scrolled = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
     if (progressBar) progressBar.style.width = scrolled + '%';
     if (totopBtn) totopBtn.classList.toggle('show', window.scrollY > 420);
+    if (topNav) topNav.classList.toggle('scrolled', window.scrollY > 24);
   };
   window.addEventListener('scroll', updateScroll, { passive: true });
   updateScroll();
