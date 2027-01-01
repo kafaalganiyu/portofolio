@@ -18,6 +18,20 @@
     ['UIN Jakarta University Tracer Study Analytics & Executive Report : Pusat Karier : Kafa Al Ganiyu', 'Analitik Tracer Study UIN Jakarta & Laporan Eksekutif : Pusat Karier : Kafa Al Ganiyu'],
     ['Every Child Deserves to Be Free from Bullying : Asesmen Nasional 2022 : Kafa Al Ganiyu', 'Setiap Anak Berhak Terbebas dari Bullying : Asesmen Nasional 2022 : Kafa Al Ganiyu'],
 
+    // Section Headings (Sentence-Style EN <-> ID) & Closing Quote
+    ['About', 'Tentang'],
+    ['Leadership', 'Kepemimpinan'],
+    ['The person behind the data.', 'Orang di balik datanya.'],
+    ['Where I’ve been tested.', 'Tempat saya ditempa.'],
+    ['Hands-on engagements across policy analytics, remote data operations, and team leadership.', 'Pengalaman langsung di analitik kebijakan, operasional data jarak jauh, dan kepemimpinan tim.'],
+    ['Data that speaks for itself.', 'Data yang sudah bicara.'],
+    ['How I take problems apart.', 'Cara saya membongkar masalah.'],
+    ['The analytics stack, query engines, and statistical methods behind every project.', 'Perangkat analitik, mesin query, dan metode statistika di balik setiap proyek.'],
+    ['Growing by helping others grow.', 'Tumbuh dengan menumbuhkan orang lain.'],
+    ['Student leadership, human resource development, and collaborative execution.', 'Kepemimpinan mahasiswa, pengembangan SDM, dan eksekusi kolaboratif.'],
+    ['Got data? Let’s dig in.', 'Punya data? Mari kita bedah.'],
+    ["“Numbers don't make decisions. My job is to make you confident when you do.”", '“Angka tidak mengambil keputusan. Tugas saya adalah membuat Anda yakin saat mengambilnya.”'],
+
     // Obsidian Theme Navigation & Hero
     ['Sharpen your data decisions.', 'Tajamkan keputusan berbasis data.'],
     ['Kafa Al Ganiyu turns raw datasets into statistical insights, clean SQL pipelines, and executive-ready dashboards.', 'Kafa Al Ganiyu mengolah data mentah menjadi temuan statistika, pipeline SQL yang rapi, dan dashboard eksekutif.'],

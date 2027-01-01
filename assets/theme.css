@@ -998,8 +998,22 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
 }
 
 /* ==========================================================================
-   FOOTER (OBSIDIAN #0f0f0f, 96px TOP / 128px BOTTOM)
+   QUOTE & FOOTER (OBSIDIAN #0f0f0f, 96px TOP / 128px BOTTOM)
    ========================================================================== */
+.obs-quote {
+  padding: 96px 24px 112px;
+  text-align: center;
+}
+.obs-quote blockquote {
+  max-width: 820px;
+  margin: 0 auto;
+  font-size: clamp(28px, 4.2vw, 48px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -1.1px;
+  color: var(--ink);
+}
+
 .obs-footer {
   background-color: var(--canvas);
   color: var(--ink);

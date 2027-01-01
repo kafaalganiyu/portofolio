@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/theme.css?v=4">
+<link rel="stylesheet" href="assets/theme.css?v=5">
 </head>
 <body>
 
@@ -33,8 +33,10 @@
 
       <nav class="nav-links-row" id="navLinks" aria-label="Main Navigation">
         <a href="#about">About</a>
+        <a href="#experience">Experience</a>
         <a href="#work">Work</a>
-        <a href="#beyond">Beyond</a>
+        <a href="#skills">Skills</a>
+        <a href="#leadership">Leadership</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -169,37 +171,45 @@
 </section>
 
 <!-- ============================================
-     SECTION 1: ABOUT & WORKING EXPERIENCE (#about)
+     SECTION 1: TENTANG & PENGALAMAN (#about, #experience)
      ============================================ -->
 <section class="obs-section" id="about">
   <div class="wrap">
-    <header class="obs-section-head reveal">
-      <h2>About &amp; Experience</h2>
-      <p>Transforming fragmented datasets into structured databases, statistical findings, and clear decisions.</p>
-    </header>
-
     <div class="about-grid">
-      <!-- Left Bio Card -->
-      <div class="obs-card bio-card reveal">
-        <h3>Profile &amp; Background</h3>
-        <p>
-          I am a <strong>Data Analyst</strong> and Information Systems undergraduate at <strong>UIN Syarif Hidayatullah Jakarta</strong>. Most recently, I worked as a <strong>Project-Based Data Analysis &amp; Statistics Specialist</strong> for the <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> dropout risk mapping study, while managing remote data pipelines at <strong>Roote Trails</strong>.
-        </p>
-        <p>
-          Previously, I led a 10-person data specialist team at the university Career Center (Pusat Karier) governing institutional alumni records across 13 faculties.
-        </p>
+      <!-- Left: Tentang -->
+      <div>
+        <header class="obs-section-head reveal" style="margin-bottom: 24px;">
+          <h2>The person behind the data.</h2>
+          <p>Transforming fragmented datasets into structured databases, statistical findings, and clear decisions.</p>
+        </header>
 
-        <div class="bio-edu-box">
-          <img src="public/uin.png" alt="UIN Syarif Hidayatullah Jakarta">
-          <div>
-            <strong>UIN Syarif Hidayatullah Jakarta</strong>
-            <span>B.Sc. Information Systems · 2024 – Present · GPA 3.47 / 4.00</span>
+        <div class="obs-card bio-card reveal">
+          <h3>Profile &amp; Background</h3>
+          <p>
+            I am a <strong>Data Analyst</strong> and Information Systems undergraduate at <strong>UIN Syarif Hidayatullah Jakarta</strong>. Most recently, I worked as a <strong>Project-Based Data Analysis &amp; Statistics Specialist</strong> for the <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> dropout risk mapping study, while managing remote data pipelines at <strong>Roote Trails</strong>.
+          </p>
+          <p>
+            Previously, I led a 10-person data specialist team at the university Career Center (Pusat Karier) governing institutional alumni records across 13 faculties.
+          </p>
+
+          <div class="bio-edu-box">
+            <img src="public/uin.png" alt="UIN Syarif Hidayatullah Jakarta">
+            <div>
+              <strong>UIN Syarif Hidayatullah Jakarta</strong>
+              <span>B.Sc. Information Systems · 2024 – Present · GPA 3.47 / 4.00</span>
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- Right Experience Cards -->
-      <div class="exp-stack">
+      <!-- Right: Pengalaman (#experience) -->
+      <div id="experience">
+        <header class="obs-section-head reveal" style="margin-bottom: 24px;">
+          <h2>Where I’ve been tested.</h2>
+          <p>Hands-on engagements across policy analytics, remote data operations, and team leadership.</p>
+        </header>
+
+        <div class="exp-stack">
         <a href="experience.html#tangsel" class="obs-card exp-item-card reveal">
           <div class="exp-item-left">
             <div class="exp-item-logo">
@@ -245,19 +255,20 @@
         <div style="padding-top: 4px;">
           <a href="experience.html" class="link-violet">View detailed breakdown per role →</a>
         </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============================================
-     SECTION 2: WORK / CASE STUDIES (#work)
+     SECTION 2: KARYA / CASE STUDIES (#work)
      ============================================ -->
 <section class="obs-section" id="work">
   <div class="wrap">
     <div class="work-head-row reveal">
       <header class="obs-section-head">
-        <h2>Selected Case Studies</h2>
+        <h2>Data that speaks for itself.</h2>
         <p>From relational PostgreSQL pipelines to Power BI dashboards and policy storytelling.</p>
       </header>
 
@@ -346,79 +357,88 @@
 </section>
 
 <!-- ============================================
-     SECTION 3: TOOLKIT, CREDENTIALS & COMMUNITY (#beyond)
+     SECTION 3: KEAHLIAN & KEPEMIMPINAN (#skills, #leadership)
      ============================================ -->
-<section class="obs-section" id="beyond">
+<section class="obs-section" id="skills">
   <div class="wrap">
-    <header class="obs-section-head reveal">
-      <h2>Toolkit, Credentials &amp; Community</h2>
-      <p>The analytics stack, verified certifications, and student leadership behind the work.</p>
-    </header>
-
     <div class="beyond-grid">
-      <!-- Analytical Toolkit -->
-      <div class="obs-card reveal">
-        <div class="panel-title-row">
-          <h3>Analytical Toolkit</h3>
-          <span>BI · SQL · ETL · Stats</span>
-        </div>
+      <!-- Keahlian (#skills) -->
+      <div>
+        <header class="obs-section-head reveal" style="margin-bottom: 24px;">
+          <h2>How I take problems apart.</h2>
+          <p>The analytics stack, query engines, and statistical methods behind every project.</p>
+        </header>
 
-        <div class="tools-grid">
-          <div class="tool-box"><img src="public/powerbi.png" alt="Power BI" loading="lazy"><span>Power BI</span></div>
-          <div class="tool-box"><img src="public/sql.png" alt="PostgreSQL" loading="lazy"><span>PostgreSQL</span></div>
-          <div class="tool-box"><img src="public/knime.png" alt="KNIME" loading="lazy"><span>KNIME</span></div>
-          <div class="tool-box"><img src="public/excel.png" alt="Excel" loading="lazy"><span>Excel</span></div>
-          <div class="tool-box"><img src="public/tableau.png" alt="Tableau" loading="lazy"><span>Tableau</span></div>
-          <div class="tool-box"><img src="public/looker.png" alt="Looker" loading="lazy"><span>Looker</span></div>
-          <div class="tool-box"><img src="public/sheets.png" alt="Sheets" loading="lazy"><span>Sheets</span></div>
-          <div class="tool-box"><img src="public/notion.png" alt="Notion" loading="lazy"><span>Notion</span></div>
-        </div>
+        <div class="obs-card reveal">
+          <div class="panel-title-row">
+            <h3>Analytical Toolkit</h3>
+            <span>BI · SQL · ETL · Stats</span>
+          </div>
 
-        <div class="pill-tags">
-          <span>Data Modeling</span>
-          <span>Business Intelligence</span>
-          <span>ETL Data Pipelines</span>
-          <span>Statistical Analysis</span>
-          <span>Data Cleaning &amp; Validation</span>
-          <span>Executive Storytelling</span>
+          <div class="tools-grid">
+            <div class="tool-box"><img src="public/powerbi.png" alt="Power BI" loading="lazy"><span>Power BI</span></div>
+            <div class="tool-box"><img src="public/sql.png" alt="PostgreSQL" loading="lazy"><span>PostgreSQL</span></div>
+            <div class="tool-box"><img src="public/knime.png" alt="KNIME" loading="lazy"><span>KNIME</span></div>
+            <div class="tool-box"><img src="public/excel.png" alt="Excel" loading="lazy"><span>Excel</span></div>
+            <div class="tool-box"><img src="public/tableau.png" alt="Tableau" loading="lazy"><span>Tableau</span></div>
+            <div class="tool-box"><img src="public/looker.png" alt="Looker" loading="lazy"><span>Looker</span></div>
+            <div class="tool-box"><img src="public/sheets.png" alt="Sheets" loading="lazy"><span>Sheets</span></div>
+            <div class="tool-box"><img src="public/notion.png" alt="Notion" loading="lazy"><span>Notion</span></div>
+          </div>
+
+          <div class="pill-tags">
+            <span>Data Modeling</span>
+            <span>Business Intelligence</span>
+            <span>ETL Data Pipelines</span>
+            <span>Statistical Analysis</span>
+            <span>Data Cleaning &amp; Validation</span>
+            <span>Executive Storytelling</span>
+          </div>
         </div>
       </div>
 
-      <!-- Community & Leadership -->
-      <div class="obs-card reveal" style="display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
-          <div class="panel-title-row">
-            <h3>Community &amp; Leadership</h3>
-            <span>HIMSI UIN Jakarta</span>
-          </div>
+      <!-- Kepemimpinan (#leadership) -->
+      <div id="leadership" style="display: flex; flex-direction: column;">
+        <header class="obs-section-head reveal" style="margin-bottom: 24px;">
+          <h2>Growing by helping others grow.</h2>
+          <p>Student leadership, human resource development, and collaborative execution.</p>
+        </header>
 
-          <div class="community-stack">
-            <div class="community-row">
-              <img src="public/himsi.jpg" alt="HIMSI UIN Jakarta">
-              <div>
-                <h4>Head of PSDM Department</h4>
-                <div class="community-meta">HIMSI UIN Jakarta · 2026 – Present</div>
-                <p>Governed human resource development, implemented Work Breakdown Structures (WBS), and evaluated department KPIs.</p>
-              </div>
+        <div class="obs-card reveal" style="display: flex; flex-direction: column; justify-content: space-between; flex: 1;">
+          <div>
+            <div class="panel-title-row">
+              <h3>Community &amp; Leadership</h3>
+              <span>HIMSI UIN Jakarta</span>
             </div>
 
-            <div class="community-row">
-              <img src="public/himsi.jpg" alt="HIMSI Anniversary">
-              <div>
-                <h4>Project Director : HIMSI Anniversary</h4>
-                <div class="community-meta">Organizing Committee Chairman · 2024</div>
-                <p>Led 40 committee staff across 8 operational divisions for a milestone celebration with 180+ attendees.</p>
+            <div class="community-stack">
+              <div class="community-row">
+                <img src="public/himsi.jpg" alt="HIMSI UIN Jakarta">
+                <div>
+                  <h4>Head of PSDM Department</h4>
+                  <div class="community-meta">HIMSI UIN Jakarta · 2026 – Present</div>
+                  <p>Governed human resource development, implemented Work Breakdown Structures (WBS), and evaluated department KPIs.</p>
+                </div>
+              </div>
+
+              <div class="community-row">
+                <img src="public/himsi.jpg" alt="HIMSI Anniversary">
+                <div>
+                  <h4>Project Director : HIMSI Anniversary</h4>
+                  <div class="community-meta">Organizing Committee Chairman · 2024</div>
+                  <p>Led 40 committee staff across 8 operational divisions for a milestone celebration with 180+ attendees.</p>
+                </div>
               </div>
             </div>
           </div>
+
+          <a href="organization.html" class="link-violet" style="font-size: 14px;">View organization details →</a>
         </div>
-
-        <a href="organization.html" class="link-violet" style="font-size: 14px;">View organization details →</a>
       </div>
     </div>
 
     <!-- Verified Credentials -->
-    <div class="obs-card reveal">
+    <div class="obs-card reveal" style="margin-top: 24px;">
       <div class="panel-title-row">
         <h3>Verified Credentials</h3>
         <span>Click any certificate to zoom</span>
@@ -475,7 +495,7 @@
 <section class="obs-section" id="contact">
   <div class="wrap">
     <header class="obs-section-head reveal">
-      <h2>Get in touch</h2>
+      <h2>Got data? Let’s dig in.</h2>
       <p>Open to data analytics collaborations, research studies, and BI engineering roles.</p>
     </header>
 
@@ -560,6 +580,13 @@
 </section>
 
 <!-- ============================================
+     CLOSING QUOTE
+     ============================================ -->
+<section class="obs-quote" aria-label="Quote">
+  <blockquote class="reveal">“Numbers don't make decisions. My job is to make you confident when you do.”</blockquote>
+</section>
+
+<!-- ============================================
      FOOTER (#0f0f0f)
      ============================================ -->
 <footer class="obs-footer">
@@ -568,10 +595,10 @@
 
     <nav class="obs-footer-links" aria-label="Footer Navigation">
       <a href="#about">About</a>
-      <a href="experience.html">Experience</a>
+      <a href="#experience">Experience</a>
       <a href="#work">Work</a>
-      <a href="#beyond">Beyond</a>
-      <a href="organization.html">Organization</a>
+      <a href="#skills">Skills</a>
+      <a href="#leadership">Leadership</a>
       <a href="#contact">Contact</a>
     </nav>
 
@@ -596,7 +623,7 @@
 </button>
 
 <audio id="bgMusic" src="public/The%20Deli%20-%20Day%20in%20the%20life.mp3" loop preload="metadata" playsinline></audio>
-<script src="assets/i18n.js?v=11"></script>
+<script src="assets/i18n.js?v=12"></script>
 <script src="assets/main.js?v=2"></script>
 </body>
 </html>
