@@ -37,9 +37,9 @@
     parallax: 0.6,
     pauseOnHover: false,
     lift: 52,
-    fade: 0.55,
-    dim: 0.72,
-    overlayColor: '#141418'
+    fade: 0.64,
+    dim: 0.78,
+    overlayColor: '#1f1f1f'
   };
 
   const mq = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
