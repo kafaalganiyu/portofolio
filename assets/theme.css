@@ -1238,9 +1238,9 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
 }
 
 .community-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
   margin-bottom: 18px;
 }
 .community-row {
@@ -1759,6 +1759,7 @@ footer:not(.obs-footer) { padding: 48px 0; border-top: 1px solid rgba(255, 255, 
   .hero-section { padding: 104px 0 64px; }
   .obs-section { padding: 64px 0; }
   .work-grid { grid-template-columns: minmax(0, 1fr); }
+  .community-stack { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .day-picker-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .exp-item-card,
