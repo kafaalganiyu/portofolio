@@ -47,7 +47,7 @@
     ['Growing by helping others grow.', 'Tumbuh dengan menumbuhkan orang lain.'],
     ['Student leadership, human resource development, and collaborative execution.', 'Kepemimpinan mahasiswa, pengembangan SDM, dan eksekusi kolaboratif.'],
     ['Got data? Let’s dig in.', 'Punya data? Mari kita bedah.'],
-    ["“Numbers don't make decisions. My job is to make you confident when you do.”", '“Angka tidak mengambil keputusan. Tugas saya adalah membuat Anda yakin saat mengambilnya.”'],
+    ['“Where others see complexity, I seek clarity.”', '“Di mana orang lain melihat kerumitan, saya mencari kejelasan.”'],
 
     // Obsidian Theme Navigation & Hero
     ['Sharpen your data decisions.', 'Tajamkan keputusan berbasis data.'],
