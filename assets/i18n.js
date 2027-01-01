@@ -18,6 +18,23 @@
     ['UIN Jakarta University Tracer Study Analytics & Executive Report : Pusat Karier : Kafa Al Ganiyu', 'Analitik Tracer Study UIN Jakarta & Laporan Eksekutif : Pusat Karier : Kafa Al Ganiyu'],
     ['Every Child Deserves to Be Free from Bullying : Asesmen Nasional 2022 : Kafa Al Ganiyu', 'Setiap Anak Berhak Terbebas dari Bullying : Asesmen Nasional 2022 : Kafa Al Ganiyu'],
 
+    // Timeline-01 Experience Entries (EN <-> ID)
+    ['View job details →', 'Lihat detail pekerjaan →'],
+    ['Risk Mapping', 'Pemetaan Risiko'],
+    ['SD/SMP Survey', 'Survei SD/SMP'],
+    ['Policy Report', 'Laporan Kebijakan'],
+    ['Centralized Database', 'Database Terpusat'],
+    ['Data Entry', 'Entri Data'],
+    ['Quality Validation', 'Validasi Kualitas'],
+    ['Remote Operations', 'Operasional Jarak Jauh'],
+    ['Career Center (Pusat Karier), UIN Jakarta', 'Pusat Karier, UIN Jakarta'],
+    ['10 Staff Led', '10 Staf Dipimpin'],
+    ['13 Faculties', '13 Fakultas'],
+    ['15+ Workflows', '15+ Alur Kerja'],
+    ['Automation', 'Otomatisasi'],
+    ['Statistical and policy-support study on school dropout risk mapping and prevention—identifying vulnerable sub-districts (kecamatan) and urban villages (kelurahan), uncovering root drivers, and prioritizing municipal education interventions.', 'Kajian statistika dan dukungan kebijakan pemetaan serta pengurangan risiko putus sekolah—mengidentifikasi kecamatan dan kelurahan rawan, mengungkap faktor penyebab, dan menentukan prioritas penanganan pendidikan daerah.'],
+    ['Led a 10-person data specialist team governing institutional alumni dataset pipelines across 13 faculties (7,530+ graduates, 3,862 verified responses) and delivering executive Tracer Study briefings to university leadership.', 'Memimpin tim berisi 10 spesialis data yang mengelola pipeline data alumni lintas 13 fakultas (7.530+ lulusan, 3.862 responden terverifikasi) serta menyampaikan paparan eksekutif Tracer Study ke pimpinan universitas.'],
+
     // Section Headings (Sentence-Style EN <-> ID) & Closing Quote
     ['About', 'Tentang'],
     ['Leadership', 'Kepemimpinan'],
@@ -777,6 +794,42 @@
     [
       'Pick a day for a call <span class="opt">(optional)</span>',
       'Pilih hari untuk berdiskusi <span class="opt">(opsional)</span>'
+    ],
+    [
+      '<strong>Multi-Source Data &amp; Regional Database:</strong> Collected and cleaned school records, community socioeconomic indicators, and territorial datasets down to every kecamatan and kelurahan into a centralized analytical database.',
+      '<strong>Data Multi-Sumber &amp; Database Wilayah:</strong> Mengumpulkan dan merapikan data sekolah, indikator sosial ekonomi masyarakat, serta data wilayah hingga tingkat kecamatan dan kelurahan ke dalam database analitik terpusat.'
+    ],
+    [
+      '<strong>SD &amp; SMP Survey &amp; Root-Cause Analysis:</strong> Prepared structured questionnaires for elementary (SD) and junior high (SMP) schools and analyzed school, household, and regional risk factors driving student dropout vulnerability.',
+      '<strong>Survei SD/SMP &amp; Analisis Faktor Penyebab:</strong> Menyiapkan kuesioner terstruktur bagi sekolah SD dan SMP serta menganalisis faktor risiko sekolah, keluarga, dan wilayah penyebab kerentanan putus sekolah.'
+    ],
+    [
+      '<strong>Risk Maps &amp; Policy Recommendations:</strong> Produced statistical tables, analytical charts, vulnerability risk maps, and a policy recommendation report so Dinas Pendidikan can target priority areas and at-risk children.',
+      '<strong>Peta Rawan &amp; Rekomendasi Kebijakan:</strong> Menyajikan tabel statistik, grafik, peta wilayah rawan, dan laporan rekomendasi kebijakan agar Dinas Pendidikan dapat memprioritaskan wilayah dan anak rentan.'
+    ],
+    [
+      '<strong>Structured Data Entry Pipelines:</strong> Inputting and organizing operational records into consistent, well-structured database schemas.',
+      '<strong>Alur Entri Data Terstruktur:</strong> Menginput dan menata catatan operasional ke dalam skema basis data yang konsisten dan terstruktur.'
+    ],
+    [
+      '<strong>Database Organization &amp; Validation:</strong> Maintaining clean directory hierarchies and verifying record completeness before downstream usage.',
+      '<strong>Pengorganisasian &amp; Validasi Basis Data:</strong> Menjaga kerapian struktur direktori serta memverifikasi kelengkapan data sebelum digunakan lebih lanjut.'
+    ],
+    [
+      '<strong>Remote Operational Administration:</strong> Coordinating asynchronously with distributed stakeholders to keep daily data operations reliable and up to date.',
+      '<strong>Administrasi Operasional Jarak Jauh:</strong> Berkoordinasi secara asinkron dengan tim terkait agar operasional data harian tetap akurat dan mutakhir.'
+    ],
+    [
+      '<strong>10-Staff &amp; 13-Faculty Coordination:</strong> Delegated daily quality quotas across 10 specialists and coordinated with deans, department heads, and vice rectors.',
+      '<strong>Koordinasi 10 Staf &amp; 13 Fakultas:</strong> Mendistribusikan target kualitas harian ke 10 spesialis data serta berkoordinasi dengan dekan, ketua jurusan, dan wakil rektor.'
+    ],
+    [
+      '<strong>Automated Spreadsheet Engineering:</strong> Built validation pipelines using QUERY, IMPORTRANGE, VLOOKUP, and IF/ISERROR across 15+ workflows to eliminate duplicates and standardize messy entries.',
+      '<strong>Rekayasa Spreadsheet Otomatis:</strong> Membangun pipeline validasi dengan QUERY, IMPORTRANGE, VLOOKUP, dan IF/ISERROR di 15+ alur kerja untuk menghapus duplikat dan menstandardisasi data.'
+    ],
+    [
+      '<strong>Executive Tracer Study Reporting:</strong> Mapped graduate employment waiting times and salary benchmarks into interactive dashboards and leadership slide decks.',
+      '<strong>Pelaporan Eksekutif Tracer Study:</strong> Memetakan masa tunggu kerja dan tolok ukur gaji lulusan ke dalam dashboard interaktif serta dek presentasi pimpinan.'
     ],
     [
       'I am a <strong>Data Analyst</strong> and Information Systems undergraduate at <strong>UIN Syarif Hidayatullah Jakarta</strong>. Most recently, I worked as a <strong>Project-Based Data Analysis &amp; Statistics Specialist</strong> for the <strong>Dinas Pendidikan Kota Tangerang Selatan</strong> dropout risk mapping study, while managing remote data pipelines at <strong>Roote Trails</strong>.',
