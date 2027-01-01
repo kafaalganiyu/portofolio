@@ -248,8 +248,7 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
   gap: 12px;
 }
 
-.lang-btn,
-.mute-btn {
+.lang-btn {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -263,16 +262,13 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
   font-weight: 500;
   transition: color 0.15s ease, background-color 0.15s ease;
 }
-.lang-btn:hover,
-.mute-btn:hover {
+.lang-btn:hover {
   color: var(--ink);
   background: var(--surface-2);
 }
 .lang-btn .lang-opt { opacity: 0.45; }
 .lang-btn .lang-opt.active { opacity: 1; color: var(--accent-1); font-weight: 600; }
 .lang-btn .lang-sep { opacity: 0.3; }
-.mute-btn svg { width: 14px; height: 14px; }
-.mute-btn.muted { opacity: 0.7; }
 
 .mobile-menu-btn {
   display: none;
@@ -1269,7 +1265,6 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
 .nav-breadcrumbs .current { color: var(--ink); font-weight: 600; }
 
 .sub-hero { padding: 132px 0 42px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
-.pixel-stars { display: none; }
 .sub-hero-inner { position: relative; z-index: 2; }
 
 .proj-hero-box,

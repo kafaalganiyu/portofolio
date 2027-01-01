@@ -1005,7 +1005,7 @@
     while ((n = walker.nextNode())) {
       const parent = n.parentElement;
       if (!parent) continue;
-      if (parent.closest('script, style, .sql-code-box, #langToggle, #muteToggle')) continue;
+      if (parent.closest('script, style, .sql-code-box, #langToggle')) continue;
       if (parent.closest('[data-i18n-block="1"]')) continue;
       if (!n.nodeValue || !n.nodeValue.trim()) continue;
       nodes.push(n);

@@ -6,58 +6,7 @@
 (() => {
   const tr = (str) => (window.kafaI18n && window.kafaI18n.t ? window.kafaI18n.t(str) : str);
 
-  // 1. Optional Background Audio Toggle (muted off unless toggled by user or prior pref)
-  let isMuted = true;
-  try {
-    const saved = localStorage.getItem('kafa_muted');
-    if (saved === 'false') isMuted = false;
-  } catch (_) {}
-
-  let bgMusic = document.getElementById('bgMusic');
-  if (!bgMusic && document.getElementById('muteToggle')) {
-    bgMusic = document.createElement('audio');
-    bgMusic.id = 'bgMusic';
-    bgMusic.src = 'public/The%20Deli%20-%20Day%20in%20the%20life.mp3';
-    bgMusic.loop = true;
-    bgMusic.preload = 'metadata';
-    bgMusic.setAttribute('playsinline', '');
-    document.body.appendChild(bgMusic);
-  }
-  if (bgMusic) {
-    bgMusic.volume = 0.35;
-    bgMusic.muted = isMuted;
-  }
-
-  const speakerOnSvg = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10L5 10H2V6zm9 0h1v4h-1V6zm2-2h1v8h-1V4z"/></svg>';
-  const speakerMuteSvg = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10L5 10H2V6zm9 0l1.5 1.5L14 6l1 1-1.5 1.5L15 10l-1 1-1.5-1.5L11 11l-1-1 1.5-1.5L10 7l1-1z"/></svg>';
-
-  const muteBtn = document.getElementById('muteToggle');
-  const syncMuteBtn = () => {
-    if (!muteBtn) return;
-    muteBtn.classList.toggle('muted', isMuted);
-    muteBtn.setAttribute('aria-pressed', String(!isMuted));
-    muteBtn.setAttribute('title', isMuted ? 'Play Background Music' : 'Mute Background Music');
-    const labelText = tr(isMuted ? 'MUTED' : 'SOUND');
-    muteBtn.innerHTML = (isMuted ? speakerMuteSvg : speakerOnSvg) + '<span>' + labelText + '</span>';
-  };
-  syncMuteBtn();
-  window.addEventListener('kafa:langchange', syncMuteBtn);
-
-  if (muteBtn) {
-    muteBtn.addEventListener('click', () => {
-      isMuted = !isMuted;
-      try { localStorage.setItem('kafa_muted', String(isMuted)); } catch (_) {}
-      if (bgMusic) {
-        bgMusic.muted = isMuted;
-        if (!isMuted && bgMusic.paused) {
-          bgMusic.play().catch(() => {});
-        }
-      }
-      syncMuteBtn();
-    });
-  }
-
-  // 2. Mobile Navigation Toggle
+  // 1. Mobile Navigation Toggle
   const mobileToggle = document.getElementById('mobileToggle');
   const navLinks = document.getElementById('navLinks');
   if (mobileToggle && navLinks) {
