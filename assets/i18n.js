@@ -80,6 +80,7 @@
     ['From relational PostgreSQL pipelines to Power BI dashboards and policy storytelling.', 'Dari pipeline PostgreSQL relasional hingga dashboard Power BI dan storytelling kebijakan.'],
     ['Toolkit, Credentials & Community', 'Keahlian, Sertifikat & Komunitas'],
     ['The analytics stack, verified certifications, and student leadership behind the work.', 'Perangkat analitik, sertifikasi terverifikasi, dan kepemimpinan organisasi mahasiswa.'],
+    ['Student leadership, human resource development, and verified analytics credentials.', 'Kepemimpinan mahasiswa, pengembangan sumber daya manusia, dan kredensial analitik terverifikasi.'],
     ['Analytical Toolkit', 'Perangkat Analitik'],
     ['Community & Leadership', 'Komunitas & Kepemimpinan'],
     ['Verified Credentials', 'Sertifikat Terverifikasi'],

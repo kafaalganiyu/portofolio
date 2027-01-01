@@ -702,6 +702,175 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
 .bio-edu-box strong { display: block; font-size: 14px; color: var(--ink); }
 .bio-edu-box span { display: block; font-size: 13px; color: var(--ink-3); }
 
+/* Embedded Analytical Toolkit + <DriftWall /> inside #about card */
+.toolkit-embed {
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.drift-wall-host {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  margin: 14px 0 18px;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--surface-4);
+  box-shadow: var(--ring-1);
+}
+
+.drift-wall {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  perspective: var(--dw-perspective, 1200px);
+  perspective-origin: 50% 50%;
+  --dw-tile-w: 144px;
+  --dw-tile-h: 96px;
+  --dw-gap: 14px;
+  --dw-radius: 12px;
+  --dw-lift: 52px;
+  --dw-dim: 0.72;
+  --dw-gray: 0;
+  --dw-overlay: #141418;
+  --dw-edge: 45%;
+  -webkit-mask-image:
+    radial-gradient(ellipse 84% 86% at 50% 50%, #000 var(--dw-edge), transparent 100%),
+    linear-gradient(to top, #000 var(--dw-edge), transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(ellipse 84% 86% at 50% 50%, #000 var(--dw-edge), transparent 100%),
+    linear-gradient(to top, #000 var(--dw-edge), transparent 100%);
+  mask-composite: intersect;
+}
+
+.drift-wall__plane {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: row;
+  transform-style: preserve-3d;
+  cursor: pointer;
+  transform-origin: 50% 50%;
+  will-change: transform;
+}
+
+.drift-wall__col {
+  position: relative;
+  width: calc(var(--dw-tile-w) + var(--dw-gap));
+  transform-style: preserve-3d;
+}
+
+.drift-wall__track {
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+  transform-style: preserve-3d;
+}
+
+.drift-wall__tile {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: calc(var(--dw-tile-h) + var(--dw-gap));
+  flex: 0 0 auto;
+  outline: none;
+  transform-style: preserve-3d;
+}
+
+.drift-wall__inner {
+  position: absolute;
+  inset: calc(var(--dw-gap) / 2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px;
+  border-radius: var(--dw-radius);
+  overflow: hidden;
+  background: var(--surface-1);
+  box-shadow: var(--ring-2);
+  opacity: var(--dw-dim);
+  transform: translateZ(0);
+  pointer-events: none;
+  transition:
+    transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.drift-wall__tool-card img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  display: block;
+  filter: grayscale(var(--dw-gray)) saturate(0.95);
+  transition: filter 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.drift-wall__tool-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.drift-wall__tool-meta strong {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.drift-wall__tool-meta small {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--accent-1);
+  margin-top: 2px;
+}
+
+.drift-wall__overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--dw-overlay);
+  opacity: 0.34;
+  pointer-events: none;
+  transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.drift-wall__tile.is-active .drift-wall__inner,
+.drift-wall__tile:focus-visible .drift-wall__inner {
+  opacity: 1;
+  transform: translateZ(var(--dw-lift));
+  box-shadow: 0 24px 60px -18px rgba(0, 0, 0, 0.85), inset 0 0 0 1px rgba(167, 139, 250, 0.55);
+}
+
+.drift-wall__tile.is-active img,
+.drift-wall__tile:focus-visible img {
+  filter: grayscale(0) saturate(1.1);
+}
+
+.drift-wall__tile.is-active .drift-wall__overlay,
+.drift-wall__tile:focus-visible .drift-wall__overlay {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drift-wall__plane,
+  .drift-wall__track {
+    will-change: auto;
+  }
+}
+
 /* ==========================================================================
    SHADCN TIMELINE-01 (OPEN VERTICAL TIMELINE — NO BOX CARDS)
    ========================================================================== */
