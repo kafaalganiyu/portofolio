@@ -48,10 +48,9 @@
     ['Student leadership, human resource development, and collaborative execution.', 'Kepemimpinan mahasiswa, pengembangan SDM, dan eksekusi kolaboratif.'],
     ['Got data? Let’s dig in.', 'Punya data? Mari kita bedah.'],
     ['“Where others see complexity, I seek clarity.”', '“Di mana orang lain melihat kerumitan, saya mencari kejelasan.”'],
-    ['“Data is not just what I work with. It’s what keeps me curious.”', '“Data bukan sekadar apa yang saya kerjakan. Data adalah hal yang terus membuat saya penasaran.”'],
 
     // Obsidian Theme Navigation & Hero
-    ['Sharpen your data decisions.', 'Tajamkan keputusan berbasis data.'],
+    ['Data is not just what I work with. It’s what keeps me curious.', 'Data bukan sekadar apa yang saya kerjakan. Data adalah hal yang terus membuat saya penasaran.'],
     ['Kafa Al Ganiyu turns raw datasets into statistical insights, clean SQL pipelines, and executive-ready dashboards.', 'Kafa Al Ganiyu mengolah data mentah menjadi temuan statistika, pipeline SQL yang rapi, dan dashboard eksekutif.'],
     ['Explore my work', 'Lihat karya saya'],
     ['View work experience →', 'Lihat pengalaman kerja →'],
