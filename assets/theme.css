@@ -789,6 +789,27 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
   grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
   gap: 24px;
   margin-bottom: 24px;
+  align-items: stretch;
+}
+.col-pair-left,
+.col-pair-right {
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 1024px) {
+  .about-grid,
+  .beyond-grid {
+    align-items: stretch;
+    row-gap: 24px;
+  }
+  .col-pair-left,
+  .col-pair-right {
+    display: contents;
+  }
+  .col-pair-left > header { grid-column: 1; grid-row: 1; margin-bottom: 0 !important; }
+  .col-pair-left > :not(header) { grid-column: 1; grid-row: 2; }
+  .col-pair-right > header { grid-column: 2; grid-row: 1; margin-bottom: 0 !important; }
+  .col-pair-right > :not(header) { grid-column: 2; grid-row: 2; }
 }
 
 .panel-title-row {
