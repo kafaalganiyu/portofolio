@@ -257,7 +257,7 @@
     const cx = W / 2;
     const spread = Math.min(W * 0.2, cw * 0.56);
     const top = -sw * 2;
-    const bY = Math.max(H * 0.13, Math.min(H * 0.26, H - (lowLen + ringR * 2 + clipH + ch) - 24));
+    const bY = Math.max(H * 0.22, Math.min(H * 0.34, H - (lowLen + ringR * 2 + clipH + ch) - 32));
 
     const aL = add(cx - spread, top, 0);
     iB = add(cx, bY, 1.4);
@@ -273,7 +273,7 @@
     low = lo.ids;
     strandRest = l.rest;
 
-    strapTex = makeStrap(strandRest * N + 4, sw, dpr, false);
+    strapTex = makeStrap(strandRest * N + 4, sw, dpr, true);
     plainTex = makeStrap(lowLen + 4, sw * 0.8, dpr, true);
 
     if (reduced) {

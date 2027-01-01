@@ -48,6 +48,7 @@
     ['Student leadership, human resource development, and collaborative execution.', 'Kepemimpinan mahasiswa, pengembangan SDM, dan eksekusi kolaboratif.'],
     ['Got data? Let’s dig in.', 'Punya data? Mari kita bedah.'],
     ['“Where others see complexity, I seek clarity.”', '“Di mana orang lain melihat kerumitan, saya mencari kejelasan.”'],
+    ['“Data is not just what I work with. It’s what keeps me curious.”', '“Data bukan sekadar apa yang saya kerjakan. Data adalah hal yang terus membuat saya penasaran.”'],
 
     // Obsidian Theme Navigation & Hero
     ['Sharpen your data decisions.', 'Tajamkan keputusan berbasis data.'],
